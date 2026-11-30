@@ -141,6 +141,9 @@ VARIANTS = {
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},
+    "SkyGini": {"focus": "Full-stack developer shipping React, Node.js and TypeScript apps, using AI tools "
+                         "critically.",
+                "courses": ["DS", "OOP"]},
     "Scotty": {"focus": "AI engineer building agents, MCP integrations and skills, coding daily with "
                         "Claude Code."},
 }
@@ -168,13 +171,23 @@ def insert_after(anchor, template, text):
     return p
 
 
+def edu_anchor(P):
+    """The line under the degree: the reserve-duty note (Nov 8 base) or the research
+    practicum (Nov 26 base)."""
+    for needle in ["reserve duty", "Research practicum"]:
+        for p in P:
+            if needle in p.text and "EDUCATION" not in p.text:
+                return p
+    raise SystemExit("Base CV changed: no line under the degree")
+
+
 def build(base, spec):
     d = docx.Document(base)
     P = d.paragraphs
     if spec.get("focus"):
         set_text(find(P, "AI & Full-Stack developer"), "• " + spec["focus"])
     if spec.get("grad"):  # postings that ask for the graduation date (Google, Amazon, Mobileye)
-        rd = find(P, "reserve duty")
+        rd = edu_anchor(P)
         rd.runs[-1].text = rd.runs[-1].text.rstrip() + " · Expected graduation: Feb 2028"
     plain = find(P, "Native English and Hebrew")  # a one-run, non-bold body line
     # Each added line costs one: drop the least job-relevant summary lines to stay on one page.
@@ -184,7 +197,7 @@ def build(base, spec):
         p._p.getparent().remove(p._p)
     if spec.get("courses"):
         line = "Relevant coursework: " + " · ".join(COURSES[c] for c in spec["courses"]) + "."
-        insert_after(find(P, "reserve duty"), plain, line)
+        insert_after(edu_anchor(P), plain, line)
     if spec.get("neuro"):
         insert_after(find(P, "Wolt Clone"), plain, NEURO_PROJECT)
     return d
