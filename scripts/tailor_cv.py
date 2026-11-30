@@ -155,6 +155,8 @@ VARIANTS = {
     "Helfy": {"focus": "Full-stack developer building React and Node.js apps and AI automation "
                        "workflows.",
               "courses": ["DS", "OOP"]},
+    "TASC": {"focus": "Builds AI agents and automations, and helps others put AI tools to work every "
+                      "day."},
     "Scotty": {"focus": "AI engineer building agents, MCP integrations and skills, coding daily with "
                         "Claude Code."},
 }
