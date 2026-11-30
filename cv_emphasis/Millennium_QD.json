@@ -1,0 +1,58 @@
+[
+ {
+  "phrase": "Python and C++ developer",
+  "level": "strong",
+  "why": "role identity in the posting's own languages (Python, C++); critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "production services, APIs and data pipelines",
+  "level": "soft",
+  "why": "the duties list: APIs and services, data pipelines, production systems; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "2024 - 2028 (expected)",
+  "level": "soft",
+  "why": "the hard gate is graduation Dec 2027 - Jul 2028; critique: already on the degree line next to a bold degree, soft only"
+ },
+ {
+  "phrase": "Data Structures (93)",
+  "level": "soft",
+  "why": "posting asks for data structures and algorithms; critique: a grade is proof, but strong budget goes to role and users"
+ },
+ {
+  "phrase": "Calculus (100)",
+  "level": "strong",
+  "why": "the quantitative signal a quant-dev screener looks for, a number with its subject; critique: two items in the same line, only one goes strong"
+ },
+ {
+  "phrase": "Linear Algebra (97)",
+  "level": "soft",
+  "why": "supports the math claim; critique: next to the strong Calculus grade, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "error handling and fallbacks map to 'strengthening error handling'; critique: soft, a claim"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "proof of a system with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "a code judge in 8 languages",
+  "level": "soft",
+  "why": "a production-style system that runs and checks code; critique: inside a bold-link entry, soft only"
+ },
+ {
+  "phrase": "C++ recommendation engine",
+  "level": "soft",
+  "why": "the only C++ project on the page; critique: soft, the stack line repeats C/C++"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list (Python, C++, Java); critique: whole-line exception, soft only"
+ }
+]

@@ -146,6 +146,11 @@ VARIANTS = {
     "Millennium_AI": {"grad": True, "focus": "AI engineer building LLM applications, agents and data pipelines in "
                                          "Python.",
                       "courses": ["DS", "PDP"]},
+    "Millennium_QD": {"grad": True, "focus": "Python and C++ developer building production services, APIs and "
+                                         "data pipelines.",
+                      "courses": ["DS", "LA", "CALC"]},
+    "Linnovate": {"focus": "AI developer building LLM agents, RAG pipelines and MCP tools in Python and "
+                           "TypeScript."},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},
