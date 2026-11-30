@@ -20,7 +20,7 @@ fit_note: Building and evaluating LLM agents, RAG indexes and MCP tools for ente
 blurb: צוות ה-AI של Linnovate בבני ברק: בניית סוכני AI ו-workflows עם n8n ו-LLM APIs, אינדוקס דאטה ל-RAG, והערכה וניטור של סוכנים בפרודקשן.
 verdict: apply
 pitch: בונים סוכני LLM, RAG ו-MCP ללקוחות ומודדים את האיכות שלהם - בדיוק הכיוון של מפתח AI. בני ברק, קרוב לבית.
-salary_est: כ-16-22 אלף ₪ בחודש, משרה מלאה (הערכה)
+salary_est: כ-16-24 אלף ₪ בחודש, משרה מלאה (הערכה: חברת שירותים, מתחת לחברות מוצר)
 ---
 
 ## Stack Required
@@ -36,3 +36,5 @@ No formal eval sets / LLM-as-a-judge work; no n8n.
 2026-11-30 - Roy sent the LinkedIn posting. Content fit is high (Nechita Raka RAG, Fit Check MCP, Sommelier agent), gates are soft fails. CV variant `Linnovate` built on the 2026-11-26 base, styled with `cv_emphasis/Linnovate.json`. No contact at Linnovate in the network map.
 
 2026-11-30 - Re-assessed with Roy: verdict `apply` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
+
+2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.

@@ -20,7 +20,7 @@ fit_note: Cloud and GenAI solutions with customers, structured training; gate pa
 blurb: התמחות Associate Solutions Architect ב-AWS לשנת 2027: הכשרה מובנית בארכיטקטורת ענן ובפתרונות Generative AI, פרויקט אמיתי על AWS וליווי של ארכיטקטים מול לקוחות.
 verdict: strong
 pitch: התמחות מובנית בענן וב-Gen AI באמזון, ומסלול ישיר לתוכנית הבוגרים שלהם. תנאי הסף (סיום 2027-2028) עובר.
-salary_est: כ-70-90 ₪ לשעה, משרה מלאה ל-3-6 חודשים (הערכה)
+salary_est: כ-80-110 ₪ לשעה, משרה מלאה ל-3-6 חודשים (הערכה לפי שכר מתמחים באמזון ישראל)
 ---
 
 ## Stack Required
@@ -36,3 +36,5 @@ No AWS or networking (DNS, VPN, load balancing) experience.
 2026-11-30 - Found in a LinkedIn search for Roy (entry level, AI student). Gate passes. Roy's Amazon SDE intern application is in review; Omer Barda (Amazon) is the referral contact. CV variant `AWS_SA` built on the 2026-11-26 base, styled with `cv_emphasis/AWS_SA.json`.
 
 2026-11-30 - Re-assessed with Roy: verdict `strong` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
+
+2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.

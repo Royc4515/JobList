@@ -20,7 +20,7 @@ fit_note: ML/AI for chip-design workflows - data pipelines, prototyping and eval
 blurb: צוות AI Research במארוול בפתח תקווה: מחקר ואב-טיפוס של פתרונות ML ו-AI לתהליכי תכנון ואימות שבבים, וצינורות דאטה וכלים לצוותי ההנדסה. Python.
 verdict: strong
 pitch: משרת סטודנט אמיתית בצוות AI Research, ו-RAG ו-agentic workflows כתובים אצלם ביתרונות. מקדם את הצד של ML ואימון מודלים, עם שם חזק בקו"ח.
-salary_est: כ-55-70 ₪ לשעה (הערכה)
+salary_est: כ-60-80 ₪ לשעה (הערכה: חברות בינלאומיות משלמות לסטודנטים 65-90)
 ---
 
 ## Stack Required
@@ -36,3 +36,5 @@ No deep-learning framework project (PyTorch / TensorFlow); no chip-design backgr
 2026-11-30 - Roy sent the Workday posting (posted a week earlier). Worth applying: the student gate passes and RAG / agentic workflows / data pipelines are named. Route: Workday plus a short email to aramati@marvell.com (Mesayaatech channel), who already has the Chip Validation application. CV variant `Marvell_AIResearch` built on the 2026-11-26 base, styled with `cv_emphasis/Marvell_AIResearch.json`.
 
 2026-11-30 - Re-assessed with Roy: verdict `strong` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
+
+2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
