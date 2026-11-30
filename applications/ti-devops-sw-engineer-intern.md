@@ -1,0 +1,33 @@
+---
+company: Texas Instruments
+role: DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group
+status: not-submitted
+applied:
+found: 2026-11-30
+location: Raanana
+work_model: On-site
+scope: Student internship
+jd_link: https://www.linkedin.com/jobs/view/4495046153/
+cv_version: Roy_Carmelli_CV_TI_DevOps.pdf
+contact:
+follow_up:
+gmail:
+fit_role: 7
+fit_stack: 7
+fit_gates: 6
+fit_path: 6
+fit_note: Build a CI/CD pipeline (Bitbucket PRs triggering Jenkins jobs that run hardware verification tools); Python, shell, Git, Jenkins; CS student fits; "at least 2 years left" is an advantage Roy misses (about 3 semesters); AI coding assistant is an advantage; TI rejected the WiFi SW intern application in July
+blurb: התמחות DevOps ב-Texas Instruments ברעננה, בקבוצת פיתוח שבבי WiFi ו-MCU: בניית צינור CI/CD שמפעיל עבודות Jenkins מ-pull requests ומריץ כלי אימות חומרה עם משוב אוטומטי. Python, Git, Jenkins.
+---
+
+## Stack Required
+B.Sc. student in EE / CE / Communications / CS; Python, shell / Groovy, HTML, Git, Jenkins; cross-platform Win / Linux / Mac; logic systems, computer architecture, OS. Advantages: 2+ years left, Atlassian + Jenkins, Git submodules, AI coding assistants.
+
+## Tech Gap
+No Jenkins or Groovy; CI experience is GitHub Actions on personal projects.
+
+## Red Flags
+- "At least 2 years left" listed as an advantage; Roy finishes Feb 2028.
+
+## Notes
+2026-11-30 - Found in the LinkedIn search for Roy (read all 105 results). Worth applying: a real student DevOps role near home that values AI coding assistants. CV variant `TI_DevOps` built on the 2026-11-26 base, styled with `cv_emphasis/TI_DevOps.json`. No contact at TI in the network map.

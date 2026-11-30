@@ -158,6 +158,8 @@ VARIANTS = {
                             "React."},
     "AWS_SA": {"grad": True, "focus": "Developer building cloud and generative AI solutions with Python, LLM APIs "
                                   "and agents."},
+    "TI_DevOps": {"focus": "Python developer automating builds and tests with CI pipelines, Git and Docker.",
+                  "courses": ["ARCH", "DS"]},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},

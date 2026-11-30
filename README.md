@@ -10,7 +10,7 @@ The dashboard below is auto-generated — edit application files, not this block
 
 <!-- DASHBOARD:START -->
 
-**97 applications** — **2** Interview · **2** In review · **37** Submitted · **22** Not submitted · **28** Rejected · **6** Dropped
+**98 applications** — **2** Interview · **2** In review · **37** Submitted · **23** Not submitted · **28** Rejected · **6** Dropped
 
 ## Next to submit
 
@@ -22,11 +22,12 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 4. **28** [Monticello (MONTICELLOAM) — AI Engineer (new Israel office)](applications/monticello-ai-engineer.md) · role 8 · stack 8 · gates 5 · path 7 — US real-estate lender opening a Tel Aviv office; Python AI pipelines, Claude-based document extraction, agents and React internal tools - close to Roy's stack; no years required ("even if your experience doesn't match every bullet"); full time is the gate; no Snowflake/dbt/Airflow/AWS Bedrock
 5. **27** [Amazon Web Services (AWS) — Associate Solutions Architect Internship 2027](applications/aws-associate-solutions-architect-intern-2027.md) · role 7 · stack 6 · gates 7 · path 7 — Cloud and GenAI solutions with customers, structured training; gate passes (penultimate/final year, graduating 2027-2028, Hebrew and English C1); full time for 3-6 months fits a summer; the posting also says "right to work in Spain" - likely an EMEA template line, check before applying
 6. **27** [Millennium — 2027 Quantitative Developer Intern, Tel Aviv](applications/millennium-quantitative-developer-intern.md) · role 6 · stack 6 · gates 8 · path 7 — Production services, APIs and data pipelines that bring quant models to trading; graduation gate Dec 2027 - Jul 2028 passes (Feb 2028); Python/C++/Java and DS fit; probability, statistics and numerical computing are thinner; second of the two allowed Tel Aviv applications
-7. **25** [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md) · role 9 · stack 8 · gates 2 · path 6 — Training consultants on AI tools plus building simple automations and assistants - Roy's teaching, military training and Claude Code work fit almost exactly; but a finished B.Sc. is mandatory and the role is full time on-site, so the gate likely fails
-8. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-9. **20** [Mobileye — ML Software & Infrastructure Engineer (Student) - Hawkeye](applications/mobileye-ml-software-infrastructure-student.md) · role 7 · stack 5 · gates 5 · path 3 — Not on Mobileye's Lever board 2026-10-05 - very likely CLOSED; location/gates unknown
-10. **17** [Keysight — Full Stack Dev Student](applications/keysight-full-stack-dev-student.md) · role 5 · stack 2 · gates 7 · path 3 — Hard C#/.NET requirement Roy does not have
-11. **15** [Microsoft — Security Research Intern](applications/microsoft-security-research-intern.md) · role 2 · stack 1 · gates 9 · path 3 — Vulnerability research with no project in the field; cold big-brand
+7. **26** [Texas Instruments — DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group](applications/ti-devops-sw-engineer-intern.md) · role 7 · stack 7 · gates 6 · path 6 — Build a CI/CD pipeline (Bitbucket PRs triggering Jenkins jobs that run hardware verification tools); Python, shell, Git, Jenkins; CS student fits; "at least 2 years left" is an advantage Roy misses (about 3 semesters); AI coding assistant is an advantage; TI rejected the WiFi SW intern application in July
+8. **25** [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md) · role 9 · stack 8 · gates 2 · path 6 — Training consultants on AI tools plus building simple automations and assistants - Roy's teaching, military training and Claude Code work fit almost exactly; but a finished B.Sc. is mandatory and the role is full time on-site, so the gate likely fails
+9. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+10. **20** [Mobileye — ML Software & Infrastructure Engineer (Student) - Hawkeye](applications/mobileye-ml-software-infrastructure-student.md) · role 7 · stack 5 · gates 5 · path 3 — Not on Mobileye's Lever board 2026-10-05 - very likely CLOSED; location/gates unknown
+11. **17** [Keysight — Full Stack Dev Student](applications/keysight-full-stack-dev-student.md) · role 5 · stack 2 · gates 7 · path 3 — Hard C#/.NET requirement Roy does not have
+12. **15** [Microsoft — Security Research Intern](applications/microsoft-security-research-intern.md) · role 2 · stack 1 · gates 9 · path 3 — Vulnerability research with no project in the field; cold big-brand
 
 **Gated out (6)** - a hard gate failed; close or drop:
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md) · role 6 · stack 5 · gates 0 · path 2 — GATED: requires at least 2 years remaining until graduation, Roy has about three semesters
@@ -92,7 +93,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Waterfall Security Solutions — Full Stack Developer (Student)](applications/waterfall-security-full-stack-developer.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (22)
+### 📝 Not submitted (23)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md)
@@ -115,6 +116,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [SAP — Software Engineering Intern - Unified Gateway](applications/sap-software-engineering-intern-unified-gateway.md)
 - [SAP — Student Developer - Unified Gateway](applications/sap-student-developer-unified-gateway.md)
 - [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md)
+- [Texas Instruments — DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group](applications/ti-devops-sw-engineer-intern.md)
 
 ### ❌ Rejected (28)
 - [Amazon — 2026 Software Dev Engineer Intern - Haifa, Israel (3147202)](applications/amazon-software-dev-engineer-intern-haifa.md)
@@ -188,6 +190,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Siemens Industry Software Ltd.](applications/siemens-ai-research-student-512848.md) | AI Research Student (Job ID 512848) | ❌ Rejected | — | — | — |
 | [Siemens Industry Software Ltd.](applications/siemens-application-engineering-student-512845.md) | Application Engineering Student (Job ID 512845) | ❌ Rejected | — | — | — |
 | [TASC](applications/tasc-ai-adoption-specialist.md) | AI Adoption Specialist | 📝 Not submitted | 25 | — | — |
+| [Texas Instruments](applications/ti-devops-sw-engineer-intern.md) | DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group | 📝 Not submitted | 26 | — | — |
 | [Helfy](applications/helfy-junior-ai-full-stack-developer.md) | Junior AI Full Stack Developer (4F.571) | 📤 Submitted | 27 | 2026-11-30 | 2026-12-14 |
 | [SkyGini](applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | 📤 Submitted | 30 | 2026-11-30 | 2026-12-14 |
 | [MyPAS](applications/mypas-ai-developer.md) | AI Developer (junior, AI agents and automations) | 💬 Interview | 30 | 2026-11-24 | — |
