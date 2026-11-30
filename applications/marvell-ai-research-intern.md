@@ -1,0 +1,33 @@
+---
+company: Marvell
+role: AI research intern (2605267)
+status: not-submitted
+applied:
+found: 2026-11-30
+location: Petah Tikva
+work_model: On-site
+scope: Intern, enrolled students
+jd_link: https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267
+cv_version: Roy_Carmelli_CV_Marvell_AIResearch.pdf
+contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
+follow_up:
+gmail:
+fit_role: 7
+fit_stack: 7
+fit_gates: 8
+fit_path: 7
+fit_note: ML/AI for chip-design workflows - data pipelines, prototyping and evaluation in Python; enrolled-student gate passes; RAG and agentic workflows are preferred; gaps are PyTorch/TensorFlow model training and the chip-design domain; Marvell rejected the AI Infrastructure intern application
+blurb: צוות AI Research במארוול בפתח תקווה: מחקר ואב-טיפוס של פתרונות ML ו-AI לתהליכי תכנון ואימות שבבים, וצינורות דאטה וכלים לצוותי ההנדסה. Python.
+---
+
+## Stack Required
+Enrolled in B.Sc./M.Sc./PhD in CS, CE, EE; ML/AI coursework or projects on engineering problems; PyTorch or TensorFlow; Python; Git; rapid prototyping. Preferred: data pipelines, chip design / EDA interest, training or fine-tuning models, RAG / agentic workflows / model compression.
+
+## Tech Gap
+No deep-learning framework project (PyTorch / TensorFlow); no chip-design background.
+
+## Red Flags
+- Marvell rejected the AI Infrastructure Engineer intern application (similar team).
+
+## Notes
+2026-11-30 - Roy sent the Workday posting (posted a week earlier). Worth applying: the student gate passes and RAG / agentic workflows / data pipelines are named. Route: Workday plus a short email to aramati@marvell.com (Mesayaatech channel), who already has the Chip Validation application. CV variant `Marvell_AIResearch` built on the 2026-11-26 base, styled with `cv_emphasis/Marvell_AIResearch.json`.

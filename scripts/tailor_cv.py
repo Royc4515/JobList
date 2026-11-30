@@ -151,6 +151,9 @@ VARIANTS = {
                       "courses": ["DS", "LA", "CALC"]},
     "Linnovate": {"focus": "AI developer building LLM agents, RAG pipelines and MCP tools in Python and "
                            "TypeScript."},
+    "Marvell_AIResearch": {"focus": "Python developer building data pipelines and AI tools, from RAG assistants "
+                                    "to agentic workflows.",
+                           "courses": ["PDP", "LA"]},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},

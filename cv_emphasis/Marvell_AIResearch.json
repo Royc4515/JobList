@@ -1,0 +1,53 @@
+[
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "the posting's only required language; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "data pipelines",
+  "level": "soft",
+  "why": "preferred qualification and a listed duty; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "RAG assistants",
+  "level": "soft",
+  "why": "RAG is named in the preferred list; critique: soft, a second keyword in the same line"
+ },
+ {
+  "phrase": "Python Data Processing (98)",
+  "level": "strong",
+  "why": "the strongest proof for data processing and Python; critique: a grade with its subject, one strong per line"
+ },
+ {
+  "phrase": "Linear Algebra (97)",
+  "level": "soft",
+  "why": "the ML math base; critique: next to a strong grade, so soft"
+ },
+ {
+  "phrase": "MEG study",
+  "level": "soft",
+  "why": "research experience for a research team; critique: soft, it is not chip design"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a working AI system with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "agentic workflows are named in the preferred list; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "tooling for AI workflows; critique: bold link heads the entry, soft"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list; critique: whole-line exception, soft only"
+ }
+]
