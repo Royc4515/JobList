@@ -1,0 +1,33 @@
+---
+company: Amazon Web Services (AWS)
+role: Associate Solutions Architect Internship 2027
+status: not-submitted
+applied:
+found: 2026-11-30
+location: Tel Aviv
+work_model: Full time for 3 or 6 months during 2027
+scope: Internship (pathway to the SA Graduate Program)
+jd_link: https://www.linkedin.com/jobs/view/4480540078/
+cv_version: Roy_Carmelli_CV_AWS_SA.pdf
+contact: Omer Barda (Amazon) - leads/amazon-omer-barda-referral.md
+follow_up:
+gmail:
+fit_role: 7
+fit_stack: 6
+fit_gates: 7
+fit_path: 7
+fit_note: Cloud and GenAI solutions with customers, structured training; gate passes (penultimate/final year, graduating 2027-2028, Hebrew and English C1); full time for 3-6 months fits a summer; the posting also says "right to work in Spain" - likely an EMEA template line, check before applying
+blurb: התמחות Associate Solutions Architect ב-AWS לשנת 2027: הכשרה מובנית בארכיטקטורת ענן ובפתרונות Generative AI, פרויקט אמיתי על AWS וליווי של ארכיטקטים מול לקוחות.
+---
+
+## Stack Required
+Penultimate or final year, graduating 2027 or 2028; English and Hebrew C1; one modern language; basics of IT systems / architecture. Preferred: networking, security, databases; OS; GenAI (LLM APIs, agents, AI coding assistants); sysadmin or programming.
+
+## Tech Gap
+No AWS or networking (DNS, VPN, load balancing) experience.
+
+## Red Flags
+- "Right to work in Spain for the duration of the internship" in the basic qualifications - unclear if the internship is in Madrid or a template line.
+
+## Notes
+2026-11-30 - Found in a LinkedIn search for Roy (entry level, AI student). Gate passes. Roy's Amazon SDE intern application is in review; Omer Barda (Amazon) is the referral contact. CV variant `AWS_SA` built on the 2026-11-26 base, styled with `cv_emphasis/AWS_SA.json`.

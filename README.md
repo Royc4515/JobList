@@ -10,7 +10,7 @@ The dashboard below is auto-generated — edit application files, not this block
 
 <!-- DASHBOARD:START -->
 
-**96 applications** — **2** Interview · **2** In review · **37** Submitted · **21** Not submitted · **28** Rejected · **6** Dropped
+**97 applications** — **2** Interview · **2** In review · **37** Submitted · **22** Not submitted · **28** Rejected · **6** Dropped
 
 ## Next to submit
 
@@ -20,12 +20,13 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 2. **29** [Marvell — AI research intern (2605267)](applications/marvell-ai-research-intern.md) · role 7 · stack 7 · gates 8 · path 7 — ML/AI for chip-design workflows - data pipelines, prototyping and evaluation in Python; enrolled-student gate passes; RAG and agentic workflows are preferred; gaps are PyTorch/TensorFlow model training and the chip-design domain; Marvell rejected the AI Infrastructure intern application
 3. **28** [Linnovate — AI Product Builder](applications/linnovate-ai-product-builder.md) · role 9 · stack 8 · gates 4 · path 7 — Building and evaluating LLM agents, RAG indexes and MCP tools for enterprises - close to Roy's projects; Bnei Brak is next to Ramat Gan; but full time, 1+ years experience and posted a month ago; no formal eval-set experience
 4. **28** [Monticello (MONTICELLOAM) — AI Engineer (new Israel office)](applications/monticello-ai-engineer.md) · role 8 · stack 8 · gates 5 · path 7 — US real-estate lender opening a Tel Aviv office; Python AI pipelines, Claude-based document extraction, agents and React internal tools - close to Roy's stack; no years required ("even if your experience doesn't match every bullet"); full time is the gate; no Snowflake/dbt/Airflow/AWS Bedrock
-5. **27** [Millennium — 2027 Quantitative Developer Intern, Tel Aviv](applications/millennium-quantitative-developer-intern.md) · role 6 · stack 6 · gates 8 · path 7 — Production services, APIs and data pipelines that bring quant models to trading; graduation gate Dec 2027 - Jul 2028 passes (Feb 2028); Python/C++/Java and DS fit; probability, statistics and numerical computing are thinner; second of the two allowed Tel Aviv applications
-6. **25** [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md) · role 9 · stack 8 · gates 2 · path 6 — Training consultants on AI tools plus building simple automations and assistants - Roy's teaching, military training and Claude Code work fit almost exactly; but a finished B.Sc. is mandatory and the role is full time on-site, so the gate likely fails
-7. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-8. **20** [Mobileye — ML Software & Infrastructure Engineer (Student) - Hawkeye](applications/mobileye-ml-software-infrastructure-student.md) · role 7 · stack 5 · gates 5 · path 3 — Not on Mobileye's Lever board 2026-10-05 - very likely CLOSED; location/gates unknown
-9. **17** [Keysight — Full Stack Dev Student](applications/keysight-full-stack-dev-student.md) · role 5 · stack 2 · gates 7 · path 3 — Hard C#/.NET requirement Roy does not have
-10. **15** [Microsoft — Security Research Intern](applications/microsoft-security-research-intern.md) · role 2 · stack 1 · gates 9 · path 3 — Vulnerability research with no project in the field; cold big-brand
+5. **27** [Amazon Web Services (AWS) — Associate Solutions Architect Internship 2027](applications/aws-associate-solutions-architect-intern-2027.md) · role 7 · stack 6 · gates 7 · path 7 — Cloud and GenAI solutions with customers, structured training; gate passes (penultimate/final year, graduating 2027-2028, Hebrew and English C1); full time for 3-6 months fits a summer; the posting also says "right to work in Spain" - likely an EMEA template line, check before applying
+6. **27** [Millennium — 2027 Quantitative Developer Intern, Tel Aviv](applications/millennium-quantitative-developer-intern.md) · role 6 · stack 6 · gates 8 · path 7 — Production services, APIs and data pipelines that bring quant models to trading; graduation gate Dec 2027 - Jul 2028 passes (Feb 2028); Python/C++/Java and DS fit; probability, statistics and numerical computing are thinner; second of the two allowed Tel Aviv applications
+7. **25** [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md) · role 9 · stack 8 · gates 2 · path 6 — Training consultants on AI tools plus building simple automations and assistants - Roy's teaching, military training and Claude Code work fit almost exactly; but a finished B.Sc. is mandatory and the role is full time on-site, so the gate likely fails
+8. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+9. **20** [Mobileye — ML Software & Infrastructure Engineer (Student) - Hawkeye](applications/mobileye-ml-software-infrastructure-student.md) · role 7 · stack 5 · gates 5 · path 3 — Not on Mobileye's Lever board 2026-10-05 - very likely CLOSED; location/gates unknown
+10. **17** [Keysight — Full Stack Dev Student](applications/keysight-full-stack-dev-student.md) · role 5 · stack 2 · gates 7 · path 3 — Hard C#/.NET requirement Roy does not have
+11. **15** [Microsoft — Security Research Intern](applications/microsoft-security-research-intern.md) · role 2 · stack 1 · gates 9 · path 3 — Vulnerability research with no project in the field; cold big-brand
 
 **Gated out (6)** - a hard gate failed; close or drop:
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md) · role 6 · stack 5 · gates 0 · path 2 — GATED: requires at least 2 years remaining until graduation, Roy has about three semesters
@@ -91,10 +92,11 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Waterfall Security Solutions — Full Stack Developer (Student)](applications/waterfall-security-full-stack-developer.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (21)
+### 📝 Not submitted (22)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md)
+- [Amazon Web Services (AWS) — Associate Solutions Architect Internship 2027](applications/aws-associate-solutions-architect-intern-2027.md)
 - [CrowdStrike — Engineering Intern](applications/crowdstrike-engineering-intern.md)
 - [Google — Hardware/Electrical Engineering BS/MS Intern, 2027](applications/google-hardware-electrical-engineering-intern-2027.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
@@ -160,6 +162,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-engineer-student-virtual-platforms.md) | Software Engineer Student, Virtual Platforms, Annapurna Labs | 📝 Not submitted | gated | — | — |
+| [Amazon Web Services (AWS)](applications/aws-associate-solutions-architect-intern-2027.md) | Associate Solutions Architect Internship 2027 | 📝 Not submitted | 27 | — | — |
 | [CrowdStrike](applications/crowdstrike-engineering-intern.md) | Engineering Intern | 📝 Not submitted | gated | — | — |
 | [Google](applications/google-hardware-electrical-engineering-intern-2027.md) | Hardware/Electrical Engineering BS/MS Intern, 2027 | 📝 Not submitted | gated | — | — |
 | [IAI (Israel Aerospace Industries) - Elta](applications/iai-elta-software-student-cpp-embedded-ashdod.md) | Software Development Student - C++ RT Embedded (147020) | 📝 Not submitted | gated | — | — |

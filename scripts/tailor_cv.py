@@ -156,6 +156,8 @@ VARIANTS = {
                            "courses": ["PDP", "LA"]},
     "Monticello": {"focus": "Python developer shipping AI pipelines, agents and full-stack internal tools with "
                             "React."},
+    "AWS_SA": {"grad": True, "focus": "Developer building cloud and generative AI solutions with Python, LLM APIs "
+                                  "and agents."},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},
