@@ -20,7 +20,7 @@ fit_note: Build a CI/CD pipeline (Bitbucket PRs triggering Jenkins jobs that run
 blurb: התמחות DevOps ב-Texas Instruments ברעננה, בקבוצת פיתוח שבבי WiFi ו-MCU: בניית צינור CI/CD שמפעיל עבודות Jenkins מ-pull requests ומריץ כלי אימות חומרה עם משוב אוטומטי. Python, Git, Jenkins.
 verdict: apply
 pitch: משרת סטודנט ברעננה שבונה CI/CD ב-Python ו-Git, ונותנת יתרון למי שעובד עם עוזרי קוד AI. בסיס הנדסי טוב, פחות AI.
-salary_est: כ-60-75 ₪ לשעה (הערכה)
+salary_est: כ-65-95 ₪ לשעה (הערכה: חברות שבבים בינלאומיות)
 ---
 
 ## Stack Required
@@ -38,3 +38,5 @@ No Jenkins or Groovy; CI experience is GitHub Actions on personal projects.
 2026-11-30 - Re-assessed with Roy: verdict `apply` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
 
 2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
+
+2026-11-30 - Pay estimate raised after Roy's check: Glassdoor Israel student pay - Intel 60-100 ILS/h (avg about 90), NVIDIA SW student 71-101, Microsoft intern 64-133 (median 114).
