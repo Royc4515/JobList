@@ -1,8 +1,8 @@
 ---
 company: SkyGini
 role: AI-Native Junior Software Engineer
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-11-30
 found: 2026-11-30
 location: Ramat Gan
 work_model: Not stated (likely on-site / full time)
@@ -10,8 +10,8 @@ scope: Junior, no experience required; not stated as a student position
 jd_link: https://www.linkedin.com/jobs/view/4494282561/
 cv_version: Roy_Carmelli_CV_SkyGini.pdf
 contact:
-follow_up:
-gmail:
+follow_up: 2026-12-14
+gmail: הוגש 30/11 (אישור של רועי בצ׳אט)
 fit_role: 9
 fit_stack: 8
 fit_gates: 6
@@ -31,3 +31,5 @@ None major. No production travel / booking systems experience.
 
 ## Notes
 2026-11-30 - Roy sent the LinkedIn posting (posted a day earlier). Strong fit: AI-native builder role close to home. CV variant `SkyGini` built on the 2026-11-26 base from Drive (one page): full-stack + critical AI use, Data Structures + OOP. No contact at SkyGini in the network map - apply via LinkedIn. Re-styled the same day with `cv_emphasis/SkyGini.json` (CV emphasis method).
+
+2026-11-30 - Roy applied (confirmed by Roy in chat).
