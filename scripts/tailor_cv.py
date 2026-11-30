@@ -154,6 +154,8 @@ VARIANTS = {
     "Marvell_AIResearch": {"focus": "Python developer building data pipelines and AI tools, from RAG assistants "
                                     "to agentic workflows.",
                            "courses": ["PDP", "LA"]},
+    "Monticello": {"focus": "Python developer shipping AI pipelines, agents and full-stack internal tools with "
+                            "React."},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},

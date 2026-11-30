@@ -1,0 +1,54 @@
+[
+ {
+  "phrase": "Available 2-3 days a week",
+  "level": "soft",
+  "why": "honest availability; critique: the role is full time, so visible but not loud"
+ },
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "'Python as the backbone for everything'; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "AI pipelines, agents and full-stack internal tools",
+  "level": "soft",
+  "why": "the three things the role owns, in its own words; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "production-minded LLM work (validated output, fallbacks, cost caps); critique: a claim, soft only"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "'built and shipped AI solutions' - proof of real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "agent orchestration with a business data source (Google Sheet); critique: soft next to the bold link"
+ },
+ {
+  "phrase": "keeps the Google Sheet up to date",
+  "level": "soft",
+  "why": "closest match to extracting structured data from unstructured input (labels, voice notes); critique: same entry has one soft already, the two are not side by side"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "context infrastructure for agents; critique: bold link heads the entry, soft"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "ownership, the posting wants project owners; critique: bold label is a different phrase, no stacking"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list (Python, React); critique: whole-line exception, soft only"
+ }
+]
