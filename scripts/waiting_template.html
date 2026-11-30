@@ -348,6 +348,11 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
 .q-pill.warn { background: var(--warn-soft); color: var(--warn); }
 .q-when { font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .qrow .cv-slot { grid-column: 1 / -1; }
+.q-extra { grid-column: 1 / -1; display: grid; gap: 8px; }
+.q-pitch { margin: 0; font-size: .95rem; line-height: 1.55; }
+.q-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.q-actions a.btn { text-decoration: none; }
+.q-salary { margin: 0; font-size: .85rem; color: var(--muted); }
 .q-empty { margin: 0; padding: 28px 22px; text-align: center; color: var(--muted); }
 .q-more { text-align: center; font-size: .92rem; color: var(--muted); margin: 0; }
 .q-more a { color: var(--accent); text-decoration: none; font-weight: 600; }
@@ -736,6 +741,24 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       extra || null
     ]);
   }
+  var VERDICT = {
+    "strong": { label: "כדאי מאוד", cls: "good" },
+    "apply": { label: "כדאי", cls: "good" },
+    "long-shot": { label: "סיכוי נמוך, שווה ניסיון", cls: "warn" },
+    "side": { label: "הכנסה צדדית", cls: "" }
+  };
+  // Why apply, the pay estimate, the posting button and the CV slot under each role to apply to.
+  function todoExtra(r) {
+    var url = r.link && /^https?:\/\/\S+$/.test(r.link) ? r.link : "";
+    var go = url ? el("a", { cls: "btn small", href: url, target: "_blank", rel: "noopener", text: "למשרה ולהגשה" }) : null;
+    // The CV slot is repainted from the db, so the posting button sits beside it, not inside.
+    var actions = el("div", { cls: "q-actions" }, [go, cvSlot(r)]);
+    return el("div", { cls: "q-extra" }, [
+      r.pitch ? el("p", { cls: "q-pitch", text: r.pitch }) : null,
+      r.salary ? el("p", { cls: "q-salary", text: "שכר משוער: " + r.salary }) : null,
+      actions
+    ]);
+  }
   function daysText(d) { return d === 0 ? "היום" : d === 1 ? "אתמול" : "לפני " + d + " ימים"; }
 
   function showTab(name) {
@@ -745,7 +768,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       if (!todo.length) qlist.appendChild(el("li", {}, [el("p", { cls: "q-empty", text: "אין כרגע משרות שמחכות להגשה." })]));
       todo.forEach(function (r) {
         var d = daysSince(r.found);
-        qlist.appendChild(qRow(r.company, r, "עוד לא הוגש", "warn", d === null ? "" : "נמצאה " + daysText(d), cvSlot(r)));
+        var v = VERDICT[r.verdict] || { label: "עוד לא הוגש", cls: "warn" };
+        qlist.appendChild(qRow(r.company, r, v.label, v.cls, d === null ? "" : "נמצאה " + daysText(d), todoExtra(r)));
       });
       paintCvs();
     } else {

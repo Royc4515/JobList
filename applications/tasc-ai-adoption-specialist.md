@@ -18,6 +18,9 @@ fit_gates: 2
 fit_path: 6
 fit_note: Training consultants on AI tools plus building simple automations and assistants - Roy's teaching, military training and Claude Code work fit almost exactly; but a finished B.Sc. is mandatory and the role is full time on-site, so the gate likely fails
 blurb: צוות האימוץ של AI בחברת הייעוץ TASC בתל אביב: הדרכות וליווי של יועצים בשימוש בכלי AI, ובניית אוטומציות, עוזרי AI ושיפורי תהליכים.
+verdict: long-shot
+pitch: הדרכת יועצים על כלי AI ובניית אוטומציות - הכי מתאים לכישורי ההדרכה שלך ולשימוש היומי שלך ב-Claude Code.
+salary_est: כ-14-18 אלף ₪ בחודש, משרה מלאה (הערכה)
 ---
 
 ## Stack Required
@@ -31,3 +34,5 @@ No Make / n8n. Everything else matches.
 
 ## Notes
 2026-11-30 - Roy sent the posting (TASC careers page, Manatal). Content fit is unusually strong (training others on AI, Claude Code, teaching and military training), but the degree gate is written as mandatory. Under Roy's rule (apply when the work fits even if a gate fails) it is worth one application with the student status stated up front. No contact at TASC in the network map. CV variant `TASC` built on the 2026-11-26 base and styled with `cv_emphasis/TASC.json`.
+
+2026-11-30 - Re-assessed with Roy: verdict `long-shot` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.

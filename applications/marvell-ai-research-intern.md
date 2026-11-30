@@ -18,6 +18,9 @@ fit_gates: 8
 fit_path: 7
 fit_note: ML/AI for chip-design workflows - data pipelines, prototyping and evaluation in Python; enrolled-student gate passes; RAG and agentic workflows are preferred; gaps are PyTorch/TensorFlow model training and the chip-design domain; Marvell rejected the AI Infrastructure intern application
 blurb: צוות AI Research במארוול בפתח תקווה: מחקר ואב-טיפוס של פתרונות ML ו-AI לתהליכי תכנון ואימות שבבים, וצינורות דאטה וכלים לצוותי ההנדסה. Python.
+verdict: strong
+pitch: משרת סטודנט אמיתית בצוות AI Research, ו-RAG ו-agentic workflows כתובים אצלם ביתרונות. מקדם את הצד של ML ואימון מודלים, עם שם חזק בקו"ח.
+salary_est: כ-55-70 ₪ לשעה (הערכה)
 ---
 
 ## Stack Required
@@ -31,3 +34,5 @@ No deep-learning framework project (PyTorch / TensorFlow); no chip-design backgr
 
 ## Notes
 2026-11-30 - Roy sent the Workday posting (posted a week earlier). Worth applying: the student gate passes and RAG / agentic workflows / data pipelines are named. Route: Workday plus a short email to aramati@marvell.com (Mesayaatech channel), who already has the Chip Validation application. CV variant `Marvell_AIResearch` built on the 2026-11-26 base, styled with `cv_emphasis/Marvell_AIResearch.json`.
+
+2026-11-30 - Re-assessed with Roy: verdict `strong` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.

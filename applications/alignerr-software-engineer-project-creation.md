@@ -18,6 +18,9 @@ fit_gates: 9
 fit_path: 5
 fit_note: Paid to keep building one of Roy's own GitHub projects with a terminal AI coding assistant and pick the better AI answers; code stays his; needs a substantial own project (Fit Check / Leet-for-Berger qualify); side income, not a replacement for a student role
 blurb: פרויקט פרילנס מרחוק ב-Alignerr: ממשיכים לפתח פרויקט אישי מ-GitHub עם עוזר קוד AI בטרמינל, ומדי פעם בוחרים את התשובה הטובה מבין תשובות ה-AI. הקוד נשאר שלך.
+verdict: side
+pitch: משלמים להמשיך לפתח פרויקט שלך (Fit Check / Leet-for-Berger) עם עוזר AI, מהבית ובשעות שלך. כסף בצד, לא שורה בקו"ח.
+salary_est: כ-25-50 $ לשעה (הערכה)
 ---
 
 ## Stack Required
@@ -31,3 +34,5 @@ None.
 
 ## Notes
 2026-11-30 - Roy sent the LinkedIn posting (16 hours old). Roy already has an Alignerr account (2026-11-22, Software Engineer - AI Training). Strong fit: he codes daily with Claude Code in the terminal on his own projects. Apply through the same Alignerr account; pick one repo (Fit Check or Leet-for-Berger), public or shareable, with no keys in its history.
+
+2026-11-30 - Re-assessed with Roy: verdict `side` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.

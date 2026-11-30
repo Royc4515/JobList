@@ -18,6 +18,9 @@ fit_gates: 8
 fit_path: 7
 fit_note: Production services, APIs and data pipelines that bring quant models to trading; graduation gate Dec 2027 - Jul 2028 passes (Feb 2028); Python/C++/Java and DS fit; probability, statistics and numerical computing are thinner; second of the two allowed Tel Aviv applications
 blurb: התמחות פיתוח כמותי בקרן Millennium בתל אביב: מערכות פרודקשן להרצת מודלים, APIs ושירותים למערכות מסחר, וצינורות דאטה ל-back-testing וסימולציה. Python, C++ או Java.
+verdict: apply
+pitch: תנאי הסף עובר בדיוק, הנדסת פרודקשן ברמה גבוהה ושם חזק מאוד בקו"ח. ההגשה השנייה שמותר לתל אביב.
+salary_est: כ-100-150 ₪ לשעה (הערכה)
 ---
 
 ## Stack Required
@@ -31,3 +34,5 @@ No finance or numerical-computing projects; C++ only from coursework and the Wol
 
 ## Notes
 2026-11-30 - Roy sent the posting. The graduation window fits exactly and the work is production engineering, not research. Uses the second allowed Tel Aviv application. CV variant `Millennium_QD` (Python and C++ focus, Data Structures + Linear Algebra + Calculus) built on the 2026-11-26 base, styled with `cv_emphasis/Millennium_QD.json`.
+
+2026-11-30 - Re-assessed with Roy: verdict `apply` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
