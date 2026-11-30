@@ -30,4 +30,4 @@ None major. No production travel / booking systems experience.
 - Posted as a junior role, likely full time; Roy needs part-time alongside studies - say it up front.
 
 ## Notes
-2026-11-30 - Roy sent the LinkedIn posting (posted a day earlier). Strong fit: AI-native builder role close to home. CV variant `SkyGini` built on the 2026-11-26 base from Drive (one page): full-stack + critical AI use, Data Structures + OOP. No contact at SkyGini in the network map - apply via LinkedIn.
+2026-11-30 - Roy sent the LinkedIn posting (posted a day earlier). Strong fit: AI-native builder role close to home. CV variant `SkyGini` built on the 2026-11-26 base from Drive (one page): full-stack + critical AI use, Data Structures + OOP. No contact at SkyGini in the network map - apply via LinkedIn. Re-styled the same day with `cv_emphasis/SkyGini.json` (CV emphasis method).

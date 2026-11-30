@@ -152,6 +152,9 @@ VARIANTS = {
     "SkyGini": {"focus": "Full-stack developer shipping React, Node.js and TypeScript apps, using AI tools "
                          "critically.",
                 "courses": ["DS", "OOP"]},
+    "Helfy": {"focus": "Full-stack developer building React and Node.js apps and AI automation "
+                       "workflows.",
+              "courses": ["DS", "OOP"]},
     "Scotty": {"focus": "AI engineer building agents, MCP integrations and skills, coding daily with "
                         "Claude Code."},
 }
