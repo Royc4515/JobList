@@ -78,7 +78,9 @@ read by all viewers, written by editors - Roy updates a stage from the page) and
 `advice/<company_key>` (`{who, how}`, read and written by editors only: named contacts and
 the ask, never shown to Shay or other viewers) and `private/<role id>` (`{links: [{label, url}]}`, editors
 only: home-assignment, test or interview-invite links for an advanced stage, added from the page or
-by a session). A role whose notes name a `prep/<dir>/` kit gets a public "ערכת הכנה" button. The
+by a session; plus `interview: {when, with, format, where}` - the scheduled interview, shown as a
+card with "הוספה ליומן Google" and an .ics download, and as a date badge on the row; saving it also
+moves the role's `progress` to interview). A role whose notes name a `prep/<dir>/` kit gets a public "ערכת הכנה" button. The
 role id is the application file stem.
 At the start of a session, list `progress` and copy any newer stage into the matching
 `applications/*.md` (status + dated note), then rebuild and republish. Keep `advice` current

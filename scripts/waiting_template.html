@@ -339,7 +339,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
 .q-role { font-size: .97rem; color: var(--muted); overflow-wrap: anywhere; }
 .q-role a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .q-role a:hover { color: var(--accent); text-decoration-color: currentColor; }
-.q-side { display: grid; justify-items: end; gap: 4px; text-align: end; }
+.q-side { max-width: 46vw; display: grid; justify-items: end; gap: 4px; text-align: end; }
 .q-pill {
   font: 600 .85rem/1.3 var(--font); padding: 4px 11px; border-radius: 999px; white-space: nowrap;
   background: var(--fill); color: var(--ink);
@@ -387,6 +387,11 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
 .prog select, .prog input { font: inherit; font-size: .88rem; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card, #fff); color: var(--ink); }
 .prog input { flex: 1 1 180px; min-width: 0; }
 .prog-label { color: var(--muted); width: 100%; }
+.iv-card { display: grid; gap: 4px; padding: 12px 14px; border-radius: 12px; background: var(--good-soft); }
+.iv-card h4 { margin: 0 0 2px; font-size: .95rem; color: var(--good); }
+.iv-card p { margin: 0; font-size: .92rem; }
+.iv-card .iv-when { font-weight: 700; font-size: 1rem; }
+.iv-card a.btn { justify-self: start; text-decoration: none; margin-top: 4px; }
 .stage-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: .88rem; }
 .stage-links a.btn, .q-actions a.btn { text-decoration: none; }
 .q-updated { font-size: .8rem; color: var(--good); }
@@ -804,6 +809,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
   var progress = {};     // progress/<role id> = {status, note, date}, written from this page by Roy
   var advice = {};       // advice/<company_key> = {who, how}: private, readable by editors only
   var privLinks = {};    // private/<role id> = {links: [{label, url}]}: stage links (home assignment, invite), editors only
+  var privIv = {};       // private/<role id>.interview = {when, with, format, where}: the scheduled interview, editors only
   var privateCol = null;
   var isEditor = false;
   var progressCol = null;
@@ -866,6 +872,89 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     return el("div", { cls: "stage-links" }, [el("span", { cls: "prog-label", text: "קישורים לשלב (רק לי)" })].concat(
       list.map(function (l) { return el("a", { cls: "btn small", href: l.url, target: "_blank", rel: "noopener", text: l.label || "קישור" }); })));
   }
+  function fmtWhen(w) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?$/.exec(w || "");
+    if (!m) return w || "";
+    var d = new Date(+m[1], +m[2] - 1, +m[3]);
+    var days = ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת"];
+    var diff = Math.round((d - today) / DAY);
+    var rel = diff === 0 ? " (היום)" : diff === 1 ? " (מחר)" : diff > 1 ? " (בעוד " + diff + " ימים)" : " (עבר)";
+    return "יום " + days[d.getDay()] + " " + m[3] + "/" + m[2] + (m[4] ? " בשעה " + m[4] + ":" + m[5] : "") + rel;
+  }
+  // "Add to calendar": a Google Calendar link (works on the phone) and an .ics file for any calendar.
+  // The time typed is Israel time; the event is one hour long.
+  function calParts(iv) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(iv.when || "");
+    if (!m) return null;
+    var start = new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]);
+    var end = new Date(start.getTime() + 3600000);
+    function stamp(d) {
+      return d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0") +
+        "T" + String(d.getHours()).padStart(2, "0") + String(d.getMinutes()).padStart(2, "0") + "00";
+    }
+    return { start: stamp(start), end: stamp(end) };
+  }
+  function calendarButtons(r, iv) {
+    var t = calParts(iv);
+    if (!t) return [];
+    var title = "ראיון - " + r.company + (r.role ? " (" + r.role + ")" : "");
+    var details = [iv.with ? "עם: " + iv.with : "", iv.format ? "פורמט: " + iv.format : "", r.link ? "המשרה: " + r.link : ""].filter(Boolean).join("\n");
+    var gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) +
+      "&dates=" + t.start + "/" + t.end + "&ctz=Asia/Jerusalem&details=" + encodeURIComponent(details) +
+      "&location=" + encodeURIComponent(iv.where || "");
+    var out = [el("a", { cls: "btn small line", href: gcal, target: "_blank", rel: "noopener", text: "הוספה ליומן Google" })];
+    if (downloads) {
+      out.push(button("line small", ICON_DOWN, "קובץ יומן (.ics)", async function () {
+        function esc(v) { return String(v).replace(/[\\;,]/g, function (c) { return "\\" + c; }).replace(/\n/g, "\\n"); }
+        var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//roy-jobs//he", "BEGIN:VEVENT",
+          "UID:" + r.id + "-" + t.start + "@roy-jobs", "DTSTAMP:" + t.start,
+          "DTSTART;TZID=Asia/Jerusalem:" + t.start, "DTEND;TZID=Asia/Jerusalem:" + t.end,
+          "SUMMARY:" + esc(title), "DESCRIPTION:" + esc(details), "LOCATION:" + esc(iv.where || ""),
+          "BEGIN:VALARM", "TRIGGER:-PT1H", "ACTION:DISPLAY", "DESCRIPTION:" + esc(title), "END:VALARM",
+          "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+        try { await downloads.save({ filename: "interview-" + r.id + ".ics", data: new Blob([ics], { type: "text/calendar" }) }); }
+        catch (e) { if (!(e && e.code === "declined")) toast("ההורדה לא הצליחה"); }
+      }));
+    }
+    return out;
+  }
+  // The scheduled interview: when, with whom, format and where (link or address). Editors only.
+  function interviewCard(r) {
+    var iv = privIv[r.id];
+    if (!iv || !(iv.when || iv.with || iv.where)) return null;
+    var where = /^https:\/\/\S+$/.test(iv.where)
+      ? el("a", { cls: "btn small", href: iv.where, target: "_blank", rel: "noopener", text: "קישור לראיון" })
+      : iv.where ? el("span", { text: iv.where }) : null;
+    var cal = calendarButtons(r, iv);
+    return el("div", { cls: "iv-card" }, [
+      el("h4", { text: "ראיון נקבע (רק לי)" }),
+      iv.when ? el("p", { cls: "iv-when", text: fmtWhen(iv.when) }) : null,
+      iv.with ? el("p", { text: "עם: " + iv.with }) : null,
+      iv.format ? el("p", { text: "פורמט: " + iv.format }) : null,
+      el("div", { cls: "q-actions" }, [where].concat(cal))
+    ]);
+  }
+  function interviewForm(r) {
+    var iv = privIv[r.id] || {};
+    var when = el("input", { type: "datetime-local", "aria-label": "מועד הראיון" }); when.value = iv.when || "";
+    var who = el("input", { type: "text", maxlength: "120", placeholder: "מראיין/ת ותפקיד", "aria-label": "עם מי" }); who.value = iv.with || "";
+    var fmt = el("select", { "aria-label": "פורמט" }, ["", "זום / וידאו", "טלפון", "פרונטלי", "מבחן בית", "ראיון AI"].map(function (o) {
+      var opt = el("option", { value: o, text: o || "פורמט" }); if (o === iv.format) opt.selected = true; return opt;
+    }));
+    var where = el("input", { type: "text", maxlength: "300", placeholder: "קישור (https://) או כתובת", "aria-label": "איפה" }); where.value = iv.where || "";
+    var save = el("button", { type: "button", cls: "btn small line", text: "שמירת פרטי ראיון" });
+    save.addEventListener("click", async function () {
+      var data = { when: when.value, with: who.value.trim(), format: fmt.value, where: where.value.trim() };
+      try {
+        await privateCol.doc(r.id).set({ links: privLinks[r.id] || [], interview: data });
+        if (progressCol && r.stage.rank > 1 && r.status !== "rejected") {
+          await progressCol.doc(r.id).set({ status: "interview", note: r.note || "", date: isoToday(), company: r.company, role: r.role });
+        }
+        toast("פרטי הראיון נשמרו");
+      } catch (e) { toast("לא נשמר. נסו שוב"); }
+    });
+    return el("div", { cls: "prog" }, [el("span", { cls: "prog-label", text: "נקבע ראיון? מועד, מראיין, פורמט וקישור (רק לי)" }), when, who, fmt, where, save]);
+  }
   function linkForm(r) {
     var label = el("input", { type: "text", maxlength: "60", placeholder: "שם (למשל: מבחן בית)", "aria-label": "שם הקישור" });
     var url = el("input", { type: "url", placeholder: "https://...", "aria-label": "כתובת" });
@@ -874,7 +963,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       var u = url.value.trim();
       if (!/^https:\/\/\S+$/.test(u)) { toast("צריך כתובת שמתחילה ב-https://"); return; }
       var next = (privLinks[r.id] || []).concat([{ label: label.value.trim().slice(0, 60) || "קישור", url: u }]).slice(-8);
-      try { await privateCol.doc(r.id).set({ links: next }); toast("הקישור נשמר"); }
+      try { await privateCol.doc(r.id).set(Object.assign({ links: next }, privIv[r.id] ? { interview: privIv[r.id] } : {})); toast("הקישור נשמר"); }
       catch (e) { toast("הקישור לא נשמר. נסו שוב"); }
     });
     return el("div", { cls: "prog" }, [el("span", { cls: "prog-label", text: "קישור לשלב: מבחן בית, זימון לראיון וכו׳ (רק לי)" }), label, url, add]);
@@ -909,9 +998,11 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
         r.prep && /^https:\/\//.test(r.prep) ? el("a", { cls: "btn small soft", href: r.prep, target: "_blank", rel: "noopener", text: "ערכת הכנה" }) : null,
         cvSlot(r)
       ]),
+      interviewCard(r),
       stageLinks(r),
       talkBoxNode,
       isEditor && progressCol ? progressForm(r) : null,
+      isEditor && privateCol ? interviewForm(r) : null,
       isEditor && privateCol ? linkForm(r) : null
     ]);
   }
@@ -928,6 +1019,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     row.classList.add("openable");
     row.querySelector(".q-side").appendChild(toggle);
     if (r.updated) row.querySelector(".q-side").appendChild(el("span", { cls: "q-updated", text: "עודכן " + fmtDate(r.updated) }));
+    var ivw = privIv[r.id] && privIv[r.id].when;
+    if (ivw && parseDate(ivw.slice(0, 10)) >= today) row.querySelector(".q-side").appendChild(el("span", { cls: "q-pill good", text: "ראיון " + ivw.slice(8, 10) + "/" + ivw.slice(5, 7) + (ivw.length > 10 ? "\u200F, " + ivw.slice(11, 16) : "") }));
     function setOpen(open) {
       detail.hidden = !open;
       row.classList.toggle("open", open);
@@ -1163,6 +1256,17 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
             .map(function (l) { return { label: typeof l.label === "string" ? l.label.slice(0, 60) : "", url: l.url }; });
         });
         privLinks = next;
+        var iv = {};
+        snap.docs.forEach(function (d) {
+          var v = d.data() && d.data().interview;
+          if (v && typeof v === "object") iv[d.id] = {
+            when: typeof v.when === "string" ? v.when.slice(0, 16) : "",
+            with: typeof v.with === "string" ? v.with.slice(0, 120) : "",
+            format: typeof v.format === "string" ? v.format.slice(0, 60) : "",
+            where: typeof v.where === "string" ? v.where.slice(0, 300) : ""
+          };
+        });
+        privIv = iv;
         refreshAdvice();
       }, function () { privateCol = null; privLinks = {}; });
       refreshAdvice();
