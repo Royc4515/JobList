@@ -60,6 +60,15 @@ class Collect(unittest.TestCase):
         for key in ("contact", "gmail", "fit_role", "_file"):
             self.assertNotIn(key, entry)
 
+    def test_role_id_is_db_safe_file_stem(self):
+        e = collect([app(file="applications/acme-ai dev+intern.md")])[0]
+        self.assertEqual(e["id"], "acme-ai-dev-intern")
+        self.assertRegex(e["id"], r"^[A-Za-z0-9_-]+$")
+
+    def test_follow_up_exported_as_iso_only(self):
+        self.assertEqual(collect([app(follow_up="2026-12-15")])[0]["follow_up"], "2026-12-15")
+        self.assertEqual(collect([app(follow_up="soon")])[0]["follow_up"], "")
+
     def test_blurb_passed_through_and_optional(self):
         self.assertEqual(collect([app(blurb="  פיתוח backend  ")])[0]["blurb"], "פיתוח backend")
         self.assertEqual(collect([app()])[0]["blurb"], "")
@@ -175,8 +184,8 @@ class CollectTodo(unittest.TestCase):
             fit_path="7", fit_note="Omer referral note", blurb="public blurb",
             location="Haifa", jd_link="https://x.io/j")],
             {"applications/t.md": "Omer Barda body-secret"})[0]
-        self.assertEqual(set(entry), {"company", "role", "location", "blurb", "link", "found", "cv",
-                                      "pitch", "salary", "verdict"})
+        self.assertEqual(set(entry), {"id", "company", "role", "location", "blurb", "link", "found",
+                                      "cv", "pitch", "salary", "verdict"})
         blob = repr(entry)
         for secret in ("Dana", "gmail-secret", "Omer", "body-secret"):
             self.assertNotIn(secret, blob)
