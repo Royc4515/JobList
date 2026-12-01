@@ -387,6 +387,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
 .prog select, .prog input { font: inherit; font-size: .88rem; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card, #fff); color: var(--ink); }
 .prog input { flex: 1 1 180px; min-width: 0; }
 .prog-label { color: var(--muted); width: 100%; }
+.stage-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: .88rem; }
+.stage-links a.btn, .q-actions a.btn { text-decoration: none; }
 .q-updated { font-size: .8rem; color: var(--good); }
 .q-empty { margin: 0; padding: 28px 22px; text-align: center; color: var(--muted); }
 .q-more { text-align: center; font-size: .92rem; color: var(--muted); margin: 0; }
@@ -801,6 +803,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
   // ---- Applied roles: expandable rows (stage, details, CV, "talk to someone?", progress) ----
   var progress = {};     // progress/<role id> = {status, note, date}, written from this page by Roy
   var advice = {};       // advice/<company_key> = {who, how}: private, readable by editors only
+  var privLinks = {};    // private/<role id> = {links: [{label, url}]}: stage links (home assignment, invite), editors only
+  var privateCol = null;
   var isEditor = false;
   var progressCol = null;
   var openIds = {};
@@ -855,6 +859,26 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     });
     return el("div", { cls: "prog" }, [el("span", { cls: "prog-label", text: "עדכון שלב (רק לי)" }), sel, note, save]);
   }
+  // Links for the current stage (home assignment, interview invite, test): private, editors only.
+  function stageLinks(r) {
+    var list = (privLinks[r.id] || []).filter(function (l) { return /^https:\/\//.test(l.url); });
+    if (!list.length) return null;
+    return el("div", { cls: "stage-links" }, [el("span", { cls: "prog-label", text: "קישורים לשלב (רק לי)" })].concat(
+      list.map(function (l) { return el("a", { cls: "btn small", href: l.url, target: "_blank", rel: "noopener", text: l.label || "קישור" }); })));
+  }
+  function linkForm(r) {
+    var label = el("input", { type: "text", maxlength: "60", placeholder: "שם (למשל: מבחן בית)", "aria-label": "שם הקישור" });
+    var url = el("input", { type: "url", placeholder: "https://...", "aria-label": "כתובת" });
+    var add = el("button", { type: "button", cls: "btn small line", text: "הוספת קישור" });
+    add.addEventListener("click", async function () {
+      var u = url.value.trim();
+      if (!/^https:\/\/\S+$/.test(u)) { toast("צריך כתובת שמתחילה ב-https://"); return; }
+      var next = (privLinks[r.id] || []).concat([{ label: label.value.trim().slice(0, 60) || "קישור", url: u }]).slice(-8);
+      try { await privateCol.doc(r.id).set({ links: next }); toast("הקישור נשמר"); }
+      catch (e) { toast("הקישור לא נשמר. נסו שוב"); }
+    });
+    return el("div", { cls: "prog" }, [el("span", { cls: "prog-label", text: "קישור לשלב: מבחן בית, זימון לראיון וכו׳ (רק לי)" }), label, url, add]);
+  }
   function detailPanel(r) {
     var facts = [
       r.applied ? ["הוגש", fmtDate(r.applied)] : null,
@@ -882,10 +906,13 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       facts.length ? el("ul", { cls: "q-facts" }, facts) : null,
       el("div", { cls: "q-actions" }, [
         url ? el("a", { cls: "btn small line", href: url, target: "_blank", rel: "noopener", text: "פתיחת המשרה" }) : null,
+        r.prep && /^https:\/\//.test(r.prep) ? el("a", { cls: "btn small soft", href: r.prep, target: "_blank", rel: "noopener", text: "ערכת הכנה" }) : null,
         cvSlot(r)
       ]),
+      stageLinks(r),
       talkBoxNode,
-      isEditor && progressCol ? progressForm(r) : null
+      isEditor && progressCol ? progressForm(r) : null,
+      isEditor && privateCol ? linkForm(r) : null
     ]);
   }
   function appliedRow(r0) {
@@ -1127,6 +1154,17 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
         advice = next;
         refreshAdvice();
       }, function () { advice = {}; });
+      privateCol = db.collection("private");
+      privateCol.onSnapshot(function (snap) {
+        var next = {};
+        snap.docs.forEach(function (d) {
+          var v = d.data();
+          if (v && Array.isArray(v.links)) next[d.id] = v.links.filter(function (l) { return l && typeof l.url === "string"; })
+            .map(function (l) { return { label: typeof l.label === "string" ? l.label.slice(0, 60) : "", url: l.url }; });
+        });
+        privLinks = next;
+        refreshAdvice();
+      }, function () { privateCol = null; privLinks = {}; });
       refreshAdvice();
     }
   }

@@ -108,6 +108,18 @@ def referred_files(leads):
     }
 
 
+PREP_DIR = re.compile(r"prep/([A-Za-z0-9_-]+)")
+REPO_TREE = "https://github.com/Royc4515/JobList/tree/main/prep/"
+
+
+def prep_link(body):
+    """Link to the role's prep kit (prep/<dir>/ in this public repo), if its notes name one."""
+    for name in PREP_DIR.findall(body):
+        if (ROOT / "prep" / name).is_dir():
+            return REPO_TREE + name
+    return ""
+
+
 def to_entry(app, body, referred):
     contact = app.get("contact", "")
     company = clean_company(app.get("company", ""))
@@ -126,6 +138,7 @@ def to_entry(app, body, referred):
         "posting_closed": bool(CLOSED_PATTERN.search(body)),
         "cv": cv_key(app),
         "follow_up": iso_or_empty(app.get("follow_up")),
+        "prep": prep_link(body),
     }
 
 

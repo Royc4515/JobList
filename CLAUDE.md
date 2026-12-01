@@ -76,11 +76,14 @@ rule-based hint (stage, days waiting, follow-up date) plus the "talked to someon
 Two more db collections back it: `progress/<role id>` (`{status, note, date, company, role}`,
 read by all viewers, written by editors - Roy updates a stage from the page) and
 `advice/<company_key>` (`{who, how}`, read and written by editors only: named contacts and
-the ask, never shown to Shay or other viewers). The role id is the application file stem.
+the ask, never shown to Shay or other viewers) and `private/<role id>` (`{links: [{label, url}]}`, editors
+only: home-assignment, test or interview-invite links for an advanced stage, added from the page or
+by a session). A role whose notes name a `prep/<dir>/` kit gets a public "ערכת הכנה" button. The
+role id is the application file stem.
 At the start of a session, list `progress` and copy any newer stage into the matching
 `applications/*.md` (status + dated note), then rebuild and republish. Keep `advice` current
 from `leads/network-map.md` when contacts change. Publishing with new `capabilities` must
-restate the whole set: assets, db rules (cvs, progress, advice), downloads, user.
+restate the whole set: assets, db rules (cvs, progress, advice, private), downloads, user.
 
 Tailored CV per role: every role on the page has a download button for the CV Roy sent
 (or will send) there. The page reads `cvs/<cv>` = `{asset, file, updated}` from the

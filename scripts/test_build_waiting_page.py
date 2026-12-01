@@ -69,6 +69,13 @@ class Collect(unittest.TestCase):
         self.assertEqual(collect([app(follow_up="2026-12-15")])[0]["follow_up"], "2026-12-15")
         self.assertEqual(collect([app(follow_up="soon")])[0]["follow_up"], "")
 
+    def test_prep_link_only_for_existing_kit(self):
+        got = collect([app(file="applications/a.md"), app(file="applications/b.md")],
+                      bodies={"applications/a.md": "kit: prep/mypas-ai-developer/x.md",
+                              "applications/b.md": "see prep/no-such-kit/"})
+        self.assertEqual(got[0]["prep"], wp.REPO_TREE + "mypas-ai-developer")
+        self.assertEqual(got[1]["prep"], "")
+
     def test_blurb_passed_through_and_optional(self):
         self.assertEqual(collect([app(blurb="  פיתוח backend  ")])[0]["blurb"], "פיתוח backend")
         self.assertEqual(collect([app()])[0]["blurb"], "")
