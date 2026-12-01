@@ -1,7 +1,7 @@
 ---
 company: Marvell
 role: System Chip Validation Intern (2604495)
-status: submitted
+status: rejected
 applied: 2026-10-12
 found: 2026-10-12
 location: Petah Tikva
@@ -11,7 +11,7 @@ jd_link: https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/System-C
 cv_version: Roy_Carmelli_CV_Marvell_Validation.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
 follow_up: 2026-10-22
-gmail: הוגש גם ב-Workday 22/11 (מייל "Marvell | Application Confirmation"); אין תשובה למייל מ-12/10
+gmail: נדחה 29/11 (מייל Workday "Marvell | System Chip Validation Intern")
 fit_role: 5
 fit_stack: 6
 fit_gates: 0
@@ -42,3 +42,5 @@ Python, C++, automation, AI-assisted development, Computer Architecture (only wh
 2026-11-22 - The 2026-10-12 email to aramati@marvell.com is in Gmail (sent). No reply yet; the posting is still live on Workday. Not applied on Workday itself.
 
 2026-11-22 - Applied on Workday as well: "Marvell | Application Confirmation" email received the same day.
+
+2026-11-29 - Rejected: Workday email "Marvell | System Chip Validation Intern" ("after careful consideration...").

@@ -1,7 +1,7 @@
 ---
 company: Upwind
 role: Software Engineer Intern (Backend Engineer - Student Position)
-status: submitted
+status: rejected
 applied: 2026-11-22
 found: 2026-11-22
 location: Ramat Gan
@@ -11,7 +11,7 @@ jd_link: https://www.comeet.com/jobs/upwind/49.004/software-engineer-intern/D6.3
 cv_version: Roy_Carmelli_CV_Upwind_Backend.pdf
 contact:
 follow_up:
-gmail: אישור הגשה מ-Comeet 22/11
+gmail: נדחה 25/11 (מייל Comeet מ-Upwind)
 fit_role: 8
 fit_stack: 7
 fit_gates: 8
@@ -36,3 +36,5 @@ Backend, Python, Node.js, Docker, APIs, data structures.
 2026-11-22 - Roy sent the Comeet posting. Different from the Upwind Cloud Monitoring student role skipped on 2026-10-25 (24/7 shifts). Apply on Comeet; no contact at Upwind in the network map.
 
 2026-11-22 - Submitted (Upwind Comeet "We Got It" email).
+
+2026-11-25 - Rejected: Comeet email from Upwind Security ("decided not to move forward").
