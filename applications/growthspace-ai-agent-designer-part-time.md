@@ -1,7 +1,7 @@
 ---
 company: GrowthSpace
 role: AI Agent Designer (Part-Time)
-status: interview
+status: rejected
 applied: 2026-10-06
 found: 2026-10-05
 location: Tel Aviv (Menachem Begin 154)
@@ -11,7 +11,7 @@ jd_link: https://www.comeet.com/jobs/growthspace/D7.00A/ai-agent-designer-part-t
 cv_version: Roy_Carmelli_CV_GrowthSpace.pdf
 contact: Avi Zadok - ExpertX Implementation Lead (interviewer); Nelly Vilk - recruiter
 follow_up: 2026-10-16
-gmail: ראיון ראשון עם אבי צדוק התקיים 13.10; תשובה עד סוף השבוע, אחר כך 2 מטלות בית וראיון 1-2
+gmail: נדחה 10/11 אחרי ראיון (מייל מנלי, Spark Hire)
 fit_role: 5
 fit_stack: 8
 fit_gates: 7
@@ -55,3 +55,5 @@ Prompt engineering, AI agents, Claude, agent evaluation, JSON.
 - Next steps: an answer by the end of this week (from Avi or Nelly - they interview several candidates a day). Then home assignment 1: analyse a prompt/agent with an AI tool of your choice (1-2 hours) - find the problems, explain the failure and how to fix it. Home assignment 2: an invented customer case study - solve and fix the issue with AI. Then one or two more interviews.
 
 2026-10-13 - Prep kit: prep/growthspace-ai-agent-designer/ (interview-1 notes, research prompt, debrief; home-assignment-coach.md).
+
+2026-11-10 - Rejected after the interview: email from Nelly Vilk ("decided to move forward with other candidates").

@@ -1,7 +1,7 @@
 ---
 company: Amazon
 role: 2027 Software Dev Engineer Intern - Tel Aviv (10592104) / Haifa (10592105)
-status: in-review
+status: rejected
 applied: 2026-11-08
 found: 2026-11-02
 location: Tel Aviv or Haifa
@@ -11,7 +11,7 @@ jd_link: https://www.amazon.jobs/en/jobs/10592104 (Tel Aviv); https://www.amazon
 cv_version: Roy_Carmelli_CV_AmazonSDE.pdf (+ English transcript in the same PDF)
 contact: Omer Barda (referral) - leads/amazon-omer-barda-referral.md
 follow_up:
-gmail: מבחן אונליין הוגש 15/11; ממתין לתשובה
+gmail: נדחה 16/11 לשתי המשרות (TLV 10592104, Haifa 10592105) אחרי המבחן
 fit_role: 8
 fit_stack: 7
 fit_gates: 6
@@ -46,3 +46,5 @@ Software development, backend services, data structures, OOP, Python, TypeScript
 2026-11-10 - Online assessment invite (Amazon Assessments, HackerRank): coding challenge 100 min (2 problems, one in a repo with an AI assistant, proctored, photo ID), work simulation ~45 min, work style survey ~6 min. Due within a week: 2026-11-17. Demo test linked in the email.
 
 2026-11-15 - Online assessment completed (Amazon confirmation email). Waiting for the next step.
+
+2026-11-16 - Rejected for both reqs after the online assessment: "Amazon application: Status update" emails for 10592105 (Haifa) and 10592104 (Tel Aviv).

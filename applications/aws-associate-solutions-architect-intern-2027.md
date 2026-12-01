@@ -1,7 +1,7 @@
 ---
 company: Amazon Web Services (AWS)
 role: Associate Solutions Architect Internship 2027
-status: submitted
+status: in-review
 applied: 2026-12-01
 found: 2026-11-30
 location: Tel Aviv
@@ -11,7 +11,7 @@ jd_link: https://www.linkedin.com/jobs/view/4480540078/
 cv_version: Roy_Carmelli_CV_AWS_SA.pdf
 contact: Omer Barda (Amazon) - leads/amazon-omer-barda-referral.md
 follow_up: 2026-12-15
-gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
+gmail: מבחן אונליין נשלח 30/11 והושלם 1/12 (מייל אישור מאמזון)
 fit_role: 7
 fit_stack: 6
 fit_gates: 7
@@ -42,3 +42,7 @@ No AWS or networking (DNS, VPN, load balancing) experience.
 2026-11-30 - Pay estimate raised after Roy's check: Glassdoor Israel student pay - Intel 60-100 ILS/h (avg about 90), NVIDIA SW student 71-101, Microsoft intern 64-133 (median 114).
 
 2026-12-01 - Roy applied (confirmed by Roy in chat).
+
+2026-11-30 - Amazon sent the online assessment ("Action Required for your AWS Application - Complete Assessment", one week, about 90 minutes).
+
+2026-12-01 - Assessment completed: "Thank you for completing your Amazon Assessment" email, 2026-12-01 00:01 UTC. Waiting for the next step.
