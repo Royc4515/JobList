@@ -1,0 +1,59 @@
+[
+ {
+  "phrase": "Full-stack developer",
+  "level": "strong",
+  "why": "role identity for a Junior Full-Stack Developer posting; critique: strong costs width, re-checked line break"
+ },
+ {
+  "phrase": "AI automation",
+  "level": "soft",
+  "why": "the posting's 'build AI automations' duty; critique: same line as the strong phrase, so soft and not adjacent"
+ },
+ {
+  "phrase": "Available 2-3 days a week",
+  "level": "soft",
+  "why": "honest availability up front; critique: the posting is full time, so it stays soft, not hidden and not loud"
+ },
+ {
+  "phrase": "honors program",
+  "level": "soft",
+  "why": "backs the degree requirement while Roy is still studying; critique: an adjective-level claim, so soft only"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "shows hands-on work with AI model APIs (the posting asks for familiarity with AI models and APIs); critique: sits next to the strong focus line two lines up, so soft"
+ },
+ {
+  "phrase": "all live or open source",
+  "level": "soft",
+  "why": "answers Git / GitHub and 'something you built'; critique: short, no competing emphasis in that line"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "the only real-user proof on the page; critique: a number with its noun, +0.5pt only, no conflict in the entry"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "AI tools and automation keyword; critique: the project name is already a bold link, so this stays soft"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "AI-powered workflows keyword; critique: the entry already leads with a bold link, soft is enough"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "scale of ownership and responsibility; critique: military label next to it is already bold, but the number sits on the next line, no stacking"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "the stack keyword list (Node.js, React); critique: whole-line exception for the stack line, soft only"
+ }
+]

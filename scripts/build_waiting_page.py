@@ -131,7 +131,12 @@ def collect(apps, leads, read_body):
     return [e for e in entries if not e["posting_closed"]]
 
 
+# Roy's own call on a not-submitted role (`verdict:` frontmatter), best first.
+VERDICTS = {"strong": 0, "apply": 1, "long-shot": 2, "side": 3}
+
+
 def to_todo_entry(app):
+    verdict = str(app.get("verdict", "") or "").strip()
     return {
         "company": clean_company(app.get("company", "")),
         "role": app.get("role", "").strip(),
@@ -140,6 +145,9 @@ def to_todo_entry(app):
         "link": public_link(app.get("jd_link")),
         "found": iso_or_empty(app.get("found")),
         "cv": cv_key(app),
+        "pitch": str(app.get("pitch", "") or "").strip(),
+        "salary": str(app.get("salary_est", "") or "").strip(),
+        "verdict": verdict if verdict in VERDICTS else "",
     }
 
 
@@ -163,8 +171,9 @@ def collect_todo(apps, read_body, today):
         if not passes_gates(app) or CLOSED_PATTERN.search(read_body(app["_file"])):
             continue
         out.append(to_todo_entry(app))
-    # Newest find first.
-    return sorted(out, key=lambda e: (e["found"], e["company"], e["role"]), reverse=True)
+    # Best verdict first, then newest find.
+    out.sort(key=lambda e: (e["found"], e["company"], e["role"]), reverse=True)
+    return sorted(out, key=lambda e: VERDICTS.get(e["verdict"], len(VERDICTS)))
 
 
 def _json_block(value):

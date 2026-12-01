@@ -1,0 +1,49 @@
+[
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "Python is the first listed DevOps skill; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "CI pipelines, Git and Docker",
+  "level": "soft",
+  "why": "the internship builds a CI/CD pipeline on Git; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Computer Architecture (C/Assembly)",
+  "level": "soft",
+  "why": "computer architecture is a listed requirement; critique: a course name, soft"
+ },
+ {
+  "phrase": "Data Structures (93)",
+  "level": "soft",
+  "why": "fundamentals; critique: next to another soft course, but separated by the dot, acceptable"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "automated checks and fallbacks; critique: a claim, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "something Roy built and runs for real users; critique: number with its noun, +0.5pt"
+ },
+ {
+  "phrase": "a code judge in 8 languages",
+  "level": "soft",
+  "why": "automated execution and feedback on code - the same shape as running verification tools and returning feedback; critique: soft inside a bold-link entry"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "ownership and teamwork; critique: no stacking with the bold label"
+ },
+ {
+  "phrase": "Tests, CI and Docker",
+  "level": "strong",
+  "why": "the closest direct proof of CI/CD skills on the page; critique: third strong on the page plus one, still within the 2-4 budget, re-checked the line"
+ }
+]

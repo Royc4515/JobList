@@ -146,9 +146,31 @@ VARIANTS = {
     "Millennium_AI": {"grad": True, "focus": "AI engineer building LLM applications, agents and data pipelines in "
                                          "Python.",
                       "courses": ["DS", "PDP"]},
+    "Millennium_QD": {"grad": True, "focus": "Python and C++ developer building production services, APIs and "
+                                         "data pipelines.",
+                      "courses": ["DS", "LA", "CALC"]},
+    "Linnovate": {"focus": "AI developer building LLM agents, RAG pipelines and MCP tools in Python and "
+                           "TypeScript."},
+    "Marvell_AIResearch": {"focus": "Python developer building data pipelines and AI tools, from RAG assistants "
+                                    "to agentic workflows.",
+                           "courses": ["PDP", "LA"]},
+    "Monticello": {"focus": "Python developer shipping AI pipelines, agents and full-stack internal tools with "
+                            "React."},
+    "AWS_SA": {"grad": True, "focus": "Developer building cloud and generative AI solutions with Python, LLM APIs "
+                                  "and agents."},
+    "TI_DevOps": {"focus": "Python developer automating builds and tests with CI pipelines, Git and Docker.",
+                  "courses": ["ARCH", "DS"]},
     "Altera": {"focus": "Python developer building monitoring and automation tools, coding daily with "
                         "Claude Code.",
                "courses": ["ARCH", "DS"]},
+    "SkyGini": {"focus": "Full-stack developer shipping React, Node.js and TypeScript apps, using AI tools "
+                         "critically.",
+                "courses": ["DS", "OOP"]},
+    "Helfy": {"focus": "Full-stack developer building React and Node.js apps and AI automation "
+                       "workflows.",
+              "courses": ["DS", "OOP"]},
+    "TASC": {"focus": "Builds AI agents and automations, and helps others put AI tools to work every "
+                      "day."},
     "Scotty": {"focus": "AI engineer building agents, MCP integrations and skills, coding daily with "
                         "Claude Code."},
 }

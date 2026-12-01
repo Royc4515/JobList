@@ -1,0 +1,59 @@
+[
+ {
+  "phrase": "Available 2-3 days a week",
+  "level": "soft",
+  "why": "honest availability; critique: the role is full time and on-site, so it is visible but not loud"
+ },
+ {
+  "phrase": "AI agents and automations",
+  "level": "strong",
+  "why": "the posting's 'significant advantage': building AI tools, agents or automations; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "helps others put AI tools to work",
+  "level": "soft",
+  "why": "the core of the job - adoption and training; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Excellent interpersonal skills",
+  "level": "soft",
+  "why": "a listed requirement in the posting's own words; critique: a claim, not proof, so soft"
+ },
+ {
+  "phrase": "teaching, tutoring and professional training",
+  "level": "soft",
+  "why": "the job is training others; this line is direct evidence; critique: the line under it is soft too, so only the activity words, not the whole line"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "proof that people actually use what Roy builds; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "hands-on with Claude beyond chat; critique: project name is already a bold link, so soft"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "an AI agent that runs a real workflow (a Google Sheet); critique: soft next to the bold link"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "leading and growing a team - adoption work is people work; critique: bold label sits on another phrase, no stacking"
+ },
+ {
+  "phrase": "trained medics and combat soldiers",
+  "level": "soft",
+  "why": "the posting counts training and mentoring, including military; critique: the 'Training:' label is already bold, so soft only"
+ },
+ {
+  "phrase": "Claude Code, AI agents, MCP and LLM APIs",
+  "level": "soft",
+  "why": "Claude Code is named in the posting; critique: inside the skills block, soft keeps it scannable without shouting"
+ }
+]

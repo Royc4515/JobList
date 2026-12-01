@@ -59,7 +59,11 @@ apply to: `status: not-submitted`, `found:` within `RECENT_DAYS` (7) of the buil
 date (and of the viewing day), `fit_gates > 0`, posting not closed. Public-safe
 fields only (company, role, location, `blurb:`, days since found); no fit scores,
 contacts or referral info, and no "talked to someone" checkbox there. Write a
-`blurb:` for each such role. The section is hidden when empty. The
+`blurb:` for each such role. Each to-apply row also shows Roy's decision aid, from optional
+frontmatter: `verdict:` (`strong | apply | long-shot | side`, sorts the list and sets the pill),
+`pitch:` (1-2 Hebrew sentences on why it is worth applying - positive, public-safe, no gaps,
+scores or referral info) and `salary_est:` (an estimate, marked as one), plus a
+"למשרה ולהגשה" button to the posting. The section is hidden when empty. The
 per-company "talked to someone there" checkbox lives in the Artifact's db
 (`contacts/<company_key>`, `{talked, company}`), not in the repo; republish without
 `capabilities` so the stored declaration (db with a `cvs` rule, user, assets, downloads)

@@ -157,13 +157,26 @@ class CollectTodo(unittest.TestCase):
                          self.fresh("applications/b.md", role="New", found="2026-10-03")])
         self.assertEqual([e["role"] for e in got], ["New", "Old"])
 
+    def test_verdict_orders_and_unknown_dropped(self):
+        got = self.todo([self.fresh("applications/a.md", role="Side", verdict="side"),
+                         self.fresh("applications/b.md", role="Strong", verdict="strong"),
+                         self.fresh("applications/c.md", role="None"),
+                         self.fresh("applications/d.md", role="Odd", verdict="maybe-later")])
+        self.assertEqual([e["role"] for e in got][:2], ["Strong", "Side"])
+        self.assertEqual({e["role"]: e["verdict"] for e in got}["Odd"], "")
+
+    def test_pitch_and_salary_passed_through(self):
+        e = self.todo([self.fresh(pitch="why apply", salary_est="60 per hour")])[0]
+        self.assertEqual((e["pitch"], e["salary"]), ("why apply", "60 per hour"))
+
     def test_only_public_fields_exported(self):
         entry = self.todo([self.fresh(
             contact="Dana referral", gmail="gmail-secret", fit_role="9", fit_stack="8",
             fit_path="7", fit_note="Omer referral note", blurb="public blurb",
             location="Haifa", jd_link="https://x.io/j")],
             {"applications/t.md": "Omer Barda body-secret"})[0]
-        self.assertEqual(set(entry), {"company", "role", "location", "blurb", "link", "found", "cv"})
+        self.assertEqual(set(entry), {"company", "role", "location", "blurb", "link", "found", "cv",
+                                      "pitch", "salary", "verdict"})
         blob = repr(entry)
         for secret in ("Dana", "gmail-secret", "Omer", "body-secret"):
             self.assertNotIn(secret, blob)

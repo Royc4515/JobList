@@ -1,0 +1,54 @@
+[
+ {
+  "phrase": "cloud and generative AI solutions",
+  "level": "strong",
+  "why": "the internship is about designing cloud and GenAI solutions; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "LLM APIs",
+  "level": "soft",
+  "why": "preferred: building with LLM APIs, agents or AI coding assistants; critique: same line as the strong phrase, soft"
+ },
+ {
+  "phrase": "2024 - 2028 (expected)",
+  "level": "soft",
+  "why": "the gate: graduating in 2027 or 2028; critique: soft on the degree line"
+ },
+ {
+  "phrase": "Native English and Hebrew",
+  "level": "soft",
+  "why": "both are C1 requirements; critique: a fact, but a language line, so soft"
+ },
+ {
+  "phrase": "Excellent interpersonal skills",
+  "level": "soft",
+  "why": "the role presents to customers; critique: a claim, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a deployed solution real people use; critique: number with its noun, +0.5pt"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "agents and AI tooling; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "serverless",
+  "level": "soft",
+  "why": "the only cloud-architecture word in the projects; critique: one word inside a bold-link entry, soft"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "working under pressure with people, valued for customer-facing work; critique: no stacking with the bold label"
+ },
+ {
+  "phrase": "Tests, CI and Docker",
+  "level": "soft",
+  "why": "closest to systems and infrastructure knowledge; critique: soft in the skills block"
+ }
+]

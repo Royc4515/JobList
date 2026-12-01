@@ -1,0 +1,49 @@
+[
+ {
+  "phrase": "AI developer",
+  "level": "strong",
+  "why": "role identity for an AI Product Builder; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "LLM agents, RAG pipelines and MCP tools",
+  "level": "soft",
+  "why": "the posting's core: agents, RAG and MCP; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "closest proof on the page to evaluation and quality control of LLM output; critique: a claim, soft only"
+ },
+ {
+  "phrase": "AI assistant built on its content",
+  "level": "soft",
+  "why": "a RAG assistant over real data - the must-have; critique: the entry already has a strong number, so soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "the agent runs in production with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "MCP is named in the nice-to-haves; critique: bold link heads the entry, soft"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "an agent with tools over real data (a Google Sheet); critique: soft next to the bold link"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "ownership and working with stakeholders; critique: the bold label is a different phrase, no stacking"
+ },
+ {
+  "phrase": "Claude Code, AI agents, MCP and LLM APIs",
+  "level": "soft",
+  "why": "agent SDKs, MCP and LLM APIs in the posting; critique: soft keeps the skills block calm"
+ }
+]
