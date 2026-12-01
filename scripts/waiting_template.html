@@ -881,7 +881,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     var rel = diff === 0 ? " (היום)" : diff === 1 ? " (מחר)" : diff > 1 ? " (בעוד " + diff + " ימים)" : " (עבר)";
     return "יום " + days[d.getDay()] + " " + m[3] + "/" + m[2] + (m[4] ? " בשעה " + m[4] + ":" + m[5] : "") + rel;
   }
-  // "Add to calendar": a Google Calendar link (works on the phone) and an .ics file for any calendar.
+  // "Add to calendar": Google Calendar and Outlook links (artifacts cannot save .ics files).
   // The time typed is Israel time; the event is one hour long.
   function calParts(iv) {
     var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(iv.when || "");
@@ -903,19 +903,10 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       "&dates=" + t.start + "/" + t.end + "&ctz=Asia/Jerusalem&details=" + encodeURIComponent(details) +
       "&location=" + encodeURIComponent(iv.where || "");
     var out = [el("a", { cls: "btn small line", href: gcal, target: "_blank", rel: "noopener", text: "הוספה ליומן Google" })];
-    if (downloads) {
-      out.push(button("line small", ICON_DOWN, "קובץ יומן (.ics)", async function () {
-        function esc(v) { return String(v).replace(/[\\;,]/g, function (c) { return "\\" + c; }).replace(/\n/g, "\\n"); }
-        var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//roy-jobs//he", "BEGIN:VEVENT",
-          "UID:" + r.id + "-" + t.start + "@roy-jobs", "DTSTAMP:" + t.start,
-          "DTSTART;TZID=Asia/Jerusalem:" + t.start, "DTEND;TZID=Asia/Jerusalem:" + t.end,
-          "SUMMARY:" + esc(title), "DESCRIPTION:" + esc(details), "LOCATION:" + esc(iv.where || ""),
-          "BEGIN:VALARM", "TRIGGER:-PT1H", "ACTION:DISPLAY", "DESCRIPTION:" + esc(title), "END:VALARM",
-          "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-        try { await downloads.save({ filename: "interview-" + r.id + ".ics", data: new Blob([ics], { type: "text/calendar" }) }); }
-        catch (e) { if (!(e && e.code === "declined")) toast("ההורדה לא הצליחה"); }
-      }));
-    }
+    var outlook = "https://outlook.live.com/calendar/0/deeplink/compose?subject=" + encodeURIComponent(title) +
+      "&startdt=" + iv.when + ":00&enddt=" + t.end.slice(0, 4) + "-" + t.end.slice(4, 6) + "-" + t.end.slice(6, 8) + "T" + t.end.slice(9, 11) + ":" + t.end.slice(11, 13) + ":00" +
+      "&body=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(iv.where || "");
+    out.push(el("a", { cls: "btn small line", href: outlook, target: "_blank", rel: "noopener", text: "Outlook" }));
     return out;
   }
   // The scheduled interview: when, with whom, format and where (link or address). Editors only.
