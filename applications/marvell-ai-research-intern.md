@@ -1,8 +1,8 @@
 ---
 company: Marvell
 role: AI research intern (2605267)
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-01
 found: 2026-11-30
 location: Petah Tikva
 work_model: On-site
@@ -10,8 +10,8 @@ scope: Intern, enrolled students
 jd_link: https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267
 cv_version: Roy_Carmelli_CV_Marvell_AIResearch.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
-follow_up:
-gmail:
+follow_up: 2026-12-15
+gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 7
 fit_stack: 7
 fit_gates: 8
@@ -40,3 +40,5 @@ No deep-learning framework project (PyTorch / TensorFlow); no chip-design backgr
 2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
 
 2026-11-30 - Pay estimate raised after Roy's check: Glassdoor Israel student pay - Intel 60-100 ILS/h (avg about 90), NVIDIA SW student 71-101, Microsoft intern 64-133 (median 114).
+
+2026-12-01 - Roy applied (confirmed by Roy in chat).

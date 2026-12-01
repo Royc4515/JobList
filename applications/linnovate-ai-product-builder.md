@@ -1,8 +1,8 @@
 ---
 company: Linnovate
 role: AI Product Builder
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-01
 found: 2026-11-30
 location: Bnei Brak
 work_model: Hybrid, full time
@@ -10,8 +10,8 @@ scope: Full time; LinkedIn says Mid-Senior; 1+ years in data analysis / automati
 jd_link: https://www.linkedin.com/jobs/view/4484926367/
 cv_version: Roy_Carmelli_CV_Linnovate.pdf
 contact:
-follow_up:
-gmail:
+follow_up: 2026-12-15
+gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 9
 fit_stack: 8
 fit_gates: 4
@@ -38,3 +38,7 @@ No formal eval sets / LLM-as-a-judge work; no n8n.
 2026-11-30 - Re-assessed with Roy: verdict `apply` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
 
 2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
+
+2026-12-01 - Roy applied (confirmed by Roy in chat).
+
+2026-12-01 - Linnovate form: salary expectation 16,000-18,000 NIS/month full-time equivalent.

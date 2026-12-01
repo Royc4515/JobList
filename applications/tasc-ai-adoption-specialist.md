@@ -1,8 +1,8 @@
 ---
 company: TASC
 role: AI Adoption Specialist
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-01
 found: 2026-11-30
 location: Tel Aviv
 work_model: On-site, full time
@@ -10,8 +10,8 @@ scope: Entry level, full time; B.Sc. mandatory
 jd_link: https://tasc-consulting.careers-page.com/jobs/63c2fc69-be81-4de5-8153-4acc709cbbf6
 cv_version: Roy_Carmelli_CV_TASC.pdf
 contact:
-follow_up:
-gmail:
+follow_up: 2026-12-15
+gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 9
 fit_stack: 8
 fit_gates: 2
@@ -38,3 +38,5 @@ No Make / n8n. Everything else matches.
 2026-11-30 - Re-assessed with Roy: verdict `long-shot` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
 
 2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
+
+2026-12-01 - Roy applied (confirmed by Roy in chat).
