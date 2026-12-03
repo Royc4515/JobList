@@ -28,6 +28,7 @@ person who works there, used to, or knows someone there? A warm intro beats a co
 | IAI | Nitay (Mesayaatech reservist channel) | iai-mesayaatech-nitay.md |
 | Atera / NiCE | Shay Kopilevich | atera-ex-nice-shay.md |
 | Droxi.ai | Tomer Shmargad | tomer-shmargad-cafe.md |
+| Tech recruiting (Netanya-area client) | Eliya Tamam, tech talent acquisition (LinkedIn) | eliya-tamam-recruiter.md |
 
 ## Is a contact worth activating? (Roy's filter, 2026-10-17)
 **Roy's rule: up to the second circle.** A contact is worth activating only if they are the one who hires (recruiter, hiring manager, an employee who can refer), or they are one phone call away from that person. Anyone further out is not worth activating.
