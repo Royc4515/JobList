@@ -28,6 +28,7 @@ person who works there, used to, or knows someone there? A warm intro beats a co
 | IAI | Nitay (Mesayaatech reservist channel) | iai-mesayaatech-nitay.md |
 | Atera / NiCE | Shay Kopilevich | atera-ex-nice-shay.md |
 | Droxi.ai | Tomer Shmargad | tomer-shmargad-cafe.md |
+| Prologic (placement) | Nicol Slovodniak, Talent Acquisition Specialist (LinkedIn post) | nicol-slovodniak-prologic.md |
 | Tech recruiting (Netanya-area client) | Eliya Tamam, tech talent acquisition (LinkedIn) | eliya-tamam-recruiter.md |
 
 ## Is a contact worth activating? (Roy's filter, 2026-10-17)
