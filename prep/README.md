@@ -17,6 +17,9 @@ Rules:
   in `PROFILE.md` and `applications/` are fine.
 - Link the kit from the application file's notes.
 
+`next-interview.html` is the source of the permanent "next interview" Artifact (see CLAUDE.md);
+edit its DATA block for each upcoming interview.
+
 ## Current kits
 - `google-swe-intern-2027/` - coding exercise (90 min, 2 problems, due 2026-10-19 PT).
 - `growthspace-ai-agent-designer/` - interview 1 (done 2026-10-13) and the two home
