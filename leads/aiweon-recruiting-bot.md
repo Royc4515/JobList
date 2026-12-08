@@ -1,0 +1,14 @@
+---
+company: AiweOn (AI + marketing agency, since 2007)
+target_role: AI builder (role, scope and pay not stated yet)
+contact: AiweOn recruiting bot on WhatsApp (business account, joined 2026-01)
+relationship: Inbound - they found Nechita Raka and Fit Check
+connection_type: recruiter
+warmth: warm
+status: responded
+follow_up:
+linked_application:
+---
+
+## Notes
+2026-12-08 - Inbound WhatsApp from AiweOn's recruiting bot: they saw Nechita Raka and Fit Check (MCP server for Claude) and are hiring people who "build fast with AI". AiweOn (aiweon.co.il) is an Israeli marketing + AI agency: AI sales agents for websites, GEO (visibility in ChatGPT / AI engines), AI videos, Google and Meta campaigns. Site is real. Role details unknown - ask what the job is, part-time for a student, pay, location, and who the human contact is. Never send ID or payment details.
