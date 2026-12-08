@@ -12,7 +12,8 @@
 :root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#efebe6);--muted:light-dark(#5c5852,#a39d95);--rule:light-dark(#cfcac3,#3a3632);--brick:light-dark(#c8371e,#ff7a5c);--soft:light-dark(#f4e3de,#3a2420)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;margin:0;overflow-x:clip}
+html,body{direction:rtl}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;margin:0;overflow-x:clip;text-align:right}
 .band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2,.big{font-family:Rubik,Assistant,sans-serif;letter-spacing:-.02em;line-height:1.1}
@@ -87,6 +88,7 @@ a{color:var(--brick)}
 
 <script>
 {
+document.documentElement.dir = "rtl"; document.documentElement.lang = "he";
 // ===== DATA: the next interview. Replace this block for each new interview. =====
 const I = {
   id: "aiweon-1",
