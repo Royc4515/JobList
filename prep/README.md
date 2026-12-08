@@ -25,5 +25,5 @@ edit its DATA block for each upcoming interview.
 - `growthspace-ai-agent-designer/` - interview 1 (done 2026-10-13) and the two home
   assignments.
 - `mypas-ai-developer/` - AI-run online interview (hirelens), coach prompt.
-- `aiweon-ai-builder/` - interview 1 (Thu 2026-12-10, ~20 min, Zoom, Roy Halamish): notes,
+- `aiweon-ai-builder/` - interview 1 (Thu 2026-12-10 11:00, ~20 min, Zoom, Roy Halamish - CEO): notes,
   research prompt, coach.
