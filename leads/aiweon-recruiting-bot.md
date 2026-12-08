@@ -5,9 +5,9 @@ contact: AiweOn recruiting bot on WhatsApp (business account, joined 2026-01)
 relationship: Inbound - they found Nechita Raka and Fit Check
 connection_type: recruiter
 warmth: warm
-status: responded
+status: interview
 follow_up:
-linked_application:
+linked_application: applications/aiweon-ai-builder.md
 ---
 
 ## Notes

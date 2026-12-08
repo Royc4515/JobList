@@ -10,7 +10,7 @@ The dashboard below is auto-generated — edit application files, not this block
 
 <!-- DASHBOARD:START -->
 
-**102 applications** — **1** Interview · **2** In review · **38** Submitted · **18** Not submitted · **37** Rejected · **6** Dropped
+**103 applications** — **2** Interview · **2** In review · **38** Submitted · **18** Not submitted · **37** Rejected · **6** Dropped
 
 ## Next to submit
 
@@ -41,7 +41,8 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 ## Pipeline
 
-### 💬 Interview (1)
+### 💬 Interview (2)
+- [AiweOn — AI Builder (AI agents and automations for businesses)](applications/aiweon-ai-builder.md)
 - [MyPAS — AI Developer (junior, AI agents and automations)](applications/mypas-ai-developer.md)
 
 ### 🔎 In review (2)
@@ -160,6 +161,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | Company | Role | Status | Fit | Applied | Follow-up |
 | --- | --- | --- | --- | --- | --- |
 | [AI Practi (פרקטי AI)](applications/ai-practi-full-stack-developer.md) | Full Stack Developer (junior) | 📝 Not submitted | 28 | — | — |
+| [AiweOn](applications/aiweon-ai-builder.md) | AI Builder (AI agents and automations for businesses) | 💬 Interview | 28 | — | 2026-12-10 |
 | [Alignerr](applications/alignerr-software-engineer-project-creation.md) | Software Engineer - Project Creation (freelance) | 📝 Not submitted | 30 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
@@ -264,7 +266,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 ## Networking leads
 
-**19 leads** — **2** Responded · **4** Referred · **1** Intro requested · **6** Contacted · **6** To contact
+**20 leads** — **2** Responded · **4** Referred · **1** Intro requested · **6** Contacted · **6** To contact
 
 | Company | Contact | Connection | Target role | Status | Follow-up |
 | --- | --- | --- | --- | --- | --- |
@@ -287,5 +289,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Prologic (recruitment / placement)](leads/nicol-slovodniak-prologic.md) | Nicol Slovodniak, Talent Acquisition Specialist | recruiter | Student developer / AI / full stack roles at Prologic's clients | 🔵 To contact | — |
 | [SAP](leads/sap-noam-community.md) | Noam | inside | Student DevOps | 🔵 To contact | — |
 | [SAP](leads/sap-oriyah-community.md) | Oriyah | inside | Software Eng. Intern (Gateway) | 🔵 To contact | — |
+| [AiweOn (AI + marketing agency, since 2007)](leads/aiweon-recruiting-bot.md) | AiweOn recruiting bot on WhatsApp (business account, joined 2026-01) | recruiter | AI builder (role, scope and pay not stated yet) | interview | — |
 
 <!-- DASHBOARD:END -->
