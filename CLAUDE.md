@@ -136,6 +136,15 @@ debrief afterwards, and a system prompt for a practice session (tutor or coach) 
 paste into a fresh Claude / Gemini session. Create or update the kit as soon as a stage is
 scheduled, and link it from the application file. Public repo: no phone, ID, CVs here.
 
+## "Next interview" prep page (Roy's standing request, 2026-12-08)
+One permanent Artifact, https://claude.ai/artifact/Rud3Wxf5sMd81jkgBpRu7z, always shows the
+prep sheet for Roy's NEXT interview: countdown, run sheet of the call, 30-second pitch, stories,
+likely questions, who he meets, what to ask, don'ts, a pre-call checklist and practice prompts.
+Source: `prep/next-interview.html` - only the `DATA` block at the top changes. Whenever an
+interview is scheduled, confirmed, moved or done, rewrite that block for the nearest upcoming
+interview (from its `prep/<dir>/` kit and the actual invite) and republish to the same URL. Public
+repo: same rules as `prep/` (no phone, ID, CV).
+
 ## Referral routing
 For every role Roy may apply to, check `leads/network-map.md` and say which contact to go
 through (named contact at the company, else Tomer / Shay / Amir) before suggesting a cold

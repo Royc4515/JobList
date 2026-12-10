@@ -1,0 +1,235 @@
+<title>הראיון הבא</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a cheat sheet to glance at during a call
+   IDEA a briefing card on the desk: countdown, the 20-minute run sheet, then the lines to say
+   PICTURE the run sheet: one wide bar of the call split into its minutes, each block labelled
+   COLOUR stone ground, black ink, brick for what matters, white panels; night #171513
+   TYPE Rubik 700 display + Assistant text (both carry Hebrew)
+   LAYOUT laptop: title + countdown across, run sheet full width, then two columns; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#efebe6);--muted:light-dark(#5c5852,#a39d95);--rule:light-dark(#cfcac3,#3a3632);--brick:light-dark(#c8371e,#ff7a5c);--soft:light-dark(#f4e3de,#3a2420)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{direction:rtl}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;margin:0;overflow-x:clip;text-align:right}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:Rubik,Assistant,sans-serif;letter-spacing:-.02em;line-height:1.1}
+h1{font-size:clamp(30px,4.5vw,48px);margin:0 0 6px}
+h2{font-size:22px;margin:0 0 10px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.meta{color:var(--muted);margin:0;font-size:17px}
+.meta b{color:var(--ink)}
+.count{text-align:left;border-inline-start:3px solid var(--brick);padding-inline-start:16px}
+.big{font-size:clamp(36px,6vw,64px);font-weight:700;color:var(--brick);white-space:nowrap}
+.count small{display:block;color:var(--muted);font-size:15px}
+.run{display:flex;gap:4px;margin-top:22px;height:118px}
+.seg{background:var(--panel);border-top:6px solid var(--ink);padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.seg.key{border-top-color:var(--brick);background:var(--soft)}
+.seg b{font-family:Rubik,sans-serif;font-size:17px}
+.seg span{font-size:14px;color:var(--muted);line-height:1.3}
+.seg i{font-style:normal;font-family:Rubik,sans-serif;font-size:14px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.card.hot{border-color:var(--brick)}
+ul{margin:0;padding-inline-start:20px}
+li{margin:4px 0}
+.pitch p{margin:0 0 6px;font-size:18px}
+details{border-top:1px solid var(--rule);padding:8px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;gap:8px}
+summary::before{content:"+";color:var(--brick);font-family:Rubik;width:14px}
+details[open] summary::before{content:"−"}
+details p,details ul{margin:6px 22px 2px 0;color:var(--ink)}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--rule);cursor:pointer}
+.check label:first-child{border-top:0}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--brick);flex:none}
+.check input:checked+span{color:var(--muted);text-decoration:line-through}
+.warn li::marker{color:var(--brick)}
+.prompt{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid var(--rule);padding:9px 0}
+.prompt:first-of-type{border-top:0}
+button{font:600 15px Assistant,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.en{direction:ltr;unicode-bidi:isolate}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:4px}
+.lk{display:flex;flex-direction:column;gap:2px;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--ink);min-height:44px}
+.lk:hover,.lk:focus-visible{border-color:var(--brick);outline:none}
+.lk.top1{border-color:var(--brick);background:var(--soft)}
+.lk b{font-family:Rubik,sans-serif;font-size:16px}
+.lk span{font-size:14px;color:var(--muted);line-height:1.35}
+.lk em{font-style:normal;font-size:13px;color:var(--brick);direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.foot{color:var(--muted);font-size:14px}
+a{color:var(--brick)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.count{border-inline-start:0;border-top:3px solid var(--brick);padding:10px 0 0}.run{flex-direction:column;height:auto}.seg{flex:none!important;flex-direction:row;align-items:baseline;gap:10px;border-top:0;border-inline-start:6px solid var(--ink)}.seg.key{border-inline-start-color:var(--brick)}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1 id="title"></h1>
+      <p class="meta" id="meta"></p>
+    </div>
+    <div class="count"><div class="big" id="cd">—</div><small id="cdl"></small></div>
+  </div>
+  <div class="run" id="run"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap"><section class="card hot"><h2>הלינקים שלי</h2><div class="links" id="mylinks"></div></section></div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap grid">
+  <div style="display:grid;gap:16px;align-content:start">
+    <section class="card hot pitch"><h2>הפתיח, 30 שניות</h2><div id="pitch"></div></section>
+    <section class="card"><h2>הסיפורים שלך</h2><div id="stories"></div></section>
+    <section class="card"><h2>שאלות שכנראה יגיעו</h2><div id="qs"></div></section>
+  </div>
+  <div style="display:grid;gap:16px;align-content:start">
+    <section class="card"><h2>מי מולך</h2><ul id="who"></ul></section>
+    <section class="card hot"><h2>מה לברר</h2><ul id="ask"></ul></section>
+    <section class="card warn"><h2>לא לעשות</h2><ul id="dont"></ul></section>
+    <section class="card check"><h2>לפני השיחה</h2><div id="todo"></div></section>
+    <section class="card"><h2>תרגול</h2><div id="prompts"></div><p class="foot" id="copied" aria-live="polite"></p></section>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></div>
+
+<script>
+{
+document.documentElement.dir = "rtl"; document.documentElement.lang = "he";
+// ===== DATA: the next interview. Replace this block for each new interview. =====
+const I = {
+  id: "aiweon-1",
+  company: "AiweOn",
+  role: "בונה סוכני AI ואוטומציות",
+  when: "2026-12-10T11:00:00+02:00",
+  confirmed: true,
+  format: "זום · כ-20 דקות",
+  with: "רועי חלמיש, מנהל החברה",
+  kit: "https://github.com/Royc4515/JobList/tree/main/prep/aiweon-ai-builder",
+  run: [
+    {min:3, t:"היכרות", s:"מה מחפשים בתפקיד, מה הפרויקט הראשון"},
+    {min:2, t:"הפתיח שלך", s:"30 שניות, בלי לקרוא", key:true},
+    {min:6, t:"פרויקטים", s:"Fit Check, מערכת המשרות", key:true},
+    {min:4, t:"תרחיש", s:"סוכן מכירות לאתר של לקוח"},
+    {min:5, t:"השאלות שלך", s:"היקף, משרד, שכר, צוות", key:true}
+  ],
+  who: [
+    "סוכנות שיווק ו-AI מקריית אתא (דרך חיפה 19). חטיבת ה-AI קמה ב-2024.",
+    "מוכרים: סוכני מכירות לאתרים (לידים ל-CRM), GEO, סרטוני AI, קמפיינים, משפיענים.",
+    "פלטפורמה משלהם, weon.co.il: משפיענים מול מותגים, על Supabase ו-Google Cloud, עם סוכנת בשם \"אייווי\".",
+    "פנו אליך בגלל נחיתה רכה ו-Fit Check.",
+    "רועי חלמיש הוא מנהל החברה ומעביר את הראיון בעצמו. סביר שזה עסק שהוא מנהל, אז הוא יחפש מישהו שמוציא תוצאות ללקוחות בלי שיצטרכו להחזיק לו את היד.",
+    "אולי זה המפתח full-stack יוצא 8200 בשם הזה, לא מאומת. אם כן, צפה גם לשאלות טכניות."
+  ],
+  pitch: [
+    "סטודנט שנה ג' למדעי המחשב ומדעי המוח בבר-אילן.",
+    "בונה כל יום עם Claude Code ו-MCP, ומוציא כלים שעובדים ושאני משתמש בהם בעצמי.",
+    "למשל Fit Check: אפליקציה על Expo ו-Supabase, עם שרת MCP משלה.",
+    "ממה שהבנתי, זה בדיוק מה שאתם עושים: לבנות מהר דברים שעובדים, ללקוחות."
+  ],
+  stories: [
+    {t:"Fit Check", d:["הבעיה: לדעת מה יש לי בארון ומה ללבוש.","Expo + Supabase, ושרת MCP כדי ש-Claude יעבוד מול הנתונים.","מה היה קשה ואיך פתרתי. לסיים במה שלמדתי."]},
+    {t:"מערכת מעקב המשרות", d:["סוכנים שסורקים משרות ומדרגים התאמה.","Routine בענן שקורא Gmail ומתריע על כל התקדמות.","דף משותף עם מסד נתונים. זו בדיוק אוטומציה לעסק."]},
+    {t:"Aside", d:["תוסף דפדפן מול שישה ספקי מודלים.","ניסיון באינטגרציות ובבחירת מודל לפי משימה ועלות."]}
+  ],
+  qs: [
+    {q:"איך היית בונה סוכן מכירות לאתר של לקוח?", a:["מקורות ידע: אתר, מחירון, שאלות נפוצות.","הנחיות וטון, ומה אסור לו להגיד.","איסוף ליד: שם, טלפון, צורך, והעברה ל-CRM או לוואטסאפ.","בדיקה עם סט שאלות קבוע, ואז מדידה: פניות, המרה, עלות לשיחה."]},
+    {q:"איך מונעים מסוכן להמציא?", a:["עונה רק מתוך התוכן המאושר.","כשלא יודע: \"אעביר לנציג\".","סט בדיקות שרץ אחרי כל שינוי."]},
+    {q:"איך תנהל כמה פרויקטים במקביל?", a:["היקף ברור מראש.","גרסה ראשונה מהר, משוב, שיפור.","תבניות לשימוש חוזר בין לקוחות."]},
+    {q:"עבדת עם n8n, Make או WhatsApp API?", a:["לא בפרודקשן. לא להגזים.","\"אני לומד כלי כזה ביום-יומיים\", עם דוגמה: MCP או Supabase שלמדתי תוך כדי בנייה."]}
+  ],
+  ask: [
+    "היקף 50-60% (2.5-3 ימים) במקום 80%? שכר יחסי?",
+    "יום אחד במשרד במקום שניים? באילו ימים?",
+    "15 אלף: ברוטו? תלוש, פנסיה, החזר נסיעות?",
+    "מי עוד מפתח בצוות? למי אני כפוף?",
+    "דוגמה לפרויקט שהייתי מתחיל איתו.",
+    "איך הם מתייחסים למילואים?",
+    "מה השלב הבא?"
+  ],
+  dont: [
+    "לא להתחייב ל-80%: \"אשמח לבדוק, עדיף לי 50-60%\".",
+    "לא לשלוח תעודת זהות או פרטי בנק לפני חוזה.",
+    "לא לעבוד \"יום ניסיון\" בלי תשלום."
+  ],
+  todo: [
+    "קישור לזום: הם שולחים לפני השיחה. לבדוק בוואטסאפ",
+    "לעבור על aiweon.co.il ו-weon.co.il (5 דקות)",
+    "להגיד את הפתיח בקול פעמיים",
+    "לפתוח את Fit Check בטאב, אם ירצו לראות",
+    "סבב תרגול עם הפרומפט למטה",
+    "אוזניות, מצלמה, רקע שקט"
+  ],
+  prompts: [
+    {t:"סימולציית ראיון", text:"אתה מראיין אותי לראיון של 20 דקות בזום, למשרה שכירה ב-AiweOn: סוכנות שיווק ו-AI בקריית אתא שבונה לעסקים סוכני AI (סוכני מכירות לאתרים שמעבירים לידים ל-CRM), אוטומציות וכלים, על כמה פרויקטים במקביל. אני סטודנט שנה ג' למדעי המחשב ומדעי המוח, Python, בונה כל יום עם Claude Code ו-MCP: Fit Check (Expo + Supabase עם שרת MCP), נחיתה רכה, ומערכת מעקב משרות עם סוכנים ואוטומציית Gmail. שאל 6-8 שאלות, אחת בכל פעם, כולל תרחיש: 'תכנן סוכן מכירות לאתר של מרפאת שיניים, הלידים עוברים לוואטסאפ'. אחרי כל תשובה: מה עבד, מה לתקן, וניסוח טוב יותר. בעברית."},
+    {t:"ניסוח בקשת ההיקף", text:"עזור לי לנסח בעברית, בשני משפטים חמים ובטוחים, בקשה להיקף של 50-60% ויום אחד במשרד במקום 80% ויומיים, כך שזה יישמע כמו מחויבות ולא כמו חוסר עניין. אני סטודנט שנה ג'."}
+  ]
+};
+// ===== END DATA =====
+
+// Roy's own links (stay the same across interviews; reorder `top` per interview)
+const ME = [
+  {t:"תיק עבודות", s:"כל הפרויקטים בדף אחד. הכי טוב לשתף מסך מכאן", u:"https://roy-carmelli-portfolio.vercel.app/", top:true},
+  {t:"Fit Check (קוד)", s:"Expo + Supabase, ושרת MCP משלה", u:"https://github.com/Royc4515/fit-check", top:true},
+  {t:"נחיתה רכה (אתר חי)", s:"הפרויקט שבגללו הם פנו אליך", u:"https://nechita-raka.vercel.app/", top:true},
+  {t:"נחיתה רכה (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/nechita-raka"},
+  {t:"JobList (קוד)", s:"מערכת המשרות: סוכנים, אוטומציית Gmail, דשבורד", u:"https://github.com/Royc4515/JobList", top:true},
+  {t:"Aside (חי)", s:"תוסף דפדפן מול שישה ספקי מודלים", u:"https://royc4515.github.io/Aside/"},
+  {t:"Aside (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/Aside"},
+  {t:"בוט סומלייה", s:"סוכן טלגרם על Gemini", u:"https://github.com/Royc4515/gemini-sommelier-bot"},
+  {t:"AgentCheck", s:"ריפו בגיטהאב", u:"https://github.com/Royc4515/AgentCheck"},
+  {t:"Leet-for-Berger", s:"אתר תרגול ראיונות עם שופט קוד ב-8 שפות", u:"https://royc4515.github.io/leet-for-berger/"},
+  {t:"Career Predictor", s:"אפליקציה חיה", u:"https://career-predictor-cnvg.onrender.com/"},
+  {t:"GitHub", s:"כל הריפוזיטוריז", u:"https://github.com/Royc4515?tab=repositories"},
+  {t:"LinkedIn", s:"הפרופיל שלי", u:"https://linkedin.com/in/roy-carmelli"},
+  {t:"קורות חיים (PDF)", s:"הגרסה שבתיק העבודות", u:"https://roy-carmelli-portfolio.vercel.app/Roy_Carmelli_CV.pdf"}
+];
+
+const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+$("title").textContent = I.company + " · " + I.role;
+const d = new Date(I.when);
+const dayStr = d.toLocaleDateString("he-IL",{weekday:"long",day:"numeric",month:"numeric"});
+const timeStr = d.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"});
+$("meta").innerHTML = esc(dayStr) + " · " + (I.confirmed ? esc(timeStr) : esc(timeStr) + " (ממתין לאישור)") + " · " + esc(I.format) + " · מול <b>" + esc(I.with) + "</b>";
+document.title = "הראיון הבא";
+
+function tick(){
+  const ms = d - new Date();
+  let big, lab;
+  if (ms > 86400000) { const days = Math.floor(ms/86400000); const h = Math.floor(ms%86400000/3600000); big = days + " ימים"; lab = "ועוד " + h + " שעות"; }
+  else if (ms > 0) { const h = Math.floor(ms/3600000); const m = Math.floor(ms%3600000/60000); big = h + ":" + String(m).padStart(2,"0"); lab = "שעות עד השיחה"; }
+  else if (ms > -1800000) { big = "עכשיו"; lab = "בהצלחה!"; }
+  else { big = "עבר"; lab = "לכתוב סיכום בצ'אט"; }
+  $("cd").textContent = big; $("cdl").textContent = lab;
+}
+tick(); setInterval(tick, 30000);
+
+const total = I.run.reduce((a,r)=>a+r.min,0);
+$("run").innerHTML = I.run.map(r => `<div class="seg${r.key?" key":""}" style="flex:${r.min} 1 0"><b>${esc(r.t)}</b><span>${esc(r.s)}</span><i>${r.min} דק'</i></div>`).join("");
+$("run").setAttribute("aria-label", "מהלך השיחה, " + total + " דקות");
+$("mylinks").innerHTML = ME.map(l => `<a class="lk${l.top?" top1":""}" href="${esc(l.u)}" target="_blank" rel="noopener"><b>${esc(l.t)}</b><span>${esc(l.s)}</span><em>${esc(l.u.replace(/^https:\/\//,"").replace(/\/$/,""))}</em></a>`).join("");
+$("pitch").innerHTML = I.pitch.map(p => `<p>${esc(p)}</p>`).join("");
+const det = (t, list) => `<details><summary>${esc(t)}</summary><ul>${list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`;
+$("stories").innerHTML = I.stories.map(s => det(s.t, s.d)).join("");
+$("qs").innerHTML = I.qs.map(q => det(q.q, q.a)).join("");
+const lis = a => a.map(x=>`<li>${esc(x)}</li>`).join("");
+$("who").innerHTML = lis(I.who); $("ask").innerHTML = lis(I.ask); $("dont").innerHTML = lis(I.dont);
+
+const key = "prep-" + I.id;
+let done = {};
+try { done = JSON.parse(localStorage.getItem(key) || "{}"); } catch(e) {}
+$("todo").innerHTML = I.todo.map((t,i)=>`<label><input type="checkbox" id="t${i}" data-i="${i}"${done[i]?" checked":""}><span>${esc(t)}</span></label>`).join("");
+$("todo").addEventListener("change", e => { done[e.target.dataset.i] = e.target.checked; try { localStorage.setItem(key, JSON.stringify(done)); } catch(err) {} });
+
+$("prompts").innerHTML = I.prompts.map((p,i)=>`<div class="prompt"><span>${esc(p.t)}</span><button data-i="${i}">העתקת הפרומפט</button></div>`).join("");
+$("prompts").addEventListener("click", async e => {
+  const b = e.target.closest("button"); if (!b) return;
+  try { await navigator.clipboard.writeText(I.prompts[b.dataset.i].text); $("copied").textContent = "הועתק. הדבק ב-Claude או ב-Gemini."; }
+  catch(err) { $("copied").textContent = I.prompts[b.dataset.i].text; }
+});
+$("foot").innerHTML = `הערכה המלאה: <a href="${esc(I.kit)}">prep בגיטהאב</a>. הדף מתעדכן לפני כל ראיון.`;
+}
+</script>

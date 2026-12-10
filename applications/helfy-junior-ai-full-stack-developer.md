@@ -1,7 +1,7 @@
 ---
 company: Helfy
 role: Junior AI Full Stack Developer (4F.571)
-status: submitted
+status: rejected
 applied: 2026-11-30
 found: 2026-11-30
 location: Herzliya
@@ -11,7 +11,7 @@ jd_link: https://www.comeet.com/jobs/helfy/3A.008/junior-ai-full-stack-developer
 cv_version: Roy_Carmelli_CV_Helfy.pdf
 contact:
 follow_up: 2026-12-14
-gmail: הוגש 30/11 (אישור של רועי בצ׳אט)
+gmail: נדחה 2/12 (מייל Comeet מ-Helfy)
 fit_role: 8
 fit_stack: 9
 fit_gates: 4
@@ -33,3 +33,5 @@ None in the stack. The gaps are the full-time scope and the finished degree.
 2026-11-30 - Roy sent the Comeet posting (updated the same day). Worth a try: the work is exactly his stack and AI automations, but the gates (full time, B.Sc.) may stop it. No contact at Helfy in the network map - apply on Comeet. CV variant `Helfy` built on the 2026-11-26 base and styled with `cv_emphasis/Helfy.json` (one page).
 
 2026-11-30 - Roy applied (confirmed by Roy in chat).
+
+2026-12-02 - Rejected: Comeet email from Helfy ("after careful review of your resume, we have decided to move forward" with others).
