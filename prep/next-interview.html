@@ -53,6 +53,13 @@ details p,details ul{margin:6px 22px 2px 0;color:var(--ink)}
 button{font:600 15px Assistant,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
 button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 .en{direction:ltr;unicode-bidi:isolate}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:4px}
+.lk{display:flex;flex-direction:column;gap:2px;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--ink);min-height:44px}
+.lk:hover,.lk:focus-visible{border-color:var(--brick);outline:none}
+.lk.top1{border-color:var(--brick);background:var(--soft)}
+.lk b{font-family:Rubik,sans-serif;font-size:16px}
+.lk span{font-size:14px;color:var(--muted);line-height:1.35}
+.lk em{font-style:normal;font-size:13px;color:var(--brick);direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
 .foot{color:var(--muted);font-size:14px}
 a{color:var(--brick)}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.count{border-inline-start:0;border-top:3px solid var(--brick);padding:10px 0 0}.run{flex-direction:column;height:auto}.seg{flex:none!important;flex-direction:row;align-items:baseline;gap:10px;border-top:0;border-inline-start:6px solid var(--ink)}.seg.key{border-inline-start-color:var(--brick)}}
@@ -68,6 +75,8 @@ a{color:var(--brick)}
   </div>
   <div class="run" id="run"></div>
 </div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap"><section class="card hot"><h2>הלינקים שלי</h2><div class="links" id="mylinks"></div></section></div></div>
 
 <div class="band" style="padding-top:0"><div class="wrap grid">
   <div style="display:grid;gap:16px;align-content:start">
@@ -160,6 +169,24 @@ const I = {
 };
 // ===== END DATA =====
 
+// Roy's own links (stay the same across interviews; reorder `top` per interview)
+const ME = [
+  {t:"תיק עבודות", s:"כל הפרויקטים בדף אחד. הכי טוב לשתף מסך מכאן", u:"https://roy-carmelli-portfolio.vercel.app/", top:true},
+  {t:"Fit Check (קוד)", s:"Expo + Supabase, ושרת MCP משלה", u:"https://github.com/Royc4515/fit-check", top:true},
+  {t:"נחיתה רכה (אתר חי)", s:"הפרויקט שבגללו הם פנו אליך", u:"https://nechita-raka.vercel.app/", top:true},
+  {t:"נחיתה רכה (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/nechita-raka"},
+  {t:"JobList (קוד)", s:"מערכת המשרות: סוכנים, אוטומציית Gmail, דשבורד", u:"https://github.com/Royc4515/JobList", top:true},
+  {t:"Aside (חי)", s:"תוסף דפדפן מול שישה ספקי מודלים", u:"https://royc4515.github.io/Aside/"},
+  {t:"Aside (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/Aside"},
+  {t:"בוט סומלייה", s:"סוכן טלגרם על Gemini", u:"https://github.com/Royc4515/gemini-sommelier-bot"},
+  {t:"AgentCheck", s:"ריפו בגיטהאב", u:"https://github.com/Royc4515/AgentCheck"},
+  {t:"Leet-for-Berger", s:"אתר תרגול ראיונות עם שופט קוד ב-8 שפות", u:"https://royc4515.github.io/leet-for-berger/"},
+  {t:"Career Predictor", s:"אפליקציה חיה", u:"https://career-predictor-cnvg.onrender.com/"},
+  {t:"GitHub", s:"כל הריפוזיטוריז", u:"https://github.com/Royc4515?tab=repositories"},
+  {t:"LinkedIn", s:"הפרופיל שלי", u:"https://linkedin.com/in/roy-carmelli"},
+  {t:"קורות חיים (PDF)", s:"הגרסה שבתיק העבודות", u:"https://roy-carmelli-portfolio.vercel.app/Roy_Carmelli_CV.pdf"}
+];
+
 const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
 $("title").textContent = I.company + " · " + I.role;
@@ -183,6 +210,7 @@ tick(); setInterval(tick, 30000);
 const total = I.run.reduce((a,r)=>a+r.min,0);
 $("run").innerHTML = I.run.map(r => `<div class="seg${r.key?" key":""}" style="flex:${r.min} 1 0"><b>${esc(r.t)}</b><span>${esc(r.s)}</span><i>${r.min} דק'</i></div>`).join("");
 $("run").setAttribute("aria-label", "מהלך השיחה, " + total + " דקות");
+$("mylinks").innerHTML = ME.map(l => `<a class="lk${l.top?" top1":""}" href="${esc(l.u)}" target="_blank" rel="noopener"><b>${esc(l.t)}</b><span>${esc(l.s)}</span><em>${esc(l.u.replace(/^https:\/\//,"").replace(/\/$/,""))}</em></a>`).join("");
 $("pitch").innerHTML = I.pitch.map(p => `<p>${esc(p)}</p>`).join("");
 const det = (t, list) => `<details><summary>${esc(t)}</summary><ul>${list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`;
 $("stories").innerHTML = I.stories.map(s => det(s.t, s.d)).join("");
