@@ -10,20 +10,24 @@ The dashboard below is auto-generated — edit application files, not this block
 
 <!-- DASHBOARD:START -->
 
-**97 applications** — **1** Interview · **3** In review · **44** Submitted · **9** Not submitted · **34** Rejected · **6** Dropped
+**101 applications** — **1** Interview · **3** In review · **44** Submitted · **13** Not submitted · **34** Rejected · **6** Dropped
 
 ## Next to submit
 
 Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROFILE.md)).
 
 1. **30** [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md) · role 7 · stack 9 · gates 9 · path 5 — Paid to keep building one of Roy's own GitHub projects with a terminal AI coding assistant and pick the better AI answers; code stays his; needs a substantial own project (Fit Check / Leet-for-Berger qualify); side income, not a replacement for a student role
-2. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+2. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
+3. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+4. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
 
-**Gated out (4)** - a hard gate failed; close or drop:
+**Gated out (6)** - a hard gate failed; close or drop:
+- [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md) · role 6 · stack 5 · gates 0 · path 2 — GATED: requires at least 2 years remaining until graduation, Roy has about three semesters
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md) · role 6 · stack 5 · gates 0 · path 4 — Gate fails - posting requires 2+ years of study remaining (mandatory), Roy has ~3 semesters (Feb 2028); C++ yes but no RT/embedded; Linux asked; 3 days/week on-site Ashdod mandatory
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md) · role 7 · stack 7 · gates 0 · path 8 — Gate fails - must graduate after August 2028, Roy graduates Feb 2028; GPA 85+ also borderline (official transcript 84.47); stack fits (Python/C++, Claude Code, Flask/MongoDB)
 - [Samsung Israel R&D Center (SIRC) — Algorithm's Infrastructure Student](applications/samsung-sirc-algorithms-infrastructure-student.md) · role 9 · stack 9 · gates 0 · path 8 — GATED: requires 2+ years left (Roy ~17 months). Otherwise the closest stack match found yet - AI agents and coding agents are a must-have, Python/React/CI tooling; 10 min from Ramat Gan; cold big brand.
+- [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md) · role 4 · stack 6 · gates 0 · path 7 — Cloud ops support student, support/IT track; schedule fits perfectly; asks 2 years left (Roy ~14 months) so the gate fails; warm SAP contacts not asked yet
 
 **Posting closed (3)** - no longer open to applicants; drop when confirmed:
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md) · role 6 · stack 7 · gates 5 · path 5 — Python data analysis on REM mapping/validation data fits Roy's data and Python work; gate is 3 office days a week in Jerusalem, a long commute from central Israel
@@ -86,15 +90,19 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (9)
+### 📝 Not submitted (13)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
+- [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md)
 - [Molex (Teramount) — Software Engineer - Student Position (196845)](applications/molex-teramount-software-engineer-student.md)
+- [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md)
+- [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md)
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md)
 - [Samsung Israel R&D Center (SIRC) — Algorithm's Infrastructure Student](applications/samsung-sirc-algorithms-infrastructure-student.md)
+- [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md)
 - [SAP — Software Eng. Intern (Gateway)](applications/sap-software-eng-intern-gateway.md)
 
 ### ❌ Rejected (34)
@@ -146,6 +154,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | Company | Role | Status | Fit | Applied | Follow-up |
 | --- | --- | --- | --- | --- | --- |
 | [Alignerr](applications/alignerr-software-engineer-project-creation.md) | Software Engineer - Project Creation (freelance) | 📝 Not submitted | 30 | — | — |
+| [Altera](applications/altera-cad-support-student-tlv.md) | CAD Support - Student (R03490) | 📝 Not submitted | gated | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-engineer-student-virtual-platforms.md) | Software Engineer Student, Virtual Platforms, Annapurna Labs | 📝 Not submitted | gated | — | — |
@@ -156,9 +165,12 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [NSO Group](applications/nso-group-software-developer-student.md) | Software Developer - Student Position | 🚫 Dropped | gated | — | — |
 | [Personetics](applications/personetics-ai-automation-specialist-student.md) | AI & Automation Specialist Student | 🚫 Dropped | gated | — | — |
 | [Qualcomm](applications/qualcomm-ai-driven-test-automation-intern-3097366.md) | FY27 - AI Driven Test Automation Engineering Intern (3097366) | 🚫 Dropped | gated | — | — |
+| [Qualcomm](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) | FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan) | 📝 Not submitted | 22 | — | — |
+| [Qualcomm](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) | FY27 Intern - System Integration (Hod Hasharon) | 📝 Not submitted | 25 | — | — |
 | [Rafael](applications/rafael-ai-applications-student.md) | CS Student - AI-Based Application Development (13481) | 🚫 Dropped | 33 | — | — |
 | [Samsung Israel R&D Center (SIRC)](applications/samsung-sirc-algorithms-infrastructure-student.md) | Algorithm's Infrastructure Student | 📝 Not submitted | gated | — | — |
 | [Samsung (SIRC)](applications/samsung-sirc-application-automation-sw-student.md) | Application Automation SW Student | 📝 Not submitted | gated | — | — |
+| [SAP](applications/sap-customer-data-cloud-student.md) | Customer Data Cloud - Student Position (Cloud Operations) | 📝 Not submitted | gated | — | — |
 | [SAP](applications/sap-software-eng-intern-gateway.md) | Software Eng. Intern (Gateway) | 📝 Not submitted | 24 | — | — |
 | [Siemens Industry Software Ltd.](applications/siemens-ai-research-student-512848.md) | AI Research Student (Job ID 512848) | ❌ Rejected | — | — | — |
 | [Siemens Industry Software Ltd.](applications/siemens-application-engineering-student-512845.md) | Application Engineering Student (Job ID 512845) | ❌ Rejected | — | — | — |
