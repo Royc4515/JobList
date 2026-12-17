@@ -39,8 +39,20 @@ Integration Engineer, Algorithm Developer - student positions.
 **Tier 3 - rare and distinctive:** NeuroAI / computational neuroscience, research
 engineer on medical AI or brain data.
 
+## Support / IT track (Roy, 2026-12-17)
+A side track next to Tier 1-3, never instead of them. Student roles in technical support,
+support engineering, cloud/platform operations, NOC, IT automation, CAD/EDA support and
+DevOps/platform internships - roles that may sit below Roy's level but build a stack he wants
+(Linux, cloud, scripting/automation, SaaS products, HealthTech, AI tooling) or sit at a
+company with a known internal path into dev/product.
+- Prefer support engineering at product companies, IT with automation, ops with Linux/cloud.
+- Skip classic helpdesk (phones, password resets, outsourcing houses like Malam or Danel).
+- Skip any role with Shabbat shifts, night shifts, or 4+ fixed days (reserves most weekends).
+- Tag the file `track: support-it` in the frontmatter. Score `fit_role` 4-6 for these
+  (adjacent, by choice), not 0-1.
+
 ## Skip
-QA / Software Quality, IT support, non-engineering roles (accounting, HR, branding,
+QA / Software Quality, classic IT helpdesk (see the Support / IT track above), non-engineering roles (accounting, HR, branding,
 operations), hardware / firmware / physical design, PhD-only roles.
 Exception: an application already tracked stays tracked regardless of category.
 

@@ -1,0 +1,8 @@
+[
+ {"phrase": "Python and C/C++ developer", "level": "strong", "why": "Python and C/C++ are the named languages; critique: role identity"},
+ {"phrase": "tools with AI coding agents", "level": "soft", "why": "the posting names Cursor/Copilot use; critique: same line as strong, soft"},
+ {"phrase": "Computer Architecture (C/Assembly)", "level": "soft", "why": "closest course to a chip-design team; critique: soft"},
+ {"phrase": "Hands-on with Claude Code, AI agents, MCP", "level": "soft", "why": "AI platforms are a listed qualification; critique: soft"},
+ {"phrase": "1,500+ page views", "level": "strong", "grow": 1, "why": "a live system with real users; critique: number with its noun"},
+ {"phrase": "12 to 30+ people", "level": "strong", "why": "works with stakeholders across global teams; critique: third strong, within budget"}
+]
