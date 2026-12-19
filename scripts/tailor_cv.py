@@ -181,6 +181,9 @@ VARIANTS = {
                       "day."},
     "Scotty": {"focus": "AI engineer building agents, MCP integrations and skills, coding daily with "
                         "Claude Code."},
+    "Gentex": {"focus": "C/C++ and Python developer interested in embedded AI and low-level systems "
+                        "software.",
+               "courses": ["ARCH", "DS"]},
 }
 
 
