@@ -41,3 +41,4 @@ C, C++, Python, systems programming, computer architecture, driver monitoring.
 2026-12-16 - Found as a hidden-company Referally teaser (Embedded AI Software Student, Ramat Gan), matched to Gentex on DevJobs. Tailored CV built (focus: C/C++ and Python, embedded AI and low-level systems). Nothing submitted.
 2026-12-18 - LinkedIn job alert: Gentex Corporation "actively recruiting" for this role.
 2026-12-19 - Still not submitted: no confirmation mail in Gmail.
+2026-12-19 - Tailored CV rebuilt by muse from the 2026-12-17 base (the 16.12 build still had 225 problems): Gentex variant added to scripts/tailor_cv.py (focus C/C++ and Python, coursework Computer Architecture + Data Structures), emphasis decisions in cv_emphasis/Gentex.json, styled with style_cv.py, one page, text and links verified. Waiting for Roy's approval before submitting; posting asks for a second-year student and Roy is third-year (graduates Feb 2028), no embedded/NPU experience claimed.
