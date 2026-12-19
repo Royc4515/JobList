@@ -1,7 +1,7 @@
 ---
 company: Texas Instruments
 role: DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group
-status: submitted
+status: rejected
 applied: 2026-12-01
 found: 2026-11-30
 location: Raanana
@@ -11,7 +11,7 @@ jd_link: https://www.linkedin.com/jobs/view/4495046153/
 cv_version: Roy_Carmelli_CV_TI_DevOps.pdf
 contact:
 follow_up: 2026-12-15
-gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
+gmail: נדחה 6/12 (מייל TI Recruiting)
 fit_role: 7
 fit_stack: 7
 fit_gates: 6
@@ -42,3 +42,5 @@ No Jenkins or Groovy; CI experience is GitHub Actions on personal projects.
 2026-11-30 - Pay estimate raised after Roy's check: Glassdoor Israel student pay - Intel 60-100 ILS/h (avg about 90), NVIDIA SW student 71-101, Microsoft intern 64-133 (median 114).
 
 2026-12-01 - Roy applied (confirmed by Roy in chat).
+
+2026-12-06 - Rejected: TI Recruiting email "Your interest in Texas Instruments - DevOps SW Engineer ... Intern - 25014498" ("you have not been selected").
