@@ -6,7 +6,7 @@ edited by hand from anywhere. How it is organised and how to change it:
 
 - [`applications/`](applications/) - one file per role: status, dates, CV sent, contacts, next step, dated log
 - [`leads/`](leads/) - one file per networking contact; [`leads/network-map.md`](leads/network-map.md) says who to ask where
-- [`cvs/README.md`](cvs/README.md) - which CV went to which role (generated)
+- [`cvs/`](cvs/README.md) - every CV PDF, and an index of which CV went to which role (generated)
 - [`prep/`](prep/) - interview and assignment prep kits
 - [`templates/`](templates/) - copy one to add a role or a lead
 
@@ -24,13 +24,14 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Questions for Roy (4)
 
-- 2026-12-19 (claude-thread) The repo is public and every CV PDF has your phone and email. Make the repo private so the PDFs can live in cvs/, or keep them on the private CV page? - cvs/README.md
 - 2026-12-19 (claude-thread) How did the AiweOn interview on 10.12 end? - applications/aiweon-ai-builder.md
 - 2026-12-19 (claude-thread) Did the 13.12 applications to abra and Holosis go through? Gmail has no confirmation. - applications/abra-ai-automation-student.md, applications/holosis-health-data-collection.md
 - 2026-12-19 (claude-thread) Emerson asks 3-4 days a week, the CV says 2-3. Make a 3-day version? - applications/emerson-machine-learning-engineer-intern.md
+- 2026-12-19 (claude-thread) The cleanup rules would move 7 files to closed/ (none deleted): Amazon Virtual Platforms (gated, Omer's list says not for you), Molex (posting closed), NSO and Qualcomm 3097366 (dropped), Astera Labs, Intel Wi-Fi driver, Wix (rejected months ago). OK to run `scripts/cleanup.py --apply`? - scripts/cleanup.py
 
 ## Latest activity
 
+- 2026-12-19 18:40 | claude-thread | 61 CV PDFs added to cvs/ (Roy: everything public too; text checked, no ID numbers or transcripts), index links each role to its file; monday cv_version set (inferred); cleanup rules in WORKFLOW.md + scripts/cleanup.py (move to closed/, never delete) | Open: 7 files waiting for Roy's OK to move (QUESTIONS.md); the Daily Gmail Sweep routine's STEP 4 still git rm's by git date | Next: update the sweep routine to run scripts/cleanup.py instead of its own STEP 4
 - 2026-12-19 18:28 | claude-thread | Removed GEMINI.md: Roy says Claude, Antigravity and Muse all read AGENTS.md and CLAUDE.md, so AGENTS.md (shared rules) + CLAUDE.md (Claude-only tools) is enough | Open: - | Next: -
 - 2026-12-19 18:25 | claude-thread | AGENTS.md is now the entry point for every agent (Claude, Antigravity, Muse); CLAUDE.md keeps only Claude-specific parts; GEMINI.md points Antigravity to AGENTS.md; agent names fixed | Open: Muse's config file unknown | Next: point Muse at AGENTS.md if it doesn't read it on its own
 - 2026-12-19 18:18 | claude-thread | Merged PR #59 and #60; Gmail sync: Cover, SkyGini, F5 rejected; Emerson, Gentex, abra, Holosis added as not-submitted; WORKFLOW.md, one template for all files, cvs/README.md index | Open: CV PDFs (repo is public), AiweOn interview result, abra/Holosis submitted or not | Next: check QUESTIONS.md before changing those files

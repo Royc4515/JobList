@@ -13,7 +13,9 @@ Every agent reads both this file and `CLAUDE.md`. The rules for all of you are h
    multi-step work; add your ACTIVITY.md entry when you finish.
 3. Sign every ACTIVITY.md entry with your agent name: `claude-sweep`, `claude-ranking`,
    `claude-thread`, `claude-local`, `antigravity`, `muse`, or `roy`.
-4. This repo is public: no phone numbers, ID numbers, CV PDFs or transcripts here.
+4. Never delete a role, lead or CV. Old files move to `closed/` only through
+   `scripts/cleanup.py` (WORKFLOW.md, "Cleanup and retention"); hard deletes are Roy's call.
+5. The repo is public. CV PDFs go in `cvs/` (Roy's decision, 2026-12-19: his own phone and email in them are fine). Never put an ID number, a transcript or grade sheet, or anyone else's phone number in the repo; check a PDF's text before committing it.
 
 ## Workflow for any change
 1. Add/edit the relevant `applications/*.md` or `leads/*.md` file.
@@ -76,7 +78,7 @@ Every interview, coding test or home assignment gets a folder `prep/<company>-<r
 (see `prep/README.md`): a research / mock-interview prompt, one-page notes for the call, a
 debrief afterwards, and a system prompt for a practice session (tutor or coach) that Roy can
 paste into a fresh Claude / Gemini session. Create or update the kit as soon as a stage is
-scheduled, and link it from the application file. Public repo: no phone, ID, CVs here.
+scheduled, and link it from the application file. Public repo: no ID numbers or transcripts here.
 
 ## Referral routing
 For every role Roy may apply to, check `leads/network-map.md` and say which contact to go

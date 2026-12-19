@@ -13,8 +13,9 @@ Claude in Chrome - whichever is available. Roy is logged in there.
 and `CLAUDE.md`.
 
 ## 1. Build the application files (no help from Roy needed)
-Work in `~/Documents/JobList-CVs/` (create it). **Never put these files in the repo -
-it is public and they contain Roy's phone number, email and ID number.**
+Work in `~/Documents/JobList-CVs/` (create it). Keep drafts and anything with an ID number or a transcript out of the repo (it is public).
+The final CV PDF that is actually sent goes into `cvs/` under its `cv_version:` name, after
+checking its text has no ID number (WORKFLOW.md, "CVs").
 1. **Base CV:** find `Roy_Carmelli_CV.docx` (the October 2026 CV; before 2026-10-11 it was `Roy_Carmelli_CV_sep2026.docx`) - first on this computer (Google
    Drive folder, Downloads, Documents); otherwise open drive.google.com in the browser,
    search for it and download it. It is the base CV Roy approved edits to.

@@ -13,7 +13,7 @@ ready to paste into a fresh session (Claude, Gemini, ChatGPT) or open on a side 
 Rules:
 - Before preparing any interview, read the actual invite for the interviewer's name, title,
   format and time (see AGENTS.md, "Interview prep").
-- The repo is public: no phone number, ID number, CV files or transcripts here. Facts already
+- The repo is public: no ID number or transcripts here (CV PDFs live in `cvs/`). Facts already
   in `PROFILE.md` and `applications/` are fine.
 - Link the kit from the application file's notes.
 

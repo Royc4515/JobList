@@ -55,8 +55,8 @@ Tailored CV per role: every role on the page has a download button for the CV Ro
 (or will send) there. The page reads `cvs/<cv>` = `{asset, file, updated}` from the
 Artifact's db, where `<cv>` is the `Roy_Carmelli_CV...` name in the role's `cv_version:`
 (roles that sent the same file share it) or `role-<file stem>` when `cv_version` names no
-file. The PDF lives only in the Artifact's asset store (CVs carry Roy's phone and email;
-this repo is public). Only editors (Roy) can add or replace one: on the page, the
+file. The PDF is kept in two places: `cvs/` in this repo (the record, see WORKFLOW.md) and
+the Artifact's asset store (for the page's download button). Only editors (Roy) can add or replace one: on the page, the
 "העלאת קו״ח (PDF)" button under a role, or from a session: upload with the Artifact tool
 (`asset: true`) and write the `cvs` doc with ArtifactData. Keep `cv_version:` set to the
 exact file name on every application.
@@ -84,7 +84,7 @@ likely questions, who he meets, what to ask, don'ts, a pre-call checklist and pr
 Source: `prep/next-interview.html` - only the `DATA` block at the top changes. Whenever an
 interview is scheduled, confirmed, moved or done, rewrite that block for the nearest upcoming
 interview (from its `prep/<dir>/` kit and the actual invite) and republish to the same URL. Public
-repo: same rules as `prep/` (no phone, ID, CV).
+repo: same rules as `prep/` (no ID numbers or transcripts).
 
 ## Automation
 A daily Routine "Daily JobList Gmail Sweep" (05:00 UTC) scans Gmail and commits
@@ -110,8 +110,8 @@ read `PROFILE.md` for Roy's targets and hard gates. The two browser scouts need 
 Claude in Chrome extension and are strictly read-only.
 
 Run once with `/job-hunt`. `/apply` submits the roles Roy approved in
-`submissions/` (tailored CVs via `scripts/tailor_cv.py`; CV files stay out of the repo,
-which is public) and waits for Roy's "שלח" before every submit. To run it on a schedule on Roy's computer, create a
+`submissions/` (tailored CVs via `scripts/tailor_cv.py`; the final PDF of each goes into `cvs/`, see
+WORKFLOW.md) and waits for Roy's "שלח" before every submit. To run it on a schedule on Roy's computer, create a
 **local Routine** in the Desktop app (Code tab -> Routines -> New routine -> Local):
 it needs the app running and the computer awake, but no open session. Anything that
 must run while the computer is off belongs in a cloud Routine instead - the browser

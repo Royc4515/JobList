@@ -13,17 +13,20 @@ is written here.
 | `applications/<company>-<role>.md` | One file per role: status, dates, CV sent, contacts, next step, change log | hand or agent |
 | `leads/<person-or-company>.md` | One file per networking contact | hand or agent |
 | `leads/network-map.md` | Who to ask about which company | hand or agent |
+| `cvs/*.pdf` | Every CV PDF, named exactly as `cv_version:` says | agent or hand |
 | `cvs/README.md` | Which CV file went to which role (generated) | never by hand |
 | `cv_emphasis/<Variant>.json` | Emphasis choices for each tailored CV | agent |
 | `prep/<company>-<role>/` | Interview and assignment prep kits | hand or agent |
+| `closed/applications/`, `closed/leads/` | Retired files moved by `scripts/cleanup.py` | the script |
 | `templates/` | The one template for applications and leads | rarely |
 | `README.md` | Dashboard between the DASHBOARD markers (generated) | never inside the markers |
 | `PROFILE.md`, `CV_EMPHASIS.md` | Targets, hard gates, fit rubric, CV method | Roy |
 
-CV PDFs are not in this repo: it is public and every CV carries Roy's phone and email.
-They live on Roy's private CV page (link in `cvs/README.md`). The repo keeps the record
-of which file went where (`cv_version:`), and the source that builds them
-(`scripts/build_base_cv.py`, `scripts/tailor_cv.py`, `scripts/style_cv.py`, `cv_emphasis/`).
+Every CV PDF that was built or sent lives in `cvs/` under the exact name in the application's
+`cv_version:` (Roy's decision, 2026-12-19: the repo is public, and his own phone and email in the
+CVs are fine). Never commit an ID number, a transcript or grade sheet, or anyone else's phone
+number: check a PDF's text (`pdftotext file.pdf -`) before adding it. The source that builds the
+CVs is here too (`scripts/build_base_cv.py`, `scripts/tailor_cv.py`, `scripts/style_cv.py`, `cv_emphasis/`).
 
 ## One template per file
 
@@ -71,6 +74,8 @@ Old lines are never deleted or rewritten; a correction is a new line.
   changes, add a dated line to the "Base CV" list in `scripts/build_cv_index.py`.
 - Tailored: `Roy_Carmelli_CV_<Variant>.pdf`, one variant per role or role family, built from the
   current base with `tailor_cv.py` then `style_cv.py`; decisions go in `cv_emphasis/<Variant>.json`.
+- Add every new CV PDF to `cvs/` in the same commit that sets `cv_version:`, and upload it to the
+  CV page too.
 - Never rename a PDF that was already sent: `cv_version:` and the CV page point at it by name.
   The date it was built is on the CV page and in the role's Notes line.
 
@@ -145,3 +150,33 @@ A question only Roy can answer goes to QUESTIONS.md, not into the log.
   Never force-push `main`.
 - `README.md` dashboard and `cvs/README.md` conflicts: don't merge them by hand, take
   either side and rebuild.
+
+## Cleanup and retention
+
+Nothing is hard-deleted by an agent. Old files move to `closed/applications/` or
+`closed/leads/` (searchable, out of the dashboard). Only Roy deletes for good, or an agent
+on Roy's explicit word in that conversation, logged in ACTIVITY.md.
+
+`python3 scripts/cleanup.py` prints what the rules below would move and what was saved by an
+exemption; `--apply --agent=<name>` does the moves with `git mv`, adds a dated Notes line to
+each file, and you then add one ACTIVITY.md entry listing them. Age is counted from the newest
+date written in the file (`found:`, `applied:`, any dated Notes line), not from git history,
+because a format-only commit touches every file.
+
+| Rule | Moves to closed/ when |
+| --- | --- |
+| Never applied | `not-submitted`, no `applied:`, quiet more than 30 days (Roy's standing rule) |
+| Gated out or closed | `not-submitted` with `fit_gates: 0` or a verified "Posting closed" Notes line, quiet more than 14 days |
+| Dropped | `dropped`, quiet more than 30 days |
+| Rejected | `rejected`, quiet more than 90 days (kept a quarter for re-applying to the same company) |
+| Dead lead | lead `status: dead`, quiet more than 60 days |
+
+Never moved, whatever the age:
+- `submitted`, `in-review`, `interview`, `offer` roles;
+- any file with a `contact:`, a referral or referrer in its Notes, or a lead pointing at it
+  (`linked_application:`) - Roy's standing rule from 15.12;
+- any file named in an open QUESTIONS.md line;
+- a lead linked to an active application.
+CV PDFs in `cvs/` are never moved or deleted: they are the record of what was sent.
+
+The cleanup runs only from `scripts/cleanup.py`, so every agent applies the same rules.
