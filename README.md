@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**102 applications** — **2** Interview · **3** In review · **39** Submitted · **17** Not submitted · **37** Rejected · **4** Dropped
+**102 applications** — **2** Interview · **3** In review · **40** Submitted · **16** Not submitted · **37** Rejected · **4** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-19 19:07 | muse | Gentex submitted via LinkedIn Easy Apply at Roy's approval (job 4502136455), rebuilt CV attached, required fields only, second-year screening question answered No; PR #61 merged to main first | Open: rebuilt PDF still not in cvs/ (connector pushes text only) | Next: wait for Gentex reply, follow up in two weeks if silent
 - 2026-12-19 18:50 | muse | Gentex CV rebuilt from the 2026-12-17 base (Roy approved in chat): Gentex variant in scripts/tailor_cv.py, cv_emphasis/Gentex.json, styled, one page, text/links verified; application Notes updated, status stays not-submitted | Open: rebuilt PDF could not be pushed through Muse's GitHub connector (text only), so cvs/Roy_Carmelli_CV_Gentex.pdf in the repo is still the 16.12 build until the new PDF is dropped in; posting asks second-year, Roy is third-year | Next: Roy approves submitting (LinkedIn Easy Apply / DevJobs) or not; whoever can push binaries replaces the PDF in cvs/
 - 2026-12-19 18:43 | claude-thread | Emerson: added cvs/Roy_Carmelli_CV_Emerson_3days.pdf (made by another Claude thread at Roy's ask, "Available 3 days a week"; text checked), set as cv_version; the 2-3 days version Roy_Carmelli_CV_Emerson.pdf stays in cvs/ | Open: not uploaded to the private CV page; Emerson still not submitted | Next: Roy applies with the 3-day CV and DMs Alon Malki
 - 2026-12-19 18:36 | claude-thread | Roy approved (19.12): moved 7 files to closed/applications/ with scripts/cleanup.py --apply: Amazon Virtual Platforms, Astera Labs, Intel Wi-Fi driver, Molex, NSO, Qualcomm 3097366, Wix. Nothing deleted | Open: Daily Gmail Sweep STEP 4 still uses git rm | Next: the sweep should call scripts/cleanup.py --apply --agent=claude-sweep
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-19 18:28 | claude-thread | Removed GEMINI.md: Roy says Claude, Antigravity and Muse all read AGENTS.md and CLAUDE.md, so AGENTS.md (shared rules) + CLAUDE.md (Claude-only tools) is enough | Open: - | Next: -
 - 2026-12-19 18:25 | claude-thread | AGENTS.md is now the entry point for every agent (Claude, Antigravity, Muse); CLAUDE.md keeps only Claude-specific parts; GEMINI.md points Antigravity to AGENTS.md; agent names fixed | Open: Muse's config file unknown | Next: point Muse at AGENTS.md if it doesn't read it on its own
 - 2026-12-19 18:18 | claude-thread | Merged PR #59 and #60; Gmail sync: Cover, SkyGini, F5 rejected; Emerson, Gentex, abra, Holosis added as not-submitted; WORKFLOW.md, one template for all files, cvs/README.md index | Open: CV PDFs (repo is public), AiweOn interview result, abra/Holosis submitted or not | Next: check QUESTIONS.md before changing those files
-- 2026-12-15 09:15 | claude-thread | Catch-up sweep: Qualcomm 3100711, Arm, Cover, monday.com, Wearable Devices submitted; Millennium in review; 7 stale roles deleted | Open: daily sweep can't push (repo not attached to the routine) | Next: Roy attaches Royc4515/JobList on the Scheduled page
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -62,10 +62,9 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md) · role 6 · stack 7 · gates 5 · path 5 — Python data analysis on REM mapping/validation data fits Roy's data and Python work; gate is 3 office days a week in Jerusalem, a long commute from central Israel
 - [SAP — Software Eng. Intern (Gateway)](applications/sap-software-eng-intern-gateway.md) · role 8 · stack 4 · gates 5 · path 7 — 3 semesters left passes; GPA 85+ borderline (85.09 vs transcript 84.47); posting CLOSED (careers.sap.com, 2026-10-05)
 
-**Unscored (4)** - run fit-reviewer:
+**Unscored (3)** - run fit-reviewer:
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [Emerson — Machine Learning Engineer Intern (Holon, 26015700)](applications/emerson-machine-learning-engineer-intern.md)
-- [Gentex Technologies Israel — Embedded AI Software Student (Computer Vision & Edge AI)](applications/gentex-embedded-ai-software-student.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 
 ## Pipeline
@@ -79,7 +78,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Google — Part-Time Software Engineering BS/MS Intern, 2027](applications/google-part-time-swe-intern-2027.md)
 - [Millennium — 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)](applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md)
 
-### 📤 Submitted (39)
+### 📤 Submitted (40)
 - [AI6Labs (Wearable Devices) — AI Engineer Student](applications/ai6labs-ai-engineer-student.md)
 - [Alignerr — Software Engineer (AI Training) - freelance](applications/alignerr-software-engineer-ai-training.md)
 - [Altera — Engineering Compute Student (R03491)](applications/altera-engineering-compute-student.md)
@@ -95,6 +94,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Elbit Systems — Software Developer Student - Netanya (Req 6355)](applications/elbit-software-developer-student-netanya.md)
 - [Elbit Systems — Software Engineering Student - Modi'in (Req 6608)](applications/elbit-software-engineering-student-modiin-6608.md)
 - [Elbit Systems — Software Engineering Student - Modi'in (Req 6610)](applications/elbit-software-engineering-student-modiin.md)
+- [Gentex Technologies Israel — Embedded AI Software Student (Computer Vision & Edge AI)](applications/gentex-embedded-ai-software-student.md)
 - [Google — Student Researcher, 2027](applications/google-student-researcher-2027.md)
 - [IAI (Israel Aerospace Industries) — Software Development Student](applications/iai-software-development-student-ashdod.md)
 - [IAI (Israel Aerospace Industries) - Elta — AI Student - Elta Land Systems (147135)](applications/iai-elta-ai-student-ashdod.md)
@@ -120,7 +120,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (17)
+### 📝 Not submitted (16)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
@@ -128,7 +128,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Elad Software Systems — Junior AI Implementation & Enablement Specialist (1007786)](applications/elad-junior-ai-implementation-enablement.md)
 - [Emerson — Machine Learning Engineer Intern (Holon, 26015700)](applications/emerson-machine-learning-engineer-intern.md)
-- [Gentex Technologies Israel — Embedded AI Software Student (Computer Vision & Edge AI)](applications/gentex-embedded-ai-software-student.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md)
@@ -197,7 +196,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
 | [Elad Software Systems](applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | 📝 Not submitted | 24 | — | — |
 | [Emerson](applications/emerson-machine-learning-engineer-intern.md) | Machine Learning Engineer Intern (Holon, 26015700) | 📝 Not submitted | — | — | — |
-| [Gentex Technologies Israel](applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | 📝 Not submitted | — | — | — |
 | [Holosis](applications/holosis-health-data-collection.md) | Health Data Collection | 📝 Not submitted | — | — | — |
 | [IAI (Israel Aerospace Industries) - Elta](applications/iai-elta-software-student-cpp-embedded-ashdod.md) | Software Development Student - C++ RT Embedded (147020) | 📝 Not submitted | gated | — | — |
 | [Microsoft](applications/microsoft-data-science-intern-herzliya.md) | Data Science Intern (200062523) | 🚫 Dropped | gated | — | — |
@@ -214,6 +212,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Siemens Industry Software Ltd.](applications/siemens-ai-research-student-512848.md) | AI Research Student (Job ID 512848) | ❌ Rejected | — | — | — |
 | [Siemens Industry Software Ltd.](applications/siemens-application-engineering-student-512845.md) | Application Engineering Student (Job ID 512845) | ❌ Rejected | — | — | — |
 | [Siemens](applications/siemens-software-developer-student-513944.md) | Software Developer Student (513944) | ❌ Rejected | — | — | — |
+| [Gentex Technologies Israel](applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | 📤 Submitted | — | 2026-12-19 | — |
 | [Arm](applications/arm-gpu-software-engineering-intern-product-integration.md) | GPU Software Engineering Intern - Product Integration (Job ID 2026-17992) | 📤 Submitted | — | 2026-12-14 | — |
 | [Qualcomm](applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | 📤 Submitted | — | 2026-12-14 | — |
 | [Cover](applications/cover-junior-full-stack-developer.md) | Junior Full-Stack Developer | ❌ Rejected | — | 2026-12-13 | — |

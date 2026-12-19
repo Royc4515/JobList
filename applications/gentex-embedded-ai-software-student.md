@@ -1,8 +1,8 @@
 ---
 company: Gentex Technologies Israel
 role: Embedded AI Software Student (Computer Vision & Edge AI)
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-19
 found: 2026-12-16
 source: Referally teaser (company hidden), identified on DevJobs; LinkedIn alert 18.12 says actively recruiting
 location: Ramat Gan
@@ -12,8 +12,8 @@ jd_link: https://www.devjobs.co.il/job-details/4480448266
 cv_version: Roy_Carmelli_CV_Gentex.pdf
 contact:
 follow_up:
-next_step: Apply with the Gentex CV; lead with driver monitoring and the neuro angle
-gmail: עוד לא הוגש - אין מייל אישור (נבדק 19/12)
+next_step: Wait for Gentex reply; follow up if no response in two weeks
+gmail: הוגש ב-LinkedIn Easy Apply 19/12, אישור במסך ההגשה
 fit_role:
 fit_stack:
 fit_gates:
@@ -42,3 +42,4 @@ C, C++, Python, systems programming, computer architecture, driver monitoring.
 2026-12-18 - LinkedIn job alert: Gentex Corporation "actively recruiting" for this role.
 2026-12-19 - Still not submitted: no confirmation mail in Gmail.
 2026-12-19 - Tailored CV rebuilt by muse from the 2026-12-17 base (the 16.12 build still had 225 problems): Gentex variant added to scripts/tailor_cv.py (focus C/C++ and Python, coursework Computer Architecture + Data Structures), emphasis decisions in cv_emphasis/Gentex.json, styled with style_cv.py, one page, text and links verified. Waiting for Roy's approval before submitting; posting asks for a second-year student and Roy is third-year (graduates Feb 2028), no embedded/NPU experience claimed.
+2026-12-19 - Submitted by muse via LinkedIn Easy Apply at Roy's approval (job 4502136455, Gentex Corporation, Ramat Gan, on-site part-time), with the rebuilt Roy_Carmelli_CV_Gentex.pdf. Required fields only, no cover letter: contact info and one screening question "Are you a second-year B.Sc. student in Computer Science?" answered truthfully No. LinkedIn confirmation: "Application submitted", listing marked Applied.

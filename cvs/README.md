@@ -51,7 +51,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [Siemens Industry Software Ltd.](../applications/siemens-software-engineering-student.md) | Software Engineering Student | rejected | 2026-06-23 |
 | ″ | [Personetics](../applications/personetics-ai-automation-specialist-student.md) | AI & Automation Specialist Student | dropped | - |
 | `Roy_Carmelli_CV_General_RedHat.docx.pdf` | [Red Hat](../applications/redhat-software-engineering-intern-ecosystem.md) | Software Engineering Intern - Ecosystem Engineering (Special Projects) R-055020 | rejected | 2026-05-18 |
-| [`Roy_Carmelli_CV_Gentex.pdf`](Roy_Carmelli_CV_Gentex.pdf) | [Gentex Technologies Israel](../applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | not-submitted | - |
+| [`Roy_Carmelli_CV_Gentex.pdf`](Roy_Carmelli_CV_Gentex.pdf) | [Gentex Technologies Israel](../applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | submitted | 2026-12-19 |
 | [`Roy_Carmelli_CV_Google.pdf`](Roy_Carmelli_CV_Google.pdf) | [Google](../applications/google-part-time-swe-intern-2027.md) | Part-Time Software Engineering BS/MS Intern, 2027 | in-review | 2026-10-01 |
 | [`Roy_Carmelli_CV_Google_Research.pdf`](Roy_Carmelli_CV_Google_Research.pdf) | [Google](../applications/google-student-researcher-2027.md) | Student Researcher, 2027 | submitted | 2026-10-25 |
 | [`Roy_Carmelli_CV_GrowthSpace.pdf`](Roy_Carmelli_CV_GrowthSpace.pdf) | [GrowthSpace](../applications/growthspace-ai-agent-designer-part-time.md) | AI Agent Designer (Part-Time) | rejected | 2026-10-06 |
