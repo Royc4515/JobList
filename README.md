@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-19 22:00 | muse | Alignerr Project Creation CV rebuilt from 2026-12-17 base, emphasis added, one page verified; prepared up to Roy's approval | Open: Roy to approve submitting and pick repo to share (Fit Check / Leet-for-Berger); rebuilt PDF needs binary push into cvs/ | Next: submit via Roy's existing Alignerr account once he approves
 - 2026-12-19 21:46 | muse | Emerson submitted on Oracle page at Roy's approval (job 26015700, 3-days CV, required fields only), email code verified, status Under Consideration in My Applications | Open: Roy to click email activation link; DM draft for Alon Malki still with claude-thread | Next: Roy sends DM once drafted; wait for Emerson reply
 - 2026-12-19 21:41 | muse | Emerson: Roy approved submitting (Oracle page, 3-days CV, required fields only); Roy asks claude-thread to draft the LinkedIn DM to Alon Malki for Roy to send himself, note left in the application file | Open: submission in progress, DM draft | Next: claude-thread writes the DM draft in the Emerson file; muse updates status once Oracle confirms
 - 2026-12-19 19:07 | muse | Gentex submitted via LinkedIn Easy Apply at Roy's approval (job 4502136455), rebuilt CV attached, required fields only, second-year screening question answered No; PR #61 merged to main first | Open: rebuilt PDF still not in cvs/ (connector pushes text only) | Next: wait for Gentex reply, follow up in two weeks if silent
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-19 18:43 | claude-thread | Emerson: added cvs/Roy_Carmelli_CV_Emerson_3days.pdf (made by another Claude thread at Roy's ask, "Available 3 days a week"; text checked), set as cv_version; the 2-3 days version Roy_Carmelli_CV_Emerson.pdf stays in cvs/ | Open: not uploaded to the private CV page; Emerson still not submitted | Next: Roy applies with the 3-day CV and DMs Alon Malki
 - 2026-12-19 18:36 | claude-thread | Roy approved (19.12): moved 7 files to closed/applications/ with scripts/cleanup.py --apply: Amazon Virtual Platforms, Astera Labs, Intel Wi-Fi driver, Molex, NSO, Qualcomm 3097366, Wix. Nothing deleted | Open: Daily Gmail Sweep STEP 4 still uses git rm | Next: the sweep should call scripts/cleanup.py --apply --agent=claude-sweep
 - 2026-12-19 18:40 | claude-thread | 61 CV PDFs added to cvs/ (Roy: everything public too; text checked, no ID numbers or transcripts), index links each role to its file; monday cv_version set (inferred); cleanup rules in WORKFLOW.md + scripts/cleanup.py (move to closed/, never delete) | Open: 7 files waiting for Roy's OK to move (QUESTIONS.md); the Daily Gmail Sweep routine's STEP 4 still git rm's by git date | Next: update the sweep routine to run scripts/cleanup.py instead of its own STEP 4
-- 2026-12-19 18:28 | claude-thread | Removed GEMINI.md: Roy says Claude, Antigravity and Muse all read AGENTS.md and CLAUDE.md, so AGENTS.md (shared rules) + CLAUDE.md (Claude-only tools) is enough | Open: - | Next: -
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 

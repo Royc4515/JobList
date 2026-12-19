@@ -43,3 +43,4 @@ Not recorded.
 2026-11-30 - Re-assessed with Roy: verdict `side` (growth as an AI developer, gates, pay). Pay is an estimate, not from the posting.
 
 2026-11-30 - Pay estimate re-checked against Israeli student and junior AI salary guides (students 45-90 ILS/h, international dev centres 65-90; junior AI 18-30K ILS/month) and Alignerr's published ranges.
+2026-12-19 - Tailored CV rebuilt by muse from the 2026-12-17 base (old build was pre-25.11 style): Alignerr variant in tailor_cv, emphasis in cv_emphasis/Alignerr.json, styled, one page verified. Waiting for Roy's approval to submit and his choice of repo to share (Fit Check or Leet-for-Berger, no secrets in history). Rebuilt PDF needs a binary push to replace cvs/Roy_Carmelli_CV_Alignerr.pdf.
