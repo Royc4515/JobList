@@ -93,3 +93,53 @@ gets a dated Notes line saying so.
    one line per company for a batch, e.g.
    `[status] Cover - rejected 17.12 (posting closed)`.
 5. Status changes also go to the shared waiting page (see CLAUDE.md, "Shareable page").
+
+## Agents working together
+
+Several agents write here: the daily Gmail sweep routine, the job-ranking routine, task
+threads, local agents on Roy's computer, and Roy by hand. They never talk directly; they
+talk through the repo. Two files carry it:
+
+- **[`ACTIVITY.md`](ACTIVITY.md)** - the shared log. This is how agents listen to each other.
+- **[`QUESTIONS.md`](QUESTIONS.md)** - open questions for Roy, the only place to put them.
+
+The README dashboard shows the open questions and the latest log entries at the top.
+
+### Before you write (listen)
+1. `git pull` (or fetch and rebase). Never work from a stale clone.
+2. Read the newest entries in `ACTIVITY.md` and its Claims list.
+3. Read the `## Notes` log of every file you are about to change.
+4. Check `QUESTIONS.md`: if a file you are touching has an open question, do not decide
+   it yourself; build around it.
+5. If another agent claimed the file less than 6 hours ago, leave it and log that you skipped it.
+
+### While you work (claim)
+For work that spans more than one commit or more than a few minutes, add a line under
+`## Claims` in ACTIVITY.md and push it first:
+`- 2026-12-19 18:00 | <agent> | <files or company> | <what you are doing>`.
+Delete the line in your final commit. A claim older than 6 hours is stale: take it over
+and say so in your log entry.
+
+### After you write (explain)
+Add one entry to the end of `## Log` in ACTIVITY.md, in this fixed form:
+
+`- YYYY-MM-DD HH:MM | <agent> | <what changed, with the source> | Open: <unverified, assumed or unfinished> | Next: <what the next agent or Roy should do or check>`
+
+Name the agent the same way every time: `sweep` (Daily JobList Gmail Sweep), `ranking`
+(job-ranking routine), `thread (<channel>)`, `local (<command>)`, `roy`.
+What the next agent must be able to learn from your entry and the file's Notes line:
+- why a status changed and the proof (which mail, from whom, which date);
+- what you assumed or could not verify, said as such;
+- what is still open and who it waits on.
+A question only Roy can answer goes to QUESTIONS.md, not into the log.
+
+### Conflicts and Roy's edits
+- Roy's hand edits win. Never revert or overwrite a change Roy made; if it contradicts
+  Gmail, add a Notes line and a QUESTIONS.md line instead.
+- Never overwrite a newer Notes line or a newer status written by another agent; add
+  your finding as a new dated line and log the disagreement.
+- Small commits, pushed right away, in the commit format above. On a rejected push:
+  rebase on the new `main`, re-read what changed, re-run `build_dashboard.py`, push again.
+  Never force-push `main`.
+- `README.md` dashboard and `cvs/README.md` conflicts: don't merge them by hand, take
+  either side and rebuild.

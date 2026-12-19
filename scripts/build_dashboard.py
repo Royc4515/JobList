@@ -209,6 +209,53 @@ def esc(value):
     return (value or "").replace("|", "\\|").strip() or "—"
 
 
+
+# Agents coordinate through two files at the repo root (WORKFLOW.md, "Agents working
+# together"). The dashboard shows their open/latest entries so Roy and every agent
+# see the same picture without opening them.
+ACTIVITY = ROOT / "ACTIVITY.md"
+QUESTIONS = ROOT / "QUESTIONS.md"
+ACTIVITY_SHOWN = 8
+
+
+def activity_lines(path=ACTIVITY, limit=ACTIVITY_SHOWN):
+    """Return the newest `limit` log entries (lines starting `- YYYY-MM-DD`), newest first."""
+    if not path.exists():
+        return []
+    text = path.read_text(encoding="utf-8")
+    # Only the Log section: Claims lines use the same date prefix but are not history.
+    text = text.split("## Log", 1)[1] if "## Log" in text else text
+    entries = [l for l in text.splitlines() if re.match(r"^- \d{4}-\d{2}-\d{2}", l)]
+    # don't touch / the log is append-only, so file order is time order; sorting by
+    # the date string would scramble same-day entries from different agents
+    return list(reversed(entries))[:limit]
+
+
+def open_questions(path=QUESTIONS):
+    """Return the open questions for Roy (unchecked `- [ ]` items)."""
+    if not path.exists():
+        return []
+    return [l[len("- [ ] "):].strip() for l in path.read_text(encoding="utf-8").splitlines()
+            if l.startswith("- [ ] ")]
+
+
+def build_coordination():
+    out = []
+    qs = open_questions()
+    out.append(f"## Questions for Roy ({len(qs)})")
+    out.append("")
+    out.extend(f"- {q}" for q in qs) if qs else out.append("None open. Agents add them to [`QUESTIONS.md`](QUESTIONS.md).")
+    out.append("")
+    acts = activity_lines()
+    out.append("## Latest activity")
+    out.append("")
+    out.extend(acts) if acts else out.append("No entries yet.")
+    out.append("")
+    out.append("Full log: [`ACTIVITY.md`](ACTIVITY.md).")
+    out.append("")
+    return out
+
+
 def build_dashboard(apps, leads):
     total = len(apps)
     counts = {s: 0 for s in STATUS_ORDER}
@@ -225,6 +272,9 @@ def build_dashboard(apps, leads):
     )
     out.append(f"**{total} applications** — {stats}")
     out.append("")
+
+    # Open questions first: an answer from Roy is what unblocks agents soonest.
+    out.extend(build_coordination())
 
     # Ranked queue goes first: "what do I submit next" is the question the
     # dashboard exists to answer, and the pipeline below only says what exists.

@@ -117,5 +117,31 @@ class ClosedNote(unittest.TestCase):
         self.assertTrue(bd.posting_closed(text + "2026-10-06 - Posting closed: board 404.\n"))
 
 
+class Coordination(unittest.TestCase):
+    def _file(self, text):
+        import tempfile, pathlib
+        d = tempfile.mkdtemp()
+        p = pathlib.Path(d) / "f.md"
+        p.write_text(text, encoding="utf-8")
+        return p
+
+    def test_activity_newest_first_in_file_order(self):
+        p = self._file("# x\n## Claims\n- 2026-12-19 18:00 | a | claim\n## Log\n"
+                       "- 2026-12-19 10:00 | a | first\n- 2026-12-19 09:00 | b | second\n")
+        lines = bd.activity_lines(p, limit=5)
+        # append order is time order, even when a later entry carries an earlier clock
+        self.assertEqual(lines[0], "- 2026-12-19 09:00 | b | second")
+        self.assertEqual(len(lines), 2)  # the claim is not log history
+
+    def test_open_questions_only_unchecked(self):
+        p = self._file("- [ ] open one\n- [x] done one\n- [ ] open two\n")
+        self.assertEqual(bd.open_questions(p), ["open one", "open two"])
+
+    def test_missing_files_are_empty(self):
+        import pathlib
+        self.assertEqual(bd.activity_lines(pathlib.Path("/nonexistent/a.md")), [])
+        self.assertEqual(bd.open_questions(pathlib.Path("/nonexistent/q.md")), [])
+
+
 if __name__ == "__main__":
     unittest.main()

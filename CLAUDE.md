@@ -9,6 +9,9 @@ format for this repo: layout, the single file template, status values, the dated
 log, CV naming, commit messages, and "check the repo and Gmail before reporting". This
 repo is the source of truth: anything learned about a role, contact or CV in a chat or
 on a page is written here before it is reported as done.
+Other agents work here too: before writing, pull and read the newest entries in
+[`ACTIVITY.md`](ACTIVITY.md) and the open [`QUESTIONS.md`](QUESTIONS.md); after writing,
+add your ACTIVITY.md entry (WORKFLOW.md, "Agents working together").
 
 ## Workflow for any change
 1. Add/edit the relevant `applications/*.md` or `leads/*.md` file.
