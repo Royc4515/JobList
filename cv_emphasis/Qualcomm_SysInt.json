@@ -1,0 +1,8 @@
+[
+ {"phrase": "automation, tests and CI", "level": "strong", "why": "the team builds Python automation and CI/regression infrastructure; critique: role identity"},
+ {"phrase": "Tests, CI and Docker", "level": "strong", "why": "direct proof of tests and CI on real projects; critique: second strong"},
+ {"phrase": "guardrails", "level": "soft", "why": "validation and fallbacks around models; critique: soft"},
+ {"phrase": "Python Data Processing (98)", "level": "soft", "why": "Python is the named stack; critique: soft"},
+ {"phrase": "a code judge in 8 languages", "level": "soft", "why": "automated execution and result checking, close to regression testing; critique: soft"},
+ {"phrase": "1,500+ page views", "level": "strong", "grow": 1, "why": "a live system with real users; critique: number with its noun"}
+]

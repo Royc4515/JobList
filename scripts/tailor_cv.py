@@ -58,6 +58,14 @@ NEURO_PROJECT = "Cognitive Background: OpenNeuro logs cleaned for regression (Pa
 # courses: list of COURSES keys -> adds a coursework line. neuro: adds the project.
 # Each added line must stay one line: with neuro, use at most two courses, or the CV spills.
 VARIANTS = {
+    "SAP_CDC": {"focus": "Full-stack developer who troubleshoots web apps end to end: APIs, logs and databases.",
+                "courses": ["DS", "ASP"]},
+    "Qualcomm_Platform": {"focus": "Python developer building automation and developer tools, with CI, Docker and Claude Code.",
+                          "courses": ["PDP", "DS"]},
+    "Qualcomm_SysInt": {"focus": "Python developer building automation, tests and CI for AI-powered systems.",
+                        "courses": ["PDP", "ARCH"]},
+    "Altera_CAD": {"focus": "Python and C/C++ developer building scripts, dashboards and tools with AI coding agents.",
+                   "courses": ["PDP", "ARCH"]},
     "General": {"focus": None},
     "Google": {"grad": True, "focus": "Software developer focused on AI systems and backend, building LLM agents "
                         "in Python.",

@@ -1,0 +1,8 @@
+[
+ {"phrase": "automation and developer tools", "level": "strong", "why": "platform engineering builds internal tools and automation; critique: role identity, strong"},
+ {"phrase": "Tests, CI and Docker", "level": "strong", "why": "closest direct proof of CI/CD and containers, listed as advantages; critique: second strong"},
+ {"phrase": "Python Data Processing (98)", "level": "soft", "why": "the posting asks an 85+ average, grades show it; critique: soft"},
+ {"phrase": "Data Structures (93)", "level": "soft", "why": "same; critique: soft beside another course, separated by a dot"},
+ {"phrase": "its own MCP server", "level": "soft", "why": "interest in AI-powered engineering tools is an advantage; critique: soft"},
+ {"phrase": "1,500+ page views", "level": "strong", "grow": 1, "why": "a live system with real users; critique: number with its noun"}
+]

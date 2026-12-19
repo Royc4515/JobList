@@ -1,0 +1,9 @@
+[
+ {"phrase": "troubleshoots web apps end to end", "level": "strong", "why": "the role is ticket investigation and troubleshooting in a web environment; critique: role identity, strong"},
+ {"phrase": "APIs, logs and databases", "level": "soft", "why": "what a cloud-ops investigation touches; critique: same line as strong, so soft"},
+ {"phrase": "Available 2-3 days a week", "level": "soft", "why": "the posting offers 2-3 days on site with flexible hours; critique: soft"},
+ {"phrase": "1,500+ page views", "level": "strong", "grow": 1, "why": "a live system Roy runs for real users; critique: number with its noun"},
+ {"phrase": "Decision-making under pressure", "level": "soft", "why": "the posting asks to work under pressure; critique: label already bold-ish, soft only"},
+ {"phrase": "Native English and Hebrew", "level": "soft", "why": "fluent English is required; critique: soft"},
+ {"phrase": "Tests, CI and Docker", "level": "soft", "why": "operational tooling; critique: soft, budget kept"}
+]
