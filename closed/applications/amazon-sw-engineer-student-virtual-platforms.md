@@ -38,3 +38,4 @@ Moot while the studies gate fails.
 2026-09-30 - Found via Indeed on 2026-09-27 (posted 2026-09-22). Tracked so it is not re-suggested. Not applied.
 
 2026-09-30 - Roy confirmed his expected graduation is **February 2028**, so about three semesters remain (not one year, as the tracker assumed). Re-scored against that. Still fails: this role needs two years remaining.
+2026-12-19 - Moved to closed/ by cleanup (claude-thread): not submitted, gated out, 79 days quiet.

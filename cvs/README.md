@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**68 CV files across 109 applications.**
+**65 CV files across 102 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,6 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_AmazonSDE.pdf`](Roy_Carmelli_CV_AmazonSDE.pdf) | [Amazon](../applications/amazon-sde-intern-2027-haifa.md) | 2027 Software Dev Engineer Intern - Tel Aviv (10592104) / Haifa (10592105) | rejected | 2026-11-08 |
 | `Roy_Carmelli_CV_and_Transcript_Amazon.pdf` | [Amazon (Annapurna Labs)](../applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | dropped | - |
 | [`Roy_Carmelli_CV_Apple.pdf`](Roy_Carmelli_CV_Apple.pdf) | [Apple](../applications/apple-software-engineering-student-hardware-2026.md) | Software Engineering Student - Hardware org (200676939-0865) | submitted | 2026-10-25 |
-| ″ | [NSO Group](../applications/nso-group-software-developer-student.md) | Software Developer - Student Position | dropped | - |
 | [`Roy_Carmelli_CV_Arm.pdf`](Roy_Carmelli_CV_Arm.pdf) | [Arm](../applications/arm-gpu-software-engineering-intern-product-integration.md) | GPU Software Engineering Intern - Product Integration (Job ID 2026-17992) | submitted | 2026-12-14 |
 | [`Roy_Carmelli_CV_Artlist.pdf`](Roy_Carmelli_CV_Artlist.pdf) | [Artlist](../applications/artlist-junior-full-stack-developer.md) | Junior Full Stack Developer (Payment Team, Growth Group) | rejected | 2026-10-25 |
 | `Roy_Carmelli_CV_Aug2026.pdf` | [Elbit Systems](../applications/elbit-software-engineering-student-modiin-6608.md) | Software Engineering Student - Modi'in (Req 6608) | submitted | 2026-08-24 |
@@ -72,13 +71,11 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_Millennium_QD.pdf`](Roy_Carmelli_CV_Millennium_QD.pdf) | [Millennium](../applications/millennium-quantitative-developer-intern.md) | 2027 Quantitative Developer Intern, Tel Aviv | submitted | 2026-12-01 |
 | [`Roy_Carmelli_CV_Mobileye_Calib.pdf`](Roy_Carmelli_CV_Mobileye_Calib.pdf) | [Mobileye](../applications/mobileye-algorithm-sw-developer-student-calibration.md) | Algorithm SW Developer Student - Calibration Team | rejected | 2026-11-22 |
 | [`Roy_Carmelli_CV_Mobileye_Data.pdf`](Roy_Carmelli_CV_Mobileye_Data.pdf) | [Mobileye](../applications/mobileye-data-analysis-engineer-student.md) | Data Analysis Engineer - Student Position (REM) | not-submitted | - |
-| [`Roy_Carmelli_CV_Molex.pdf`](Roy_Carmelli_CV_Molex.pdf) | [Molex (Teramount)](../applications/molex-teramount-software-engineer-student.md) | Software Engineer - Student Position (196845) | not-submitted | - |
 | [`Roy_Carmelli_CV_monday.pdf`](Roy_Carmelli_CV_monday.pdf) | [monday.com](../applications/monday-associate-product-builder-monday-agents.md) | Associate Product Builder - monday agents | submitted | 2026-12-13 |
 | [`Roy_Carmelli_CV_Monticello.pdf`](Roy_Carmelli_CV_Monticello.pdf) | [Monticello (MONTICELLOAM)](../applications/monticello-ai-engineer.md) | AI Engineer (new Israel office) | submitted | 2026-12-01 |
 | [`Roy_Carmelli_CV_NVIDIA.pdf`](Roy_Carmelli_CV_NVIDIA.pdf) | [NVIDIA](../applications/nvidia-software-engineering-student-dpu-bmc.md) | Software Engineering Student - DPU BMC Development (JR2028974) | submitted | 2026-11-11 |
 | [`Roy_Carmelli_CV_OptimumEDA.pdf`](Roy_Carmelli_CV_OptimumEDA.pdf) | [Optimum EDA and CAD Services](../applications/optimum-eda-computer-science-student-final-year.md) | Computer Science Student (Final Year) | submitted | 2026-10-01 |
 | [`Roy_Carmelli_CV_Qualcomm.pdf`](Roy_Carmelli_CV_Qualcomm.pdf) | [Qualcomm](../applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | submitted | 2026-12-14 |
-| [`Roy_Carmelli_CV_Qualcomm_AITest.pdf`](Roy_Carmelli_CV_Qualcomm_AITest.pdf) | [Qualcomm](../applications/qualcomm-ai-driven-test-automation-intern-3097366.md) | FY27 - AI Driven Test Automation Engineering Intern (3097366) | dropped | - |
 | [`Roy_Carmelli_CV_Qualcomm_Platform.pdf`](Roy_Carmelli_CV_Qualcomm_Platform.pdf) | [Qualcomm](../applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) | FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan) | not-submitted | - |
 | [`Roy_Carmelli_CV_Qualcomm_SysInt.pdf`](Roy_Carmelli_CV_Qualcomm_SysInt.pdf) | [Qualcomm](../applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) | FY27 Intern - System Integration (Hod Hasharon) | not-submitted | - |
 | [`Roy_Carmelli_CV_Rafael_AI.pdf`](Roy_Carmelli_CV_Rafael_AI.pdf) | [Rafael](../applications/rafael-ai-applications-student.md) | CS Student - AI-Based Application Development (13481) | dropped | - |
@@ -97,7 +94,6 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_WearableDevices.pdf`](Roy_Carmelli_CV_WearableDevices.pdf) | [Wearable Devices](../applications/wearable-devices-software-developer-student-1007.md) | Software Developer Student (Position | submitted | 2026-12-13 |
 | `גרסת Low-Level / Systems` | [Apple](../applications/apple-sw-engineering-student-herzliya.md) | SW Engineering Student (Herzliya) | submitted | 2026-07-31 |
 | ″ | [Apple](../applications/apple-sw-engineering-student-jerusalem.md) | SW Engineering Student | submitted | 2026-07-31 |
-| `גרסת Low-Level / Systems (אם בכל זאת מגיש)` | [Intel](../applications/intel-wifi-driver-software-developer-student.md) | Wi-Fi Driver Software Developer Student (JR0284349) | rejected | 2026-06-02 |
 | `(not recorded)` | [Intel](../applications/intel-ai-product-analyst-student.md) | AI Product Analyst Student - AI Solutions Group (JR0284923) | submitted | 2026-08-10 |
 | ″ | [Mobileye](../applications/mobileye-python-developer-student-jerusalem.md) | Python Developer - Student Position (Road algorithm team) | submitted | 2026-08-09 |
 | ″ | [Mobileye](../applications/mobileye-software-engineer-student.md) | Software Engineer Student Position | submitted | 2026-08-05 |
@@ -105,10 +101,8 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [מערך הדיגיטל הלאומי](../applications/national-digital-agency-design-system-student.md) | סטודנט/ית מפתח/ת Design System | submitted | 2026-06-24 |
 | ″ | [AI Practi (פרקטי AI)](../applications/ai-practi-full-stack-developer.md) | Full Stack Developer (junior) | not-submitted | - |
 | ″ | [Amazon (Annapurna Labs)](../applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | not-submitted | - |
-| ″ | [Amazon (Annapurna Labs)](../applications/amazon-sw-engineer-student-virtual-platforms.md) | Software Engineer Student, Virtual Platforms, Annapurna Labs | not-submitted | - |
 | ″ | [SAP](../applications/sap-software-eng-intern-gateway.md) | Software Eng. Intern (Gateway) | not-submitted | - |
 | ″ | [Amazon](../applications/amazon-software-dev-engineer-intern-haifa.md) | 2026 Software Dev Engineer Intern - Haifa, Israel (3147202) | rejected | 2026-07-23 |
-| ″ | [Astera Labs](../applications/astera-labs-see-email.md) | (ראה מייל לפרטי המשרה) | rejected | 2026-06-16 |
 | ″ | [ChargeAfter](../applications/chargeafter-integration-engineer-intern.md) | Integration Engineer Intern - Operations Group | rejected | 2026-08-17 |
 | ″ | [Fullpath](../applications/fullpath-junior-backend-engineer.md) | Junior Backend Engineer | rejected | 2026-07-21 |
 | ″ | [Mobileye](../applications/mobileye-algorithm-developer-student.md) | Algorithm Developer Student | rejected | 2026-08-09 |
@@ -121,7 +115,6 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [Siemens](../applications/siemens-software-developer-student-513944.md) | Software Developer Student (513944) | rejected | - |
 | ″ | [Taboola](../applications/taboola-software-engineer-intern.md) | Software Engineer Intern | rejected | 2026-10-08 |
 | ″ | [Texas Instruments](../applications/ti-wifi-software-development-intern.md) | WiFi Software Development Intern (25007138) | rejected | 2026-07-23 |
-| ″ | [Wix](../applications/wix-see-email.md) | (ראה מייל לפרטי המשרה) | rejected | 2026-05-11 |
 | ″ | [Microsoft](../applications/microsoft-data-science-intern-herzliya.md) | Data Science Intern (200062523) | dropped | - |
 
 ## Files not linked to any application
@@ -131,4 +124,6 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - [`Roy_Carmelli_CV_AmazonMLIL.pdf`](Roy_Carmelli_CV_AmazonMLIL.pdf)
 - [`Roy_Carmelli_CV_HE.pdf`](Roy_Carmelli_CV_HE.pdf)
 - [`Roy_Carmelli_CV_IAI_SW.pdf`](Roy_Carmelli_CV_IAI_SW.pdf)
+- [`Roy_Carmelli_CV_Molex.pdf`](Roy_Carmelli_CV_Molex.pdf)
+- [`Roy_Carmelli_CV_Qualcomm_AITest.pdf`](Roy_Carmelli_CV_Qualcomm_AITest.pdf)
 - [`Roy_Carmelli_CV_old_25-11.pdf`](Roy_Carmelli_CV_old_25-11.pdf)

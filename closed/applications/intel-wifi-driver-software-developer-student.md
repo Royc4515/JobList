@@ -36,3 +36,4 @@ Not recorded.
 
 ## Notes
 Not recorded.
+2026-12-19 - Moved to closed/ by cleanup (claude-thread): rejected, 200 days quiet.

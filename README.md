@@ -20,17 +20,17 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**109 applications** — **2** Interview · **3** In review · **39** Submitted · **19** Not submitted · **40** Rejected · **6** Dropped
+**102 applications** — **2** Interview · **3** In review · **39** Submitted · **17** Not submitted · **37** Rejected · **4** Dropped
 
-## Questions for Roy (4)
+## Questions for Roy (3)
 
 - 2026-12-19 (claude-thread) How did the AiweOn interview on 10.12 end? - applications/aiweon-ai-builder.md
 - 2026-12-19 (claude-thread) Did the 13.12 applications to abra and Holosis go through? Gmail has no confirmation. - applications/abra-ai-automation-student.md, applications/holosis-health-data-collection.md
 - 2026-12-19 (claude-thread) Emerson asks 3-4 days a week, the CV says 2-3. Make a 3-day version? - applications/emerson-machine-learning-engineer-intern.md
-- 2026-12-19 (claude-thread) The cleanup rules would move 7 files to closed/ (none deleted): Amazon Virtual Platforms (gated, Omer's list says not for you), Molex (posting closed), NSO and Qualcomm 3097366 (dropped), Astera Labs, Intel Wi-Fi driver, Wix (rejected months ago). OK to run `scripts/cleanup.py --apply`? - scripts/cleanup.py
 
 ## Latest activity
 
+- 2026-12-19 18:36 | claude-thread | Roy approved (19.12): moved 7 files to closed/applications/ with scripts/cleanup.py --apply: Amazon Virtual Platforms, Astera Labs, Intel Wi-Fi driver, Molex, NSO, Qualcomm 3097366, Wix. Nothing deleted | Open: Daily Gmail Sweep STEP 4 still uses git rm | Next: the sweep should call scripts/cleanup.py --apply --agent=claude-sweep
 - 2026-12-19 18:40 | claude-thread | 61 CV PDFs added to cvs/ (Roy: everything public too; text checked, no ID numbers or transcripts), index links each role to its file; monday cv_version set (inferred); cleanup rules in WORKFLOW.md + scripts/cleanup.py (move to closed/, never delete) | Open: 7 files waiting for Roy's OK to move (QUESTIONS.md); the Daily Gmail Sweep routine's STEP 4 still git rm's by git date | Next: update the sweep routine to run scripts/cleanup.py instead of its own STEP 4
 - 2026-12-19 18:28 | claude-thread | Removed GEMINI.md: Roy says Claude, Antigravity and Muse all read AGENTS.md and CLAUDE.md, so AGENTS.md (shared rules) + CLAUDE.md (Claude-only tools) is enough | Open: - | Next: -
 - 2026-12-19 18:25 | claude-thread | AGENTS.md is now the entry point for every agent (Claude, Antigravity, Muse); CLAUDE.md keeps only Claude-specific parts; GEMINI.md points Antigravity to AGENTS.md; agent names fixed | Open: Muse's config file unknown | Next: point Muse at AGENTS.md if it doesn't read it on its own
@@ -50,17 +50,15 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 5. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
 6. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
 
-**Gated out (6)** - a hard gate failed; close or drop:
+**Gated out (5)** - a hard gate failed; close or drop:
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
-- [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md) · role 6 · stack 5 · gates 0 · path 2 — GATED: requires at least 2 years remaining until graduation, Roy has about three semesters
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md) · role 6 · stack 5 · gates 0 · path 4 — Gate fails - posting requires 2+ years of study remaining (mandatory), Roy has ~3 semesters (Feb 2028); C++ yes but no RT/embedded; Linux asked; 3 days/week on-site Ashdod mandatory
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md) · role 7 · stack 7 · gates 0 · path 8 — Gate fails - must graduate after August 2028, Roy graduates Feb 2028; GPA 85+ also borderline (official transcript 84.47); stack fits (Python/C++, Claude Code, Flask/MongoDB)
 - [Samsung Israel R&D Center (SIRC) — Algorithm's Infrastructure Student](applications/samsung-sirc-algorithms-infrastructure-student.md) · role 9 · stack 9 · gates 0 · path 8 — GATED: requires 2+ years left (Roy ~17 months). Otherwise the closest stack match found yet - AI agents and coding agents are a must-have, Python/React/CI tooling; 10 min from Ramat Gan; cold big brand.
 - [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md) · role 4 · stack 6 · gates 0 · path 7 — Cloud ops support student, support/IT track; schedule fits perfectly; asks 2 years left (Roy ~14 months) so the gate fails; warm SAP contacts not asked yet
 
-**Posting closed (3)** - no longer open to applicants; drop when confirmed:
+**Posting closed (2)** - no longer open to applicants; drop when confirmed:
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md) · role 6 · stack 7 · gates 5 · path 5 — Python data analysis on REM mapping/validation data fits Roy's data and Python work; gate is 3 office days a week in Jerusalem, a long commute from central Israel
-- [Molex (Teramount) — Software Engineer - Student Position (196845)](applications/molex-teramount-software-engineer-student.md) · role 7 · stack 8 · gates 6 · path 4 — Python data pipelines, lab automation, GUIs and hardware-instrument integration; 3rd-year CS gate passes exactly; cost is 3 on-site days a week in Jerusalem; no contact there
 - [SAP — Software Eng. Intern (Gateway)](applications/sap-software-eng-intern-gateway.md) · role 8 · stack 4 · gates 5 · path 7 — 3 semesters left passes; GPA 85+ borderline (85.09 vs transcript 84.47); posting CLOSED (careers.sap.com, 2026-10-05)
 
 **Unscored (4)** - run fit-reviewer:
@@ -121,20 +119,18 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (19)
+### 📝 Not submitted (17)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
-- [Amazon (Annapurna Labs) — Software Engineer Student, Virtual Platforms, Annapurna Labs](applications/amazon-sw-engineer-student-virtual-platforms.md)
 - [Elad Software Systems — Junior AI Implementation & Enablement Specialist (1007786)](applications/elad-junior-ai-implementation-enablement.md)
 - [Emerson — Machine Learning Engineer Intern (Holon, 26015700)](applications/emerson-machine-learning-engineer-intern.md)
 - [Gentex Technologies Israel — Embedded AI Software Student (Computer Vision & Edge AI)](applications/gentex-embedded-ai-software-student.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md)
-- [Molex (Teramount) — Software Engineer - Student Position (196845)](applications/molex-teramount-software-engineer-student.md)
 - [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md)
 - [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md)
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md)
@@ -142,11 +138,10 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md)
 - [SAP — Software Eng. Intern (Gateway)](applications/sap-software-eng-intern-gateway.md)
 
-### ❌ Rejected (40)
+### ❌ Rejected (37)
 - [Amazon — 2027 Software Dev Engineer Intern - Tel Aviv (10592104) / Haifa (10592105)](applications/amazon-sde-intern-2027-haifa.md)
 - [Amazon — 2026 Software Dev Engineer Intern - Haifa, Israel (3147202)](applications/amazon-software-dev-engineer-intern-haifa.md)
 - [Artlist — Junior Full Stack Developer (Payment Team, Growth Group)](applications/artlist-junior-full-stack-developer.md)
-- [Astera Labs — (ראה מייל לפרטי המשרה)](applications/astera-labs-see-email.md)
 - [Ceva — Architecture Software Tools Developer Student](applications/ceva-architecture-software-tools-developer-student.md)
 - [ChargeAfter — Integration Engineer Intern - Operations Group](applications/chargeafter-integration-engineer-intern.md)
 - [Check Point — Software Developer - Student Position (AI POCs team)](applications/checkpoint-software-developer-student-ai-pocs.md)
@@ -158,7 +153,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Fullpath — Junior Backend Engineer](applications/fullpath-junior-backend-engineer.md)
 - [GrowthSpace — AI Agent Designer (Part-Time)](applications/growthspace-ai-agent-designer-part-time.md)
 - [Helfy — Junior AI Full Stack Developer (4F.571)](applications/helfy-junior-ai-full-stack-developer.md)
-- [Intel — Wi-Fi Driver Software Developer Student (JR0284349)](applications/intel-wifi-driver-software-developer-student.md)
 - [Marvell — AI Infrastructure Engineer Intern (CTO Office AI Research, 2604499)](applications/marvell-ai-infrastructure-engineer-intern.md)
 - [Marvell — System Chip Validation Intern (2604495)](applications/marvell-system-chip-validation-intern.md)
 - [Mobileye — Algorithm Developer Student](applications/mobileye-algorithm-developer-student.md)
@@ -182,14 +176,11 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Texas Instruments — DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group](applications/ti-devops-sw-engineer-intern.md)
 - [Texas Instruments — WiFi Software Development Intern (25007138)](applications/ti-wifi-software-development-intern.md)
 - [Upwind — Software Engineer Intern (Backend Engineer - Student Position)](applications/upwind-software-engineer-intern-backend.md)
-- [Wix — (ראה מייל לפרטי המשרה)](applications/wix-see-email.md)
 
-### 🚫 Dropped (6)
+### 🚫 Dropped (4)
 - [Amazon (Annapurna Labs) — Software Development Student, MLIL - Integration Validation](applications/amazon-sw-dev-student-mlil-integration-validation.md)
 - [Microsoft — Data Science Intern (200062523)](applications/microsoft-data-science-intern-herzliya.md)
-- [NSO Group — Software Developer - Student Position](applications/nso-group-software-developer-student.md)
 - [Personetics — AI & Automation Specialist Student](applications/personetics-ai-automation-specialist-student.md)
-- [Qualcomm — FY27 - AI Driven Test Automation Engineering Intern (3097366)](applications/qualcomm-ai-driven-test-automation-intern-3097366.md)
 - [Rafael — CS Student - AI-Based Application Development (13481)](applications/rafael-ai-applications-student.md)
 
 ## All applications
@@ -203,7 +194,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Altera](applications/altera-cad-support-student-tlv.md) | CAD Support - Student (R03490) | 📝 Not submitted | gated | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
-| [Amazon (Annapurna Labs)](applications/amazon-sw-engineer-student-virtual-platforms.md) | Software Engineer Student, Virtual Platforms, Annapurna Labs | 📝 Not submitted | gated | — | — |
 | [Elad Software Systems](applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | 📝 Not submitted | 24 | — | — |
 | [Emerson](applications/emerson-machine-learning-engineer-intern.md) | Machine Learning Engineer Intern (Holon, 26015700) | 📝 Not submitted | — | — | — |
 | [Gentex Technologies Israel](applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | 📝 Not submitted | — | — | — |
@@ -211,11 +201,8 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [IAI (Israel Aerospace Industries) - Elta](applications/iai-elta-software-student-cpp-embedded-ashdod.md) | Software Development Student - C++ RT Embedded (147020) | 📝 Not submitted | gated | — | — |
 | [Microsoft](applications/microsoft-data-science-intern-herzliya.md) | Data Science Intern (200062523) | 🚫 Dropped | gated | — | — |
 | [Mobileye](applications/mobileye-data-analysis-engineer-student.md) | Data Analysis Engineer - Student Position (REM) | 📝 Not submitted | 23 | — | — |
-| [Molex (Teramount)](applications/molex-teramount-software-engineer-student.md) | Software Engineer - Student Position (196845) | 📝 Not submitted | 25 | — | — |
-| [NSO Group](applications/nso-group-software-developer-student.md) | Software Developer - Student Position | 🚫 Dropped | gated | — | — |
 | [NVIDIA](applications/nvidia-devops-student-jr2021263.md) | DevOps Student (JR2021263) | ❌ Rejected | — | — | — |
 | [Personetics](applications/personetics-ai-automation-specialist-student.md) | AI & Automation Specialist Student | 🚫 Dropped | gated | — | — |
-| [Qualcomm](applications/qualcomm-ai-driven-test-automation-intern-3097366.md) | FY27 - AI Driven Test Automation Engineering Intern (3097366) | 🚫 Dropped | gated | — | — |
 | [Qualcomm](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) | FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan) | 📝 Not submitted | 22 | — | — |
 | [Qualcomm](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) | FY27 Intern - System Integration (Hod Hasharon) | 📝 Not submitted | 25 | — | — |
 | [Rafael](applications/rafael-ai-applications-student.md) | CS Student - AI-Based Application Development (13481) | 🚫 Dropped | 33 | — | — |
@@ -298,13 +285,10 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Siemens Industry Software Ltd.](applications/siemens-software-engineering-student.md) | Software Engineering Student | ❌ Rejected | — | 2026-06-23 | — |
 | [AI6Labs (Wearable Devices)](applications/ai6labs-ai-engineer-student.md) | AI Engineer Student | 📤 Submitted | — | 2026-06-21 | — |
 | [Chef.i](applications/chefi-full-stack-developer.md) | Full-Stack Developer (Student/Junior) | ❌ Rejected | — | 2026-06-21 | — |
-| [Astera Labs](applications/astera-labs-see-email.md) | (ראה מייל לפרטי המשרה) | ❌ Rejected | — | 2026-06-16 | — |
 | [Waterfall Security Solutions](applications/waterfall-security-full-stack-developer.md) | Full Stack Developer (Student) | 📤 Submitted | — | 2026-06-03 | — |
 | [Elbit Systems](applications/elbit-software-developer-student-netanya.md) | Software Developer Student - Netanya (Req 6355) | 📤 Submitted | — | 2026-06-02 | — |
-| [Intel](applications/intel-wifi-driver-software-developer-student.md) | Wi-Fi Driver Software Developer Student (JR0284349) | ❌ Rejected | — | 2026-06-02 | — |
 | [Dell Technologies](applications/dell-software-engineer-student-glil-yam.md) | Software Engineer Student - Glil Yam (ID: 292526) | ❌ Rejected | — | 2026-05-20 | — |
 | [Red Hat](applications/redhat-software-engineering-intern-ecosystem.md) | Software Engineering Intern - Ecosystem Engineering (Special Projects) R-055020 | ❌ Rejected | — | 2026-05-18 | 2026-05-18 |
-| [Wix](applications/wix-see-email.md) | (ראה מייל לפרטי המשרה) | ❌ Rejected | — | 2026-05-11 | — |
 
 ## Networking leads
 

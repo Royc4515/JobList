@@ -1,8 +1,8 @@
 ---
-company: Astera Labs
+company: Wix
 role: (ראה מייל לפרטי המשרה)
 status: rejected
-applied: 2026-06-16
+applied: 2026-05-11
 found:
 source:
 location:
@@ -13,7 +13,7 @@ cv_version:
 contact:
 follow_up:
 next_step:
-gmail: יש - אישור הגשה (Greenhouse 16/06); נדחה 18/06
+gmail: יש - אישור הגשה (Wix); בוטל - לא הגעתי למבחן
 fit_role:
 fit_stack:
 fit_gates:
@@ -35,4 +35,5 @@ Not recorded.
 Not recorded.
 
 ## Notes
-פרטי המשרה במייל. נדחה 18/06.
+בוטל - לא הגעתי למבחן. פרטי המשרה במייל.
+2026-12-19 - Moved to closed/ by cleanup (claude-thread): rejected, 222 days quiet.

@@ -38,3 +38,4 @@ Python, data pipelines, automation, internal tools, data structures.
 2026-10-30 - Roy sent the posting (Koch/Avature, via LinkedIn). Worth applying: the work is Python tooling and pipelines and the 3rd-year gate fits. No contact at Molex/Teramount in the network map - ask Tomer / Shay / Amir if they know someone there.
 
 2026-11-22 - Posting closed: the Avature job page returns 404.
+2026-12-19 - Moved to closed/ by cleanup (claude-thread): not submitted, posting closed, 27 days quiet.
