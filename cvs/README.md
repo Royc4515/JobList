@@ -42,7 +42,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_Cover.pdf`](Roy_Carmelli_CV_Cover.pdf) | [Cover](../applications/cover-junior-full-stack-developer.md) | Junior Full-Stack Developer | rejected | 2026-12-13 |
 | [`Roy_Carmelli_CV_Earnix.pdf`](Roy_Carmelli_CV_Earnix.pdf) | [Earnix](../applications/earnix-automation-engineer-student.md) | Automation Engineer - Student Position | submitted | 2026-11-04 |
 | [`Roy_Carmelli_CV_Earnix_Java.pdf`](Roy_Carmelli_CV_Earnix_Java.pdf) | [Earnix](../applications/earnix-automation-engineer-student-java-s0005.md) | Automation Engineer - Student Position (S0005, Java + Python) | submitted | 2026-11-17 |
-| [`Roy_Carmelli_CV_Emerson_3days.pdf`](Roy_Carmelli_CV_Emerson_3days.pdf) | [Emerson](../applications/emerson-machine-learning-engineer-intern.md) | Machine Learning Engineer Intern (Holon, 26015700) | not-submitted | - |
+| [`Roy_Carmelli_CV_Emerson_3days.pdf`](Roy_Carmelli_CV_Emerson_3days.pdf) | [Emerson](../applications/emerson-machine-learning-engineer-intern.md) | Machine Learning Engineer Intern (Holon, 26015700) | in-review | 2026-12-19 |
 | [`Roy_Carmelli_CV_F5.pdf`](Roy_Carmelli_CV_F5.pdf) | [F5](../applications/f5-software-development-intern-waf-waap.md) | Software Development Intern - WAF & WAAP | rejected | 2026-10-04 |
 | [`Roy_Carmelli_CV_FIL.pdf`](Roy_Carmelli_CV_FIL.pdf) | [FIL Robotics (Fives)](../applications/fil-robotics-junior-software-engineer-student.md) | Junior Software Engineer - Student Position (Ref 6148) | rejected | 2026-10-01 |
 | [`Roy_Carmelli_CV_General.pdf`](Roy_Carmelli_CV_General.pdf) | [AI6Labs (Wearable Devices)](../applications/ai6labs-ai-engineer-student.md) | AI Engineer Student | submitted | 2026-06-21 |
