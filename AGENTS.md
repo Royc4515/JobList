@@ -2,8 +2,9 @@
 
 Read this first, whatever tool you are: Claude (chat, threads, routines, Claude Code),
 Antigravity, Muse, or any other agent Roy gives access. Roy edits by hand too.
-Tool-specific extras live in `CLAUDE.md` (Claude) and `GEMINI.md` (Antigravity/Gemini);
-everything that applies to all of you is here and in [`WORKFLOW.md`](WORKFLOW.md).
+Every agent reads both this file and `CLAUDE.md`. The rules for all of you are here and in
+[`WORKFLOW.md`](WORKFLOW.md); `CLAUDE.md` holds only the parts tied to Claude's own tools
+(shared Artifact pages, alerts, routines). Nothing is written in two places, so they can't drift.
 
 1. Follow [`WORKFLOW.md`](WORKFLOW.md): layout, the one file template, status values,
    the dated change log, CV naming, commit format, "check the repo and Gmail before reporting".
