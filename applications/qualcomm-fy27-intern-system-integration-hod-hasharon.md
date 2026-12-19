@@ -40,3 +40,4 @@ Python, automation, tests, CI, AI systems, guardrails.
 ## Notes
 2026-12-17 - Found on the support/IT track. Seen on job-scouter, verified live 17.12.
 2026-12-20 - Tailored CV rebuilt by muse from the 2026-12-17 base (old build still said 225 problems), styled with cv_emphasis/Qualcomm_SysInt.json, one page verified, 262 problems. Prepared up to Roy's approval; note this would be a second parallel Qualcomm application alongside the FY27 SW Intern submitted 14.12.
+2026-12-20 - Roy approved submitting; muse checked the live posting (job 3100689) and it states "No longer accepting applications", so nothing was submitted. Posting closed as of 20.12.
