@@ -3,6 +3,8 @@ company: Elbit Systems
 role: Software Engineering Student - Modi'in (Req 6608)
 status: submitted
 applied: 2026-08-24
+found:
+source:
 location: Modi'in
 work_model:
 scope: At least 2 days/week
@@ -10,7 +12,14 @@ jd_link: https://elbitsystemscareer.com/job/?jid=20459&src=LinkedIn
 cv_version: Roy_Carmelli_CV_Aug2026
 contact:
 follow_up:
+next_step:
 gmail: הוגש 24/08 (לפי דיווח - אלביט לרוב לא שולחת אישור אוטומטי)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

@@ -306,8 +306,11 @@ def build_dashboard(apps, leads):
 
 
 def main():
+    # One template for every file (WORKFLOW.md): fix key and section order before
+    # reading, so the dashboard and the files never disagree on the format.
+    import normalize_files
+    _, warnings = normalize_files.normalize_all()
     apps = load_apps()
-    warnings = []
     for a in apps:
         a["_fit"], warn = parse_fit(a)
         if warn:
@@ -341,6 +344,10 @@ def main():
         f"Dashboard updated: {len(apps)} applications, {len(leads)} leads "
         f"written to {README}"
     )
+    # The CV index reads the same application files, so rebuilding it here keeps
+    # cvs/README.md in step with every dashboard rebuild (daily sweep included).
+    import build_cv_index
+    print(f"CV index: {build_cv_index.build()} CV files written to cvs/README.md")
     # Printed after the success line so the daily automation's log shows them
     # last, where a human skimming it will actually see them.
     for w in warnings:

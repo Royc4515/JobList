@@ -4,6 +4,7 @@ role: Application Automation SW Student
 status: not-submitted
 applied:
 found: 2026-10-12
+source:
 location: Tel Aviv
 work_model: On-site
 scope:
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/samsung/D4.005/application-automation-sw-st
 cv_version: Roy_Carmelli_CV_Samsung.pdf
 contact: Malka Izmailov (Samsung recruiter) - leads/samsung-recruiter.md
 follow_up:
+next_step:
 gmail:
 fit_role: 7
 fit_stack: 7

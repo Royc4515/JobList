@@ -4,6 +4,7 @@ role: Software Engineer Intern
 status: rejected
 applied: 2026-10-08
 found: 2026-10-05
+source:
 location: Tel Aviv
 work_model: Hybrid (3 office days/week)
 scope:
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4475758248/
 cv_version:
 contact:
 follow_up: 2026-10-22
+next_step:
 gmail: דחייה במייל 13/10
 fit_role: 6
 fit_stack: 3

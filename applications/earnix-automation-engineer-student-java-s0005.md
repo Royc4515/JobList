@@ -4,6 +4,7 @@ role: Automation Engineer - Student Position (S0005, Java + Python)
 status: submitted
 applied: 2026-11-17
 found: 2026-11-17
+source:
 location: Ramat Gan
 work_model: Part-time
 scope: Student, 3+ semesters left, GPA 80+
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/earnix/93.00B/automation-engineer---student
 cv_version: Roy_Carmelli_CV_Earnix_Java.pdf
 contact:
 follow_up:
+next_step:
 gmail: הוגש 17/11, אישור מ-Comeet
 fit_role: 6
 fit_stack: 8

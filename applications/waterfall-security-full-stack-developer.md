@@ -3,6 +3,8 @@ company: Waterfall Security Solutions
 role: Full Stack Developer (Student)
 status: submitted
 applied: 2026-06-03
+found:
+source:
 location: Israel
 work_model: Unspecified (flexible work)
 scope: Hourly / part-time student
@@ -10,7 +12,13 @@ jd_link: לינק למשרה
 cv_version: General - security-tailored
 contact: None yet
 follow_up:
+next_step:
 gmail: יש - אישור הגשה (Comeet 03/06)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
 blurb: משרת סטודנט שעתית בפיתוח Full Stack עם React, Node.js ו-Git, בחברת אבטחת מידע.
 ---
 

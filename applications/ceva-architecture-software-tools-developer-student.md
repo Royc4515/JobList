@@ -3,6 +3,8 @@ company: Ceva
 role: Architecture Software Tools Developer Student
 status: rejected
 applied: 2026-08-24
+found:
+source:
 location: Ra'anana
 work_model:
 scope: 20-25 hrs/week (flex during exams; more on breaks); 2nd/3rd year, 3+ semesters to graduation
@@ -10,12 +12,14 @@ jd_link: https://www.ceva-ip.com/career/position/ED.F64/
 cv_version: Roy_Carmelli_CV_Aug2026
 contact:
 follow_up:
+next_step:
 gmail: הוגש 24/08 (We Got It); 28/09 המשרה נסגרה
 fit_role: 8
 fit_stack: 6
 fit_gates: 0
 fit_path: 4
 fit_note: GATED: requires 3+ semesters remaining, Roy has about 2
+blurb:
 ---
 
 ## Stack Required

@@ -4,6 +4,7 @@ role: Student Software Engineer - Cloud, Big Data, Billing & AI (REF2030D)
 status: rejected
 applied: 2026-10-25
 found: 2026-10-25
+source:
 location: Ra'anana
 work_model: Hybrid
 scope: Student, part-time, at least 3 days a week
@@ -11,6 +12,7 @@ jd_link: SAP Careers - REF2030D (Ra'anana)
 cv_version: Roy_Carmelli_CV_SAP_FinOps.pdf
 contact: Gali Shamra Darmon (via Roy's mother) - leads/gali-shamra-darmon-mom.md
 follow_up:
+next_step:
 gmail: דחייה במייל 09/11
 fit_role: 8
 fit_stack: 7

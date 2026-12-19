@@ -3,6 +3,8 @@ company: Mobileye
 role: Software Engineer Student Position
 status: submitted
 applied: 2026-08-05
+found:
+source:
 location: Ramat Gan
 work_model: Hybrid
 scope: At least 3 days/week, min 2 days from office
@@ -10,7 +12,14 @@ jd_link: https://jobs.eu.lever.co/mobileye/a72a1dbd-3b6e-48ee-880d-c3fcc5e2cd68
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: יש - אישור הגשה (Mobileye/Lever 05/08)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

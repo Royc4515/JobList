@@ -4,6 +4,7 @@ role: Software Development Student - C++ RT Embedded (147020)
 status: not-submitted
 applied:
 found: 2026-10-11
+source:
 location: Ashdod
 work_model: On-site
 scope: 3 days/week minimum (mandatory)
@@ -11,6 +12,7 @@ jd_link: https://jobs.iai.co.il/job/76049547/
 cv_version: Roy_Carmelli_CV_IAI_CppEmbedded_147020_HE.pdf
 contact: Nitay (Mesayaatech reservist channel to IAI)
 follow_up:
+next_step:
 gmail:
 fit_role: 6
 fit_stack: 5

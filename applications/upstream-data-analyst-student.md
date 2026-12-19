@@ -4,6 +4,7 @@ role: Data Analyst (Student Position)
 status: submitted
 applied: 2026-10-06
 found: 2026-10-05
+source:
 location: Herzliya (Sapir 7)
 work_model: Hybrid (2 office days/week: Mon, Wed or Thu)
 scope: Part-time, hourly, 2 days/week
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/upstream/E4.003/data-analyst-student-positi
 cv_version: Roy_Carmelli_CV_Upstream.pdf
 contact:
 follow_up: 2026-10-20
+next_step:
 gmail: הוגש 2026-10-06 דרך Comeet; אישור We Got It התקבל (2026-10-05 22:33 UTC)
 fit_role: 5
 fit_stack: 5

@@ -3,6 +3,8 @@ company: Mobileye
 role: Algorithm Developer Student
 status: rejected
 applied: 2026-08-09
+found:
+source:
 location: Jerusalem
 work_model:
 scope: Student (B.Sc/M.Sc)
@@ -10,7 +12,14 @@ jd_link: https://careers.mobileye.com/jobs
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: Rejected 2026-08-10 - Mobileye/Lever email: won't be moving forward
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

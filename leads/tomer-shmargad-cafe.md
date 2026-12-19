@@ -7,6 +7,7 @@ connection_type: inside
 warmth: warm
 status: responded
 follow_up:
+next_step:
 linked_application:
 ---
 

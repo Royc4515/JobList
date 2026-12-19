@@ -3,6 +3,8 @@ company: Siemens Industry Software Ltd.
 role: AI Research Student (Job ID 512848)
 status: rejected
 applied:
+found:
+source:
 location: Tel Aviv, Israel (Airport City)
 work_model: Hybrid
 scope: Part-time (hours not stated)
@@ -10,7 +12,14 @@ jd_link: https://jobs.siemens.com/en_US/externaljobs/JobDetail/512848?source=Lin
 cv_version: General (TBD)
 contact: talentacquisition.people_organization@siemens.com
 follow_up:
+next_step:
 gmail: Rejected 2026-08-17 - Siemens email: decided to move forward with other candidates
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

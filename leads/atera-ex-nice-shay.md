@@ -7,11 +7,11 @@ connection_type: inside
 warmth: warm
 status: contacted
 follow_up: 2026-10-19
+next_step:
 linked_application: applications/nice-devops-student.md
 ---
 
 ## Notes
-
 2026-09-22 - Family friend, introduced through Roy's mother. Currently at Atera,
 at NiCE until recently, and was a Kravi Tech mentor during his NiCE years.
 

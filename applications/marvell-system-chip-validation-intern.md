@@ -4,6 +4,7 @@ role: System Chip Validation Intern (2604495)
 status: rejected
 applied: 2026-10-12
 found: 2026-10-12
+source:
 location: Petah Tikva
 work_model: On-site
 scope: Student position (Workday says "Full time")
@@ -11,6 +12,7 @@ jd_link: https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/System-C
 cv_version: Roy_Carmelli_CV_Marvell_Validation.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
 follow_up: 2026-10-22
+next_step:
 gmail: נדחה 29/11 (מייל Workday "Marvell | System Chip Validation Intern")
 fit_role: 5
 fit_stack: 6

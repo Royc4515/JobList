@@ -4,6 +4,7 @@ role: Software Engineer (AI Training) - freelance
 status: submitted
 applied: 2026-11-22
 found: 2026-11-12
+source:
 location: Remote
 work_model: Remote, freelance hourly contract, 10-40 hours a week
 scope: Freelance (not a student position)
@@ -11,6 +12,7 @@ jd_link: https://www.alignerr.com/jobs/62fc9ca0-8204-44f2-ab2c-d6a1c4f80c3b
 cv_version: Roy_Carmelli_CV_Alignerr.pdf
 contact:
 follow_up:
+next_step:
 gmail: נפתח חשבון והבקשה הושלמה 22/11 (מייל מ-Alignerr)
 fit_role: 6
 fit_stack: 8

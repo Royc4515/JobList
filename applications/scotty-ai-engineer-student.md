@@ -4,6 +4,7 @@ role: AI Engineer (Student / Part-Time)
 status: submitted
 applied: 2026-11-16
 found: 2026-11-16
+source:
 location: Tel Aviv
 work_model: On-site, at least 20 hours a week
 scope: Student, part-time
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4489749328/
 cv_version: Roy_Carmelli_CV_Scotty.pdf
 contact: Sivan Brezniak (job poster on LinkedIn, 3rd degree)
 follow_up:
+next_step:
 gmail: הוגש ב-Easy Apply 16/11 (אישור של רועי); הודעה לסיוון עוד לא נשלחה
 fit_role: 10
 fit_stack: 9

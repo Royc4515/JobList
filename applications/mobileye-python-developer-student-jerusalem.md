@@ -3,6 +3,8 @@ company: Mobileye
 role: Python Developer - Student Position (Road algorithm team)
 status: submitted
 applied: 2026-08-09
+found:
+source:
 location: Jerusalem
 work_model: On-site
 scope: Student, 2nd/3rd year
@@ -10,7 +12,14 @@ jd_link: https://jobs.eu.lever.co/mobileye/ac6d034c-4b34-491b-8f19-ba27ab6b9ff2
 cv_version:
 contact: Afik (can still vouch - applied directly)
 follow_up:
+next_step:
 gmail: הוגש ישירות דרך Lever 09/08 (לפי דיווח; ללא אישור במייל עדיין)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

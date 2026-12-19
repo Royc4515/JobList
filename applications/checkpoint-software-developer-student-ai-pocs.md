@@ -3,6 +3,8 @@ company: Check Point
 role: Software Developer - Student Position (AI POCs team)
 status: rejected
 applied: 2026-08-24
+found:
+source:
 location: Tel Aviv
 work_model:
 scope: Part-time, student (B.Sc. CS)
@@ -10,7 +12,14 @@ jd_link: https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000
 cv_version: Roy_Carmelli_CV_Aug2026
 contact:
 follow_up:
+next_step:
 gmail: התקבל מייל דחייה ב-04/10/2026 (notifications@checkpoint.com); הוגש 24/08 דרך SmartRecruiters
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

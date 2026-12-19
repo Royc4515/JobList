@@ -4,13 +4,15 @@ role: AI Builder (AI agents and automations for businesses)
 status: interview
 applied:
 found: 2026-12-08
+source:
 location: Kiryat Ata (Derech Haifa 19)
 work_model: Hybrid
 scope: 80% offered (2 office days + home); Roy asks 50-60%
 jd_link: https://aiweon.co.il
 cv_version: Roy_Carmelli_CV
 contact: Roy Halamish, CEO (interviewer); first contact via AiweOn WhatsApp recruiting bot
-follow_up: 2026-12-10
+follow_up: 2026-12-20
+next_step:
 gmail: ראיון בזום עם רועי חלמיש (מנכ"ל) ביום ה' 10.12 ב-11:00 - מאושר, הלינק יישלח בוואטסאפ
 fit_role: 8
 fit_stack: 9
@@ -43,3 +45,4 @@ automations and tools on several projects in parallel. Interview with Roy Halami
 interview day 10:00-18:00, ~20 min, Zoom or office. Roy replied asking for Zoom at 12:00 and raised
 50-60% scope. Prep kit: prep/aiweon-ai-builder/. Lead: leads/aiweon-recruiting-bot.md.
 2026-12-08 - Confirmed (WhatsApp, 20:08): Zoom, Thu 2026-12-10 11:00 (12:00 was taken). Interviewer Roy Halamish is the company's manager (CEO). Scope: "happy to discuss in the interview". Zoom link will be sent beforehand. Added to Google Calendar; next-interview page updated.
+2026-12-19 - The interview was set for 10.12 over Zoom (WhatsApp). No result in Gmail; the process runs on WhatsApp. Roy to update the outcome.

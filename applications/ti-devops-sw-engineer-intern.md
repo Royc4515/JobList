@@ -4,6 +4,7 @@ role: DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group
 status: rejected
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Raanana
 work_model: On-site
 scope: Student internship
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4495046153/
 cv_version: Roy_Carmelli_CV_TI_DevOps.pdf
 contact:
 follow_up: 2026-12-15
+next_step:
 gmail: נדחה 6/12 (מייל TI Recruiting)
 fit_role: 7
 fit_stack: 7
@@ -31,6 +33,9 @@ No Jenkins or Groovy; CI experience is GitHub Actions on personal projects.
 
 ## Red Flags
 - "At least 2 years left" listed as an advantage; Roy finishes Feb 2028.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Found in the LinkedIn search for Roy (read all 105 results). Worth applying: a real student DevOps role near home that values AI coding assistants. CV variant `TI_DevOps` built on the 2026-11-26 base, styled with `cv_emphasis/TI_DevOps.json`. No contact at TI in the network map.

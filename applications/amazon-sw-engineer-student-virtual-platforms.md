@@ -4,6 +4,7 @@ role: Software Engineer Student, Virtual Platforms, Annapurna Labs
 status: not-submitted
 applied:
 found: 2026-10-01
+source:
 location: Tel Aviv
 work_model:
 scope: Student, part-time, 2-3 days/week
@@ -11,12 +12,14 @@ jd_link: https://to.indeed.com/aanbxpnbjynl
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 6
 fit_stack: 5
 fit_gates: 0
 fit_path: 2
 fit_note: GATED: requires at least 2 years remaining until graduation, Roy has about three semesters
+blurb:
 ---
 
 ## Stack Required

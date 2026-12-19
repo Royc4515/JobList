@@ -4,6 +4,7 @@ role: Automation Engineer - Student Position
 status: submitted
 applied: 2026-11-04
 found: 2026-11-02
+source:
 location: Ramat Gan
 work_model: Not stated
 scope: Student, 3+ semesters left, GPA 80+
@@ -11,6 +12,7 @@ jd_link: https://earnix.com/career/79.47a/automation-engineer-student-position/
 cv_version: Roy_Carmelli_CV_Earnix.pdf
 contact:
 follow_up: 2026-11-18
+next_step:
 gmail: הוגש 04/11, מייל אישור מ-Comeet באותו יום
 fit_role: 6
 fit_stack: 8

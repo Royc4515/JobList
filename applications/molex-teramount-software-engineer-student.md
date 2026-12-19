@@ -4,6 +4,7 @@ role: Software Engineer - Student Position (196845)
 status: not-submitted
 applied:
 found: 2026-10-30
+source:
 location: Jerusalem
 work_model: On-site, 3 days a week
 scope: Student, 3rd year CS
@@ -11,6 +12,7 @@ jd_link: https://koch.avature.net/en_US/careers/JobDetail/196845
 cv_version: Roy_Carmelli_CV_Molex.pdf
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 7
 fit_stack: 8

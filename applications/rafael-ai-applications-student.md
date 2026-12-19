@@ -4,6 +4,7 @@ role: CS Student - AI-Based Application Development (13481)
 status: dropped
 applied:
 found: 2026-10-12
+source:
 location: Kiryat (Machon David, Haifa Bay)
 work_model: On-site
 scope: 2+ days/week
@@ -11,6 +12,7 @@ jd_link: https://career.rafael.co.il/job/13481/
 cv_version: Roy_Carmelli_CV_Rafael_AI.pdf
 contact: via Tomer Shmargad (friends at Rafael, e.g. Moshe Pnini) - leads/rafael-moshe-pnini-via-tomer.md
 follow_up:
+next_step:
 gmail:
 fit_role: 9
 fit_stack: 9

@@ -4,6 +4,7 @@ role: AI Engineer (new Israel office)
 status: submitted
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Tel Aviv
 work_model: Full-time
 scope: Full time, no years of experience stated
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4471168416/
 cv_version: Roy_Carmelli_CV_Monticello.pdf
 contact:
 follow_up: 2026-12-15
+next_step:
 gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 8
 fit_stack: 8
@@ -31,6 +33,9 @@ No Snowflake, dbt, Airflow or AWS Bedrock; no document-extraction pipeline at sc
 
 ## Red Flags
 - Full time; ground-floor team of a new office (high ownership, little mentoring).
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Roy sent the LinkedIn posting (a week old). Worth a try: no experience bar and the stack is Python + Claude + React. CV variant `Monticello` built on the 2026-11-26 base, styled with `cv_emphasis/Monticello.json`. No contact in the network map.

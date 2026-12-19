@@ -4,6 +4,7 @@ role: Software Development Student, AWS Annapurna Labs (Haifa)
 status: not-submitted
 applied:
 found: 2026-10-04
+source:
 location: Haifa
 work_model:
 scope: Student, part-time
@@ -11,6 +12,7 @@ jd_link: https://www.amazon.jobs/en/jobs/10432733/software-development-student-a
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 4
 fit_stack: 6

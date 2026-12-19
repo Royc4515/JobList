@@ -3,6 +3,8 @@ company: Apple
 role: SW Engineering Student (Herzliya)
 status: submitted
 applied: 2026-07-31
+found:
+source:
 location: הרצליה
 work_model: On-site / Hybrid
 scope: משרת סטודנט (2-3 ימים בשבוע)
@@ -10,7 +12,14 @@ jd_link: https://jobs.apple.com/en-us/details/200573350/SW-Engineering-Student-(
 cv_version: גרסת Low-Level / Systems
 contact: Apple Recruiting — referral via Dolev Orgad
 follow_up: 2026-08-14
+next_step:
 gmail: Submitted 2026-07-31 — Apple confirmed resume received (req 200573350); awaiting recruiter screen
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

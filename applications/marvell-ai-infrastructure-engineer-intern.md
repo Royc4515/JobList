@@ -3,6 +3,8 @@ company: Marvell
 role: AI Infrastructure Engineer Intern (CTO Office AI Research, 2604499)
 status: rejected
 applied: 2026-10-01
+found:
+source:
 location: Petah Tikva
 work_model: On-site
 scope: Student position (Workday lists "Full time" - confirm hours)
@@ -10,6 +12,7 @@ jd_link: https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Ti
 cv_version: Roy_Carmelli_CV_Marvell.pdf
 contact:
 follow_up: 2026-10-15
+next_step:
 gmail: דחייה במייל מ-Workday 25/10
 fit_role: 7
 fit_stack: 6

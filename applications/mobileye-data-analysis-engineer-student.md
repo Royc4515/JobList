@@ -4,6 +4,7 @@ role: Data Analysis Engineer - Student Position (REM)
 status: not-submitted
 applied:
 found: 2026-10-25
+source:
 location: Jerusalem
 work_model: Hybrid, at least 3 days a week in the office
 scope: Student
@@ -11,6 +12,7 @@ jd_link: https://jobs.eu.lever.co/mobileye/568f4a72-8cd2-4c33-9d09-1a62e21dacc7
 cv_version: Roy_Carmelli_CV_Mobileye_Data.pdf
 contact: Shlomo Ron via Tomer Shmargad (see leads/mobileye-shlomo-ron-via-tomer.md)
 follow_up:
+next_step:
 gmail:
 fit_role: 6
 fit_stack: 7

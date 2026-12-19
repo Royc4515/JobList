@@ -4,6 +4,7 @@ role: Software Eng. Intern (Gateway)
 status: not-submitted
 applied:
 found: 2026-07-08
+source:
 location: Ra'anana
 work_model: On-site / Hybrid
 scope: Min 3 days
@@ -11,12 +12,14 @@ jd_link: קישור למשרה
 cv_version:
 contact: Oriyah (Community)
 follow_up:
+next_step:
 gmail: יש - מייל הגשה SAP 02/06
 fit_role: 8
 fit_stack: 4
 fit_gates: 5
 fit_path: 7
 fit_note: 3 semesters left passes; GPA 85+ borderline (85.09 vs transcript 84.47); posting CLOSED (careers.sap.com, 2026-10-05)
+blurb:
 ---
 
 ## Stack Required
@@ -24,6 +27,9 @@ Java, Spring, AWS
 
 ## Tech Gap
 Enterprise frameworks (Spring Boot) vs. Node/Express.
+
+## Red Flags
+Not recorded.
 
 ## Keywords Optimized
 Java 17, Microservices, Event Bus, OOP

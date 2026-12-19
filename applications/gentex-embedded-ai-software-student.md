@@ -1,0 +1,43 @@
+---
+company: Gentex Technologies Israel
+role: Embedded AI Software Student (Computer Vision & Edge AI)
+status: not-submitted
+applied:
+found: 2026-12-16
+source: Referally teaser (company hidden), identified on DevJobs; LinkedIn alert 18.12 says actively recruiting
+location: Ramat Gan
+work_model: Not stated
+scope: Student position, hours not stated
+jd_link: https://www.devjobs.co.il/job-details/4480448266
+cv_version: Roy_Carmelli_CV_Gentex.pdf
+contact:
+follow_up:
+next_step: Apply with the Gentex CV; lead with driver monitoring and the neuro angle
+gmail: עוד לא הוגש - אין מייל אישור (נבדק 19/12)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb: מרכז ה-AI של Gentex ברמת גן לניטור נהג ותא נוסעים: העברת מודלי ראייה ממוחשבת ולמידה עמוקה לשבבי ARM עם NPU ואופטימיזציה שלהם. C/C++ ו-Python.
+verdict: apply
+pitch: ניטור עייפות וקשב של נהג הוא בדיוק המקום שבו מדעי המחשב ומדעי המוח נפגשים, והצוות מחפש C/C++, Python ועבודה עם כלי AI.
+salary_est: בסביבות 90-100 ₪ לשעה (הערכה לפי ממוצע שכר סטודנטים)
+---
+
+## Stack Required
+C/C++, Python, computer vision and deep learning models on ARM chips with an NPU.
+
+## Tech Gap
+No embedded or NPU deployment experience.
+
+## Red Flags
+None known.
+
+## Keywords Optimized
+C, C++, Python, systems programming, computer architecture, driver monitoring.
+
+## Notes
+2026-12-16 - Found as a hidden-company Referally teaser (Embedded AI Software Student, Ramat Gan), matched to Gentex on DevJobs. Tailored CV built (focus: C/C++ and Python, embedded AI and low-level systems). Nothing submitted.
+2026-12-18 - LinkedIn job alert: Gentex Corporation "actively recruiting" for this role.
+2026-12-19 - Still not submitted: no confirmation mail in Gmail.

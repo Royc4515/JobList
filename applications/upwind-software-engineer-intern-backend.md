@@ -4,6 +4,7 @@ role: Software Engineer Intern (Backend Engineer - Student Position)
 status: rejected
 applied: 2026-11-22
 found: 2026-11-22
+source:
 location: Ramat Gan
 work_model: Not stated
 scope: Student, 3-4 days a week
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/upwind/49.004/software-engineer-intern/D6.3
 cv_version: Roy_Carmelli_CV_Upwind_Backend.pdf
 contact:
 follow_up:
+next_step:
 gmail: נדחה 25/11 (מייל Comeet מ-Upwind)
 fit_role: 8
 fit_stack: 7

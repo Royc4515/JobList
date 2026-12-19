@@ -3,6 +3,8 @@ company: Intel
 role: AI Product Analyst Student - AI Solutions Group (JR0284923)
 status: submitted
 applied: 2026-08-10
+found:
+source:
 location: Haifa
 work_model: Hybrid
 scope: Part-time, 2.5 days/week during semesters; at least 2 years of studies remaining
@@ -10,7 +12,14 @@ jd_link: https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/AI-
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: הוגש 10/08 (מאושר בדף המשרה - "You applied for this job on August 10, 2026")
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

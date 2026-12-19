@@ -3,6 +3,8 @@ company: Mobileye
 role: Operating System Architecture Student
 status: submitted
 applied: 2026-08-09
+found:
+source:
 location: Haifa
 work_model: On-site
 scope: Student, at least 3 semesters until graduation
@@ -10,7 +12,14 @@ jd_link: https://jobs.eu.lever.co/mobileye/c5778c26-e0a3-43ab-8c10-33afe4793a3f
 cv_version: Roy_Carmelli_CV_JUL2026
 contact:
 follow_up:
+next_step:
 gmail: יש - אישור הגשה (Mobileye/Lever 09/08)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

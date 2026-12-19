@@ -4,6 +4,7 @@ role: AI research intern (2605267)
 status: submitted
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Petah Tikva
 work_model: On-site
 scope: Intern, enrolled students
@@ -11,6 +12,7 @@ jd_link: https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI
 cv_version: Roy_Carmelli_CV_Marvell_AIResearch.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
 follow_up: 2026-12-15
+next_step:
 gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 7
 fit_stack: 7
@@ -31,6 +33,9 @@ No deep-learning framework project (PyTorch / TensorFlow); no chip-design backgr
 
 ## Red Flags
 - Marvell rejected the AI Infrastructure Engineer intern application (similar team).
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Roy sent the Workday posting (posted a week earlier). Worth applying: the student gate passes and RAG / agentic workflows / data pipelines are named. Route: Workday plus a short email to aramati@marvell.com (Mesayaatech channel), who already has the Chip Validation application. CV variant `Marvell_AIResearch` built on the 2026-11-26 base, styled with `cv_emphasis/Marvell_AIResearch.json`.

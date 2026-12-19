@@ -4,6 +4,7 @@ role: Software Development Student, MLIL - Integration Validation
 status: dropped
 applied:
 found: 2026-10-01
+source:
 location: Tel Aviv
 work_model:
 scope: Student, part-time, 2-3 days/week
@@ -11,6 +12,7 @@ jd_link: https://to.indeed.com/aajd87nkzy82
 cv_version: Roy_Carmelli_CV_and_Transcript_Amazon.pdf
 contact:
 follow_up:
+next_step:
 gmail: האפליקציה בוטלה 08/11
 fit_role: 7
 fit_stack: 7

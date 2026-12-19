@@ -4,6 +4,7 @@ role: AI Agent Designer (Part-Time)
 status: rejected
 applied: 2026-10-06
 found: 2026-10-05
+source:
 location: Tel Aviv (Menachem Begin 154)
 work_model: Hybrid (Monday in the Tel Aviv office, rest remote)
 scope: Part-time, hourly
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/growthspace/D7.00A/ai-agent-designer-part-t
 cv_version: Roy_Carmelli_CV_GrowthSpace.pdf
 contact: Avi Zadok - ExpertX Implementation Lead (interviewer); Nelly Vilk - recruiter
 follow_up: 2026-10-16
+next_step:
 gmail: נדחה 10/11 אחרי ראיון (מייל מנלי, Spark Hire)
 fit_role: 5
 fit_stack: 8

@@ -4,13 +4,20 @@ Roy's job-search tracker. Each role is a Markdown file with YAML frontmatter
 under `applications/`; networking contacts live under `leads/`. The README
 dashboard is auto-generated - never hand-edit it.
 
+**Read [`WORKFLOW.md`](WORKFLOW.md) first and follow it on every change.** It is the one
+format for this repo: layout, the single file template, status values, the dated change
+log, CV naming, commit messages, and "check the repo and Gmail before reporting". This
+repo is the source of truth: anything learned about a role, contact or CV in a chat or
+on a page is written here before it is reported as done.
+
 ## Workflow for any change
 1. Add/edit the relevant `applications/*.md` or `leads/*.md` file.
    - New application: copy `templates/application.md`, filename kebab-case
      `<company>-<role>.md`.
    - New lead: copy `templates/lead.md`.
-2. Run `python3 scripts/build_dashboard.py` to regenerate the README dashboard.
-3. Commit and push.
+2. Run `python3 scripts/build_dashboard.py`: it normalizes every file to the template,
+   regenerates the README dashboard and `cvs/README.md`.
+3. Commit and push, message `[status|lead|cv|prep|dashboard|tooling] <company> - <what changed>`.
 
 ## Frontmatter rules
 - `status` allowed values ONLY: `not-submitted | submitted | in-review |

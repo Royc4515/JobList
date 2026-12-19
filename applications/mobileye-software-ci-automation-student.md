@@ -3,6 +3,8 @@ company: Mobileye
 role: Software CI and Automation Student (EPG CI team)
 status: rejected
 applied: 2026-08-16
+found:
+source:
 location: Jerusalem
 work_model: On-site
 scope: At least 4 days/week
@@ -10,7 +12,14 @@ jd_link: https://jobs.eu.lever.co/mobileye/f55eea29-25bc-4c11-85e0-c3f21502097c
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: Rejected 2026-08-17 - Mobileye/Lever email: won't be moving forward
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

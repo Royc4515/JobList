@@ -4,6 +4,7 @@ role: Signal Processing Software Student (147022)
 status: submitted
 applied: 2026-10-14
 found: 2026-10-11
+source:
 location: Ashdod
 work_model: On-site
 scope: 3 days/week minimum (mandatory)
@@ -11,6 +12,7 @@ jd_link: https://jobs.iai.co.il/job/76049687/
 cv_version: Roy_Carmelli_CV_IAI_SignalProcessing_147022_HE.pdf
 contact: Nitay (Mesayaatech reservist channel to IAI)
 follow_up: 2026-10-21
+next_step:
 gmail: הוגש 2026-10-14 דרך חלון ההגשה הרגיל של IAI (לבקשת תע"א, דרך ניתאי ממסייעטק); אישור קבלה עוד לא נראה
 fit_role: 7
 fit_stack: 5

@@ -7,6 +7,7 @@ connection_type: knows-someone
 warmth: warm
 status: contacted
 follow_up:
+next_step:
 linked_application: applications/mobileye-python-developer-student-jerusalem.md
 ---
 

@@ -7,6 +7,7 @@ connection_type: recruiter
 warmth: warm
 status: interview
 follow_up:
+next_step:
 linked_application: applications/aiweon-ai-builder.md
 ---
 

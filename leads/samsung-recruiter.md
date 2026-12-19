@@ -7,6 +7,7 @@ connection_type: recruiter
 warmth: warm
 status: referred
 follow_up:
+next_step:
 linked_application: applications/samsung-sirc-application-automation-sw-student.md
 ---
 

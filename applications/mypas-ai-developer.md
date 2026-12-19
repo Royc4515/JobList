@@ -4,6 +4,7 @@ role: AI Developer (junior, AI agents and automations)
 status: interview
 applied: 2026-11-24
 found: 2026-11-23
+source:
 location: Israel (not stated)
 work_model: Not stated
 scope: Junior; not stated as a student position - Roy asks about part-time
@@ -11,6 +12,7 @@ jd_link: LinkedIn post by Amit Weiss (MyPAS AI team), 2026-11-22
 cv_version: Roy_Carmelli_CV_Scotty.pdf
 contact: Amit Weiss (MyPAS, ABAP / React / AI developer) - LinkedIn DM
 follow_up:
+next_step:
 gmail: קיבל קישור לראיון AI אונליין (hirelens, כ-25 דק׳) 24/11
 fit_role: 9
 fit_stack: 9
@@ -28,6 +30,9 @@ No n8n / Make. Everything else matches.
 
 ## Red Flags
 - Not posted as a student role; part-time availability has to be asked.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-23 - Roy saw Amit Weiss's LinkedIn post (hiring for the MyPAS AI team). Plan: LinkedIn DM to Amit, asking about part-time, with the portfolio; send the CV if he answers. No contact in the network map.

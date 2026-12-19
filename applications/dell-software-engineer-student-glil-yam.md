@@ -3,6 +3,8 @@ company: Dell Technologies
 role: Software Engineer Student - Glil Yam (ID: 292526)
 status: rejected
 applied: 2026-05-20
+found:
+source:
 location: הרצליה (גליל ים)
 work_model: Hybrid
 scope: משרת סטודנט (2-3 ימים בשבוע)
@@ -10,7 +12,14 @@ jd_link: רפרל למשרה
 cv_version: Roy_Carmelli_CV_General.pdf
 contact:
 follow_up:
+next_step:
 gmail: Rejected 2026-09-16 - Dell email: decided not to move forward with your candidacy
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

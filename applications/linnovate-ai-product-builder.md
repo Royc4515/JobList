@@ -4,6 +4,7 @@ role: AI Product Builder
 status: submitted
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Bnei Brak
 work_model: Hybrid, full time
 scope: Full time; LinkedIn says Mid-Senior; 1+ years in data analysis / automation / AI development
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4484926367/
 cv_version: Roy_Carmelli_CV_Linnovate.pdf
 contact:
 follow_up: 2026-12-15
+next_step:
 gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 9
 fit_stack: 8
@@ -31,6 +33,9 @@ No formal eval sets / LLM-as-a-judge work; no n8n.
 
 ## Red Flags
 - Full time and 1+ years experience; posting is a month old.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Roy sent the LinkedIn posting. Content fit is high (Nechita Raka RAG, Fit Check MCP, Sommelier agent), gates are soft fails. CV variant `Linnovate` built on the 2026-11-26 base, styled with `cv_emphasis/Linnovate.json`. No contact at Linnovate in the network map.

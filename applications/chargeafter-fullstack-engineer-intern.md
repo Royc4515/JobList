@@ -4,6 +4,7 @@ role: Fullstack Engineer Intern
 status: submitted
 applied: 2026-10-25
 found: 2026-09-28
+source:
 location: Tel Aviv
 work_model: Hybrid
 scope: 2-3 days/week, min 2 in office
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/chargeafter/C5.004/fullstack-engineer-inter
 cv_version: Roy_Carmelli_CV_ChargeAfter.pdf (+ English transcript)
 contact:
 follow_up:
+next_step:
 gmail: הוגש 25/10 - אישור מ-Comeet ("We Got It: Thanks for applying for Fullstack Engineer Intern", chargeafter.comeet-notifications.com, 2026-10-25)
 fit_role: 6
 fit_stack: 7

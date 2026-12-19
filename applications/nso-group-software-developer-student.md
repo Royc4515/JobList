@@ -4,6 +4,7 @@ role: Software Developer - Student Position
 status: dropped
 applied:
 found: 2026-11-08
+source:
 location: Not stated (Israel)
 work_model: Not stated
 scope: Student, at least 3 days a week
@@ -11,6 +12,7 @@ jd_link: https://www.nsogroup.com/job/software-developer-student-position/
 cv_version: Roy_Carmelli_CV_Apple.pdf
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 4
 fit_stack: 5

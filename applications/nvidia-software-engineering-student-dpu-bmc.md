@@ -4,6 +4,7 @@ role: Software Engineering Student - DPU BMC Development (JR2028974)
 status: submitted
 applied: 2026-11-11
 found: 2026-11-11
+source:
 location: Tel Aviv or Yokneam
 work_model: Part-time (Time Type: part-time)
 scope: Student, part-time
@@ -11,6 +12,7 @@ jd_link: https://jobs.nvidia.com/careers/job/893398542727
 cv_version: Roy_Carmelli_CV_NVIDIA.pdf
 contact:
 follow_up:
+next_step:
 gmail: אישור הגשה מ-NVIDIA Workday 11/11
 fit_role: 5
 fit_stack: 6

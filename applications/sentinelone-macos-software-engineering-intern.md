@@ -3,6 +3,8 @@ company: SentinelOne
 role: macOS Software Engineering Intern
 status: rejected
 applied: 2026-08-10
+found:
+source:
 location: Israel
 work_model:
 scope: Internship, student
@@ -10,7 +12,14 @@ jd_link: https://www.sentinelone.com/jobs/?gh_jid=7790858003
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: Rejected - SentinelOne emails 2026-09-10 and 2026-09-26: elected to move forward with other candidates
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

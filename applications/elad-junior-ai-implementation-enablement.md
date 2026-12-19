@@ -4,6 +4,7 @@ role: Junior AI Implementation & Enablement Specialist (1007786)
 status: not-submitted
 applied:
 found: 2026-12-08
+source:
 location: Rehovot
 work_model: Full-time
 scope: Entry level, full time; B.Sc. required
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4499857116/
 cv_version: Roy_Carmelli_CV_TASC.pdf
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 9
 fit_stack: 8
@@ -31,6 +33,9 @@ None in content; the degree is not finished.
 
 ## Red Flags
 - B.Sc. listed as MUST; full time in Rehovot. Elad is an IT services / project company.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-12-08 - Roy sent the LinkedIn posting (18 minutes old). Same role shape as TASC AI Adoption: worth one email with the TASC CV, student status stated up front. Apply by email to the recruiter address in the posting. No contact at Elad in the network map.

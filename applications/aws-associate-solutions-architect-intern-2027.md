@@ -4,6 +4,7 @@ role: Associate Solutions Architect Internship 2027
 status: in-review
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Tel Aviv
 work_model: Full time for 3 or 6 months during 2027
 scope: Internship (pathway to the SA Graduate Program)
@@ -11,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4480540078/
 cv_version: Roy_Carmelli_CV_AWS_SA.pdf
 contact: Omer Barda (Amazon) - leads/amazon-omer-barda-referral.md
 follow_up: 2026-12-15
+next_step:
 gmail: מבחן אונליין נשלח 30/11 והושלם 1/12 (מייל אישור מאמזון)
 fit_role: 7
 fit_stack: 6
@@ -31,6 +33,9 @@ No AWS or networking (DNS, VPN, load balancing) experience.
 
 ## Red Flags
 - "Right to work in Spain for the duration of the internship" in the basic qualifications - unclear if the internship is in Madrid or a template line.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Found in a LinkedIn search for Roy (entry level, AI student). Gate passes. Roy's Amazon SDE intern application is in review; Omer Barda (Amazon) is the referral contact. CV variant `AWS_SA` built on the 2026-11-26 base, styled with `cv_emphasis/AWS_SA.json`.

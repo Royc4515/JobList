@@ -4,6 +4,7 @@ role: AI Student - Elta Land Systems (147135)
 status: submitted
 applied: 2026-10-06
 found: 2026-10-06
+source:
 location: Ashdod
 work_model: On-site
 scope: 3 days/week (mandatory), flexible hours
@@ -11,13 +12,14 @@ jd_link: https://jobs.iai.co.il/job/76050214/
 cv_version: Roy_Carmelli_CV_IAI_AI.pdf
 contact:
 follow_up: 2026-10-20
+next_step:
 gmail: הוגש 2026-10-06 דרך פורטל IAI; אישור קבלה מ-adamtotal (2026-10-06); ממתין
-blurb: משרת סטודנט בחטיבת אלתא של התעשייה האווירית, באשדוד: הגדרת אלגוריתמי AI ומימוש מודולי תוכנה בצוות פיתוח לפרויקט ביטחוני. Python ולמידה עמוקה כיתרון. 3 ימים בשבוע.
 fit_role: 8
 fit_stack: 6
 fit_gates: 6
 fit_path: 3
 fit_note: AI algorithms + software modules, Python an advantage; no deep-learning project yet (ML course in progress); Ashdod on-site, 3 days mandatory; cold big defence ATS
+blurb: משרת סטודנט בחטיבת אלתא של התעשייה האווירית, באשדוד: הגדרת אלגוריתמי AI ומימוש מודולי תוכנה בצוות פיתוח לפרויקט ביטחוני. Python ולמידה עמוקה כיתרון. 3 ימים בשבוע.
 ---
 
 ## Stack Required

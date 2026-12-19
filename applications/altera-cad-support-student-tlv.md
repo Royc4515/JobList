@@ -4,6 +4,7 @@ role: CAD Support - Student (R03490)
 status: not-submitted
 applied:
 found: 2026-12-17
+source:
 location: Tel Aviv
 work_model: On-site, part time (Shift 1)
 scope: Student / Intern (fixed term)
@@ -11,8 +12,8 @@ jd_link: https://altera.wd1.myworkdayjobs.com/Altera/job/TLV/CAD-Support---Stude
 cv_version: Roy_Carmelli_CV_Altera_CAD.pdf
 contact:
 follow_up:
+next_step:
 gmail:
-track: support-it
 fit_role: 4
 fit_stack: 6
 fit_gates: 0
@@ -21,6 +22,7 @@ fit_note: CAD/EDA tool support student, support/IT track; Python, C/C++, Linux a
 blurb: צוות ה-CAD/DA של אלטרה בתל אביב: תמיכה בכלי EDA ושיפור שלהם, סקריפטים ב-Python ו-Tcl בסביבת Linux, ודשבורדים עם SQL, Power BI וכלי AI כמו Cursor.
 verdict: long-shot
 pitch: תמיכה טכנית שבנויה על סקריפטים, Linux וכלי AI, בצוות שכבר מכיר את המועמדות שלך מנובמבר.
+track: support-it
 ---
 
 ## Stack Required

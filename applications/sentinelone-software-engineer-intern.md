@@ -3,6 +3,8 @@ company: SentinelOne
 role: Software Engineer Intern (Backend)
 status: rejected
 applied: 2026-08-10
+found:
+source:
 location: Tel Aviv
 work_model:
 scope: Internship, student (BSc/MSc)
@@ -10,7 +12,14 @@ jd_link: https://www.sentinelone.com/jobs/?gh_jid=7790867003
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: Rejected - SentinelOne emails 2026-09-10 and 2026-09-26: elected to move forward with other candidates
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

@@ -7,6 +7,7 @@ connection_type: recruiter
 warmth: cold
 status: to-contact
 follow_up:
+next_step:
 linked_application:
 ---
 

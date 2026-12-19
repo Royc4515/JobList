@@ -7,6 +7,7 @@ connection_type: knows-someone
 warmth: warm
 status: referred
 follow_up: 2026-10-15
+next_step:
 linked_application: applications/rafael-ai-applications-student.md
 ---
 

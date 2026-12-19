@@ -7,6 +7,7 @@ connection_type: inside
 warmth: hot
 status: referred
 follow_up: 2026-07-28
+next_step:
 linked_application: applications/apple-sw-engineering-student-jerusalem.md
 ---
 

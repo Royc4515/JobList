@@ -7,6 +7,7 @@ connection_type: knows-someone
 warmth: hot
 status: contacted
 follow_up:
+next_step:
 linked_application:
 ---
 

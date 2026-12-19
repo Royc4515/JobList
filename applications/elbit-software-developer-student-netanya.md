@@ -3,6 +3,8 @@ company: Elbit Systems
 role: Software Developer Student - Netanya (Req 6355)
 status: submitted
 applied: 2026-06-02
+found:
+source:
 location: נתניה
 work_model: On-site
 scope: משרת סטודנט (לא צוין מספר ימים)
@@ -10,7 +12,13 @@ jd_link: לינק למשרה
 cv_version: Full-Stack / Frontend (TBD)
 contact:
 follow_up:
+next_step:
 gmail: אין מייל למרות סטטוס הוגש - לבדוק
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
 blurb: משרת סטודנט בפיתוח תוכנה בנתניה, בארכיטקטורת client-server עם C#, JavaScript ו-React.
 ---
 

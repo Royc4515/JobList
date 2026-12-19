@@ -4,6 +4,7 @@ role: FY27 - AI Driven Test Automation Engineering Intern (3097366)
 status: dropped
 applied:
 found: 2026-11-16
+source:
 location: Hod Hasharon
 work_model: On-site, at least 3 days a week
 scope: Student intern
@@ -11,6 +12,7 @@ jd_link: https://careers.qualcomm.com/careers?pid=446721349370
 cv_version: Roy_Carmelli_CV_Qualcomm_AITest.pdf
 contact:
 follow_up:
+next_step:
 gmail:
 fit_role: 8
 fit_stack: 7

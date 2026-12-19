@@ -3,6 +3,8 @@ company: SAP
 role: Student DevOps
 status: rejected
 applied: 2026-08-11
+found:
+source:
 location: Ra'anana
 work_model: On-site / Hybrid
 scope: 50%
@@ -10,6 +12,7 @@ jd_link: קישור למשרה
 cv_version:
 contact: Noam (Community)
 follow_up:
+next_step:
 gmail: דחייה במייל 20/10
 fit_role: 3
 fit_stack: 2

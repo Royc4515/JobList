@@ -4,6 +4,7 @@ role: Software Engineering Student - Hardware org (200676939-0865)
 status: submitted
 applied: 2026-10-25
 found: 2026-10-06
+source:
 location: Herzliya / Haifa / Jerusalem
 work_model:
 scope: Student position
@@ -11,13 +12,14 @@ jd_link: https://jobs.apple.com/en-il/details/200676939-0865/software-engineerin
 cv_version: Roy_Carmelli_CV_Apple
 contact: Dolev Orgad (referred Roy to Apple in July 2026)
 follow_up:
+next_step:
 gmail: הוגש 25/10 - אישור מ-Apple ("Thanks for your interest in Apple.", appleworldwiderecruiting@email.apple.com, 2026-10-25)
-blurb: משרת סטודנט בהנדסת תוכנה בארגון החומרה של Apple בישראל (הרצליה, חיפה או ירושלים): תוכנה ברמה נמוכה, וההתאמה לצוות נעשית יחד עם הגיוס. Python ו-C/C++ כיתרון.
 fit_role: 5
 fit_stack: 5
 fit_gates: 3
 fit_path: 8
 fit_note: Low-level SW in Apple's hardware org; 3+ semesters completed passes, but the minimum names EE/Computer Engineering (Roy is CS); Dolev Orgad referral available
+blurb: משרת סטודנט בהנדסת תוכנה בארגון החומרה של Apple בישראל (הרצליה, חיפה או ירושלים): תוכנה ברמה נמוכה, וההתאמה לצוות נעשית יחד עם הגיוס. Python ו-C/C++ כיתרון.
 ---
 
 ## Stack Required

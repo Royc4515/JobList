@@ -3,6 +3,8 @@ company: Claroty
 role: Software Engineer - Student Position
 status: submitted
 applied: 2026-10-04
+found:
+source:
 location: Tel Aviv
 work_model: Hybrid
 scope: Part-time, 2.5 days/week
@@ -10,6 +12,7 @@ jd_link: https://www.linkedin.com/jobs/view/4472969032/
 cv_version: Roy_Carmelli_CV_Claroty.pdf
 contact:
 follow_up: 2026-10-18
+next_step:
 gmail: הוגש 04/10 - אישור רשמי מ-Comeet ("We Got It") מ-2026-10-04 11:10 UTC
 fit_role: 7
 fit_stack: 7

@@ -4,6 +4,7 @@ role: FY27 Intern - System Integration (Hod Hasharon)
 status: not-submitted
 applied:
 found: 2026-12-17
+source:
 location: Hod Hasharon
 work_model: Not stated
 scope: Student intern, hours not stated
@@ -11,8 +12,8 @@ jd_link: https://careers.qualcomm.com/careers/job/446722609472
 cv_version: Roy_Carmelli_CV_Qualcomm_SysInt.pdf
 contact:
 follow_up:
+next_step:
 gmail:
-track: support-it
 fit_role: 6
 fit_stack: 8
 fit_gates: 8
@@ -21,6 +22,7 @@ fit_note: System integration intern, support/IT track and Tier 2 integration; Py
 blurb: צוות ה-System Integration של Qualcomm בהוד השרון: התאמה ובדיקה של מודלי AI על המערכת, אוטומציה ב-Python ותשתיות CI ורגרסיה.
 verdict: apply
 pitch: אוטומציה ובדיקות סביב מודלי AI ב-Python, קרוב מאוד למה שאתה כבר בונה.
+track: support-it
 ---
 
 ## Stack Required

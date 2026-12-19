@@ -4,6 +4,7 @@ role: Engineering Compute Student (R03491)
 status: submitted
 applied: 2026-11-22
 found: 2026-11-22
+source:
 location: Haifa / Tel Aviv
 work_model: On-site, part time
 scope: Student position (Israel only)
@@ -11,6 +12,7 @@ jd_link: https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Haifa-Israel/Engi
 cv_version: Roy_Carmelli_CV_Altera.pdf
 contact:
 follow_up: 2026-12-06
+next_step:
 gmail: הוגש ב-Workday 22/11 (אישור של רועי בצ׳אט)
 fit_role: 6
 fit_stack: 6
@@ -28,6 +30,9 @@ No HPC / compute-farm experience. Python tooling, automation and Computer Archit
 
 ## Red Flags
 - Primary location Haifa; ask for the TLV site.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-22 - Found on Altera's Workday (posted 2 days earlier). Roy will apply. CV variant `Altera` built (one page): monitoring and automation focus, Computer Architecture + Data Structures.

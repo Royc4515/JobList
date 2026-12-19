@@ -4,6 +4,7 @@ role: Algorithm SW Developer Student - Calibration Team
 status: rejected
 applied: 2026-11-22
 found: 2026-10-12
+source:
 location: Jerusalem
 work_model: On-site
 scope: 3 days/week minimum
@@ -11,6 +12,7 @@ jd_link: https://jobs.eu.lever.co/mobileye/bbeb4626-09ea-4975-b5a2-56e4441b8784
 cv_version: Roy_Carmelli_CV_Mobileye_Calib.pdf
 contact: Shlomo Ron (Mobileye) via Tomer Shmargad - leads/mobileye-shlomo-ron-via-tomer.md
 follow_up: 2026-12-06
+next_step:
 gmail: נדחה 24/11 (מייל Lever "thanks for your interest in Mobileye")
 fit_role: 8
 fit_stack: 7

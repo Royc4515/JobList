@@ -7,6 +7,7 @@ connection_type: recruiter
 warmth: warm
 status: contacted
 follow_up: 2026-10-21
+next_step:
 linked_application: applications/iai-elta-ai-student-ashdod.md
 ---
 

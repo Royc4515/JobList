@@ -3,6 +3,8 @@ company: NiCE
 role: DevOps Student (Associate DevOps Engineer, CSA team)
 status: rejected
 applied: 2026-08-24
+found:
+source:
 location: רעננה
 work_model: Hybrid
 scope: 100 שעות / 2.5 ימים בשבוע (NiCE-FLEX: יומיים משרד, 3 מהבית)
@@ -10,7 +12,14 @@ jd_link: https://boards.eu.greenhouse.io/nice/jobs/4850412101
 cv_version: Roy_Carmelli_CV_Aug2026
 contact:
 follow_up: 2026-09-07
+next_step:
 gmail: Closed 2026-09-15 - NiCE email: role no longer open (encouraged to apply again)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required

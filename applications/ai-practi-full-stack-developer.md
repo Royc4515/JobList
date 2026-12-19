@@ -4,6 +4,7 @@ role: Full Stack Developer (junior)
 status: not-submitted
 applied:
 found: 2026-12-03
+source:
 location: Israel (hybrid)
 work_model: Hybrid, full time
 scope: Full time, immediate start
@@ -11,6 +12,7 @@ jd_link: https://lnkd.in/dCHAYqrS
 cv_version:
 contact: Bar Shealtiel (posted it on LinkedIn); Asher, CTO and co-founder (form owner)
 follow_up:
+next_step:
 gmail:
 fit_role: 9
 fit_stack: 9
@@ -32,6 +34,9 @@ No Redis in a project; no paid production experience.
 ## Red Flags
 - Full time and immediate; the form asks "available full time immediately?" - answer honestly (part-time alongside studies).
 - The CTO asks for answers written by the candidate, not by AI.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-12-03 - Roy sent Bar Shealtiel's LinkedIn post and the application form (Google Form by Asher, CTO). Strong content fit. No contact in the network map. Answers must be Roy's own words; I only gave him the facts from his projects to draw on.

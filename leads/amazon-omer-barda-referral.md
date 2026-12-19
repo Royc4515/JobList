@@ -7,6 +7,7 @@ connection_type: inside
 warmth: warm
 status: intro-requested
 follow_up: 2026-10-04
+next_step:
 linked_application: applications/amazon-sw-dev-student-mlil-integration-validation.md
 ---
 

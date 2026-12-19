@@ -7,11 +7,11 @@ connection_type: cold
 warmth: cold
 status: to-contact
 follow_up: 2026-08-23
+next_step:
 linked_application:
 ---
 
 ## Notes
-
 2026-08-16 - Cold outreach lead. Roy's mother flagged the company; Roy drafted a
 Hebrew intro email and asked for a review. Draft rewritten below.
 

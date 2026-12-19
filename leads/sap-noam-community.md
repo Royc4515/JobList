@@ -7,6 +7,7 @@ connection_type: inside
 warmth: warm
 status: to-contact
 follow_up:
+next_step:
 linked_application: applications/sap-student-devops.md
 ---
 

@@ -4,6 +4,7 @@ role: AI Adoption Specialist
 status: submitted
 applied: 2026-12-01
 found: 2026-11-30
+source:
 location: Tel Aviv
 work_model: On-site, full time
 scope: Entry level, full time; B.Sc. mandatory
@@ -11,6 +12,7 @@ jd_link: https://tasc-consulting.careers-page.com/jobs/63c2fc69-be81-4de5-8153-4
 cv_version: Roy_Carmelli_CV_TASC.pdf
 contact:
 follow_up: 2026-12-15
+next_step:
 gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
 fit_role: 9
 fit_stack: 8
@@ -31,6 +33,9 @@ No Make / n8n. Everything else matches.
 
 ## Red Flags
 - B.Sc. is mandatory and Roy graduates Feb 2028; full time on-site in Tel Aviv.
+
+## Keywords Optimized
+Not recorded.
 
 ## Notes
 2026-11-30 - Roy sent the posting (TASC careers page, Manatal). Content fit is unusually strong (training others on AI, Claude Code, teaching and military training), but the degree gate is written as mandatory. Under Roy's rule (apply when the work fits even if a gate fails) it is worth one application with the student status stated up front. No contact at TASC in the network map. CV variant `TASC` built on the 2026-11-26 base and styled with `cv_emphasis/TASC.json`.

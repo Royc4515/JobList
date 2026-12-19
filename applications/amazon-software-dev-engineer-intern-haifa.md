@@ -3,6 +3,8 @@ company: Amazon
 role: 2026 Software Dev Engineer Intern - Haifa, Israel (3147202)
 status: rejected
 applied: 2026-07-23
+found:
+source:
 location: Haifa, Israel
 work_model:
 scope: Internship
@@ -10,20 +12,27 @@ jd_link: https://amazon.jobs/jobs/3147202
 cv_version:
 contact: noreply@mail.amazon.jobs
 follow_up:
+next_step:
 gmail: Rejected 2026-08-03 — not progressing with application (post-OA)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
+blurb:
 ---
 
 ## Stack Required
-<!-- TBD once JD reviewed -->
+Not recorded.
 
 ## Tech Gap
-<!-- TBD -->
+Not recorded.
 
 ## Red Flags
-<!-- TBD -->
+Not recorded.
 
 ## Keywords Optimized
-<!-- TBD -->
+Not recorded.
 
 ## Notes
 2026-07-23 — Amazon Recruiting sent a "Keep track of your application" email: "Thank you for your interest in 2026 Software Dev Engineer Intern - Haifa, Israel (ID: 3147202)." Auto-created from Gmail by the daily JobList sweep.

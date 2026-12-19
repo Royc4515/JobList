@@ -4,6 +4,7 @@ role: Junior Full Stack Developer (Payment Team, Growth Group)
 status: rejected
 applied: 2026-10-25
 found: 2026-10-25
+source:
 location: Tel Aviv
 work_model: Not stated
 scope: Junior (0 yrs, via Mesayaatech 25.10)
@@ -11,6 +12,7 @@ jd_link: https://www.artlistjobs.io/job-page/33.47A
 cv_version: Roy_Carmelli_CV_Artlist.pdf
 contact:
 follow_up:
+next_step:
 gmail: דחייה במייל 30/10
 fit_role: 8
 fit_stack: 8

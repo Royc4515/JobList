@@ -4,6 +4,7 @@ role: 2027 Software Dev Engineer Intern - Tel Aviv (10592104) / Haifa (10592105)
 status: rejected
 applied: 2026-11-08
 found: 2026-11-02
+source:
 location: Tel Aviv or Haifa
 work_model: In office, part-time 20 hours a week
 scope: Intern, at least 1 year left in studies
@@ -11,6 +12,7 @@ jd_link: https://www.amazon.jobs/en/jobs/10592104 (Tel Aviv); https://www.amazon
 cv_version: Roy_Carmelli_CV_AmazonSDE.pdf (+ English transcript in the same PDF)
 contact: Omer Barda (referral) - leads/amazon-omer-barda-referral.md
 follow_up:
+next_step:
 gmail: נדחה 16/11 לשתי המשרות (TLV 10592104, Haifa 10592105) אחרי המבחן
 fit_role: 8
 fit_stack: 7

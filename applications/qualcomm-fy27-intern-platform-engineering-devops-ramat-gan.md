@@ -4,6 +4,7 @@ role: FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat G
 status: not-submitted
 applied:
 found: 2026-12-17
+source:
 location: Ramat Gan
 work_model: Not stated
 scope: Student intern, hours not stated
@@ -11,8 +12,8 @@ jd_link: https://careers.qualcomm.com/careers/job/446722646396
 cv_version: Roy_Carmelli_CV_Qualcomm_Platform.pdf
 contact:
 follow_up:
+next_step:
 gmail:
-track: support-it
 fit_role: 5
 fit_stack: 6
 fit_gates: 8
@@ -21,6 +22,7 @@ fit_note: Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git req
 blurb: צוות ה-Platform Engineering של Qualcomm ברמת גן: תשתיות ענן, אוטומציה וכלים פנימיים למפתחים. Python או Bash, Linux, ובצוות עובדים עם AWS, Kubernetes, Terraform ו-GitHub Actions.
 verdict: strong
 pitch: תפקיד תשתיות שמלמד ענן, קונטיינרים ו-CI ברמה מקצועית, בחברה גדולה עם מסלול פנימי לפיתוח. הקרבה לבית ולאוניברסיטה היא בונוס.
+track: support-it
 ---
 
 ## Stack Required

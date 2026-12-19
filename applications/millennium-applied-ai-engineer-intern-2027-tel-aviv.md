@@ -4,6 +4,7 @@ role: 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)
 status: in-review
 applied: 2026-11-22
 found: 2026-11-22
+source:
 location: Tel Aviv
 work_model: Not stated (2027 internship; hours and dates not stated)
 scope: Intern, graduating Dec 2027 - Jul 2028
@@ -11,6 +12,7 @@ jd_link: https://campusjobs.mlp.com/careers/job/755957778856
 cv_version: Roy_Carmelli_CV_Millennium_AI.pdf
 contact:
 follow_up:
+next_step:
 gmail: בבדיקה - מייל 14/12: עדיין בתהליך הפעיל
 fit_role: 9
 fit_stack: 7

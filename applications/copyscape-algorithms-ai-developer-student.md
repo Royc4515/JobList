@@ -4,13 +4,15 @@ role: Student Position - Algorithms & AI Developer
 status: submitted
 applied: 2026-11-08
 found: 2026-11-08
+source:
 location: Israel (remote / hybrid)
 work_model: Fully remote or hybrid, 20-25 hours a week
 scope: Student (BSc/MSc)
 jd_link: WhatsApp posting (8.11) - apply by email to jobs@copyscape.com
 cv_version: Roy_Carmelli_CV_Copyscape.pdf
 contact:
-follow_up:
+follow_up: 2026-12-20
+next_step:
 gmail: נשלח 08/11; אלי מ-Copyscape אישר קבלה 13/11
 fit_role: 9
 fit_stack: 8
@@ -38,3 +40,4 @@ Python, data pipelines, LLM, RAG, Claude Code, algorithms.
 2026-11-08 - Applied: email sent from Roy's Gmail to jobs@copyscape.com (on Roy's request) with Roy_Carmelli_CV_Copyscape.pdf, GitHub and portfolio links.
 
 2026-11-13 - Eli Parkes (eli@copyscape.com) replied: application received, they will be in touch.
+2026-12-19 - No reply since Eli confirmed receipt on 13.11. A follow-up reply in the 8.11 thread was drafted on 16.12; nothing sent yet (checked Gmail Sent).

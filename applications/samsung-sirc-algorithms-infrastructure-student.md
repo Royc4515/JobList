@@ -4,6 +4,7 @@ role: Algorithm's Infrastructure Student
 status: not-submitted
 applied:
 found: 2026-10-05
+source:
 location: Tel Aviv (Azrieli Town, Menachem Begin 146)
 work_model: On-site
 scope: Student position
@@ -11,6 +12,7 @@ jd_link: https://www.comeet.com/jobs/samsung/D4.005/algorithms-infrastructure-st
 cv_version: Roy_Carmelli_CV_Samsung.pdf
 contact: Malka Izmailov (Samsung recruiter) - leads/samsung-recruiter.md
 follow_up:
+next_step:
 gmail:
 fit_role: 9
 fit_stack: 9

@@ -3,6 +3,8 @@ company: IAI (Israel Aerospace Industries)
 role: Software Development Student
 status: submitted
 applied: 2026-09-14
+found:
+source:
 location: Ashdod
 work_model:
 scope: At least 3 days/week; 2+ years of studies remaining
@@ -10,7 +12,13 @@ jd_link: https://www.linkedin.com/jobs/view/4466100050
 cv_version: Roy_Carmelli_CV_Aug2026
 contact:
 follow_up:
+next_step:
 gmail: יש - אישור הגשה (IAI / adamtotal 14/09)
+fit_role:
+fit_stack:
+fit_gates:
+fit_path:
+fit_note:
 blurb: משרת סטודנט בפיתוח תוכנה בתעשייה האווירית, באשדוד, לפחות 3 ימים בשבוע. המודעה לא מפרטת את סביבת הפיתוח.
 ---
 

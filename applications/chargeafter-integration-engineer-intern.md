@@ -3,6 +3,8 @@ company: ChargeAfter
 role: Integration Engineer Intern - Operations Group
 status: rejected
 applied: 2026-08-17
+found:
+source:
 location: Tel Aviv
 work_model: Hybrid
 scope: ~50% (2-3 days/week), min 2 days in-office, shifts
@@ -10,12 +12,14 @@ jd_link: https://chargeafter.com/careers/co/tel-aviv-israel/2D.F6D/integration-e
 cv_version:
 contact:
 follow_up:
+next_step:
 gmail: Rejected twice - 2026-08-16 and again 2026-08-18 after re-applying (Comeet: decided to move forward with other candidates)
 fit_role: 7
 fit_stack: 8
 fit_gates: 6
 fit_path: 5
 fit_note: Python automation + AI dev tools valued explicitly; studies gate borderline (>=1 year), GPA>84 to verify
+blurb:
 ---
 
 ## Stack Required

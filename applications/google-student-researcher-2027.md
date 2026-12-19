@@ -4,6 +4,7 @@ role: Student Researcher, 2027
 status: submitted
 applied: 2026-10-25
 found: 2026-10-05
+source:
 location: Tel Aviv (or Haifa - applicant picks)
 work_model:
 scope: Varies by team/project
@@ -11,13 +12,14 @@ jd_link: https://www.google.com/about/careers/applications/jobs/results/12021162
 cv_version: Roy_Carmelli_CV_Google_Research.pdf
 contact:
 follow_up: 2026-12-06
+next_step:
 gmail: הוגש 25/10 - אישור מ-Google ("Thanks for applying to Google", noreply@google.com, 2026-10-25)
-blurb: מחקר עם צוותי Google Research בישראל, בתחומים כמו למידת מכונה, הבנת שפה טבעית ואינטראקציית אדם-מחשב. מיועד לסטודנטים לתואר ראשון, שני או שלישי.
 fit_role: 8
 fit_stack: 7
 fit_gates: 8
 fit_path: 3
 fit_note: Research role in ML/NLU/HCI open to BSc students; Python + neuro-data project + AI agents fit; schedule unstated; deadline 2026-12-13; cold big brand
+blurb: מחקר עם צוותי Google Research בישראל, בתחומים כמו למידת מכונה, הבנת שפה טבעית ואינטראקציית אדם-מחשב. מיועד לסטודנטים לתואר ראשון, שני או שלישי.
 ---
 
 ## Stack Required
