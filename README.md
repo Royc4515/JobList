@@ -22,14 +22,14 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 **102 applications** — **2** Interview · **3** In review · **39** Submitted · **17** Not submitted · **37** Rejected · **4** Dropped
 
-## Questions for Roy (3)
+## Questions for Roy (2)
 
 - 2026-12-19 (claude-thread) How did the AiweOn interview on 10.12 end? - applications/aiweon-ai-builder.md
 - 2026-12-19 (claude-thread) Did the 13.12 applications to abra and Holosis go through? Gmail has no confirmation. - applications/abra-ai-automation-student.md, applications/holosis-health-data-collection.md
-- 2026-12-19 (claude-thread) Emerson asks 3-4 days a week, the CV says 2-3. Make a 3-day version? - applications/emerson-machine-learning-engineer-intern.md
 
 ## Latest activity
 
+- 2026-12-19 18:43 | claude-thread | Emerson: added cvs/Roy_Carmelli_CV_Emerson_3days.pdf (made by another Claude thread at Roy's ask, "Available 3 days a week"; text checked), set as cv_version; the 2-3 days version Roy_Carmelli_CV_Emerson.pdf stays in cvs/ | Open: not uploaded to the private CV page; Emerson still not submitted | Next: Roy applies with the 3-day CV and DMs Alon Malki
 - 2026-12-19 18:36 | claude-thread | Roy approved (19.12): moved 7 files to closed/applications/ with scripts/cleanup.py --apply: Amazon Virtual Platforms, Astera Labs, Intel Wi-Fi driver, Molex, NSO, Qualcomm 3097366, Wix. Nothing deleted | Open: Daily Gmail Sweep STEP 4 still uses git rm | Next: the sweep should call scripts/cleanup.py --apply --agent=claude-sweep
 - 2026-12-19 18:40 | claude-thread | 61 CV PDFs added to cvs/ (Roy: everything public too; text checked, no ID numbers or transcripts), index links each role to its file; monday cv_version set (inferred); cleanup rules in WORKFLOW.md + scripts/cleanup.py (move to closed/, never delete) | Open: 7 files waiting for Roy's OK to move (QUESTIONS.md); the Daily Gmail Sweep routine's STEP 4 still git rm's by git date | Next: update the sweep routine to run scripts/cleanup.py instead of its own STEP 4
 - 2026-12-19 18:28 | claude-thread | Removed GEMINI.md: Roy says Claude, Antigravity and Muse all read AGENTS.md and CLAUDE.md, so AGENTS.md (shared rules) + CLAUDE.md (Claude-only tools) is enough | Open: - | Next: -

@@ -9,7 +9,7 @@ location: Holon
 work_model: Hybrid
 scope: Student intern, 3-4 days a week (posting)
 jd_link: https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015700
-cv_version: Roy_Carmelli_CV_Emerson.pdf
+cv_version: Roy_Carmelli_CV_Emerson_3days.pdf
 contact: Alon Malki, Sr Director Data Science (asks applicants to also DM him why they fit)
 follow_up:
 next_step: Apply on the Oracle careers page and send Alon Malki a LinkedIn DM
@@ -29,10 +29,10 @@ salary_est: בסביבות 90-100 ₪ לשעה (הערכה לפי ממוצע ש�
 Python, machine learning, data science; agentic AI and computer vision on industrial data.
 
 ## Tech Gap
-No production ML experience; CV says 2-3 days a week while the posting asks 3-4.
+No production ML experience.
 
 ## Red Flags
-Days per week: the posting asks 3-4, the CV offers 2-3. Roy has not decided whether to send a 3-day version.
+Days per week: the posting asks 3-4. Roy chose a 3-day CV (19.12).
 
 ## Keywords Optimized
 Python, AI agents, RAG, MCP tools, data pipelines, OpenNeuro data project.
@@ -40,3 +40,4 @@ Python, AI agents, RAG, MCP tools, data pipelines, OpenNeuro data project.
 ## Notes
 2026-12-16 - Found from Alon Malki's LinkedIn post (posted 16.12). Tailored CV built (focus: Python developer building AI agents and data pipelines); cover paragraph and DM drafts kept on the submissions page (editor-only). Nothing sent.
 2026-12-19 - Still not submitted: no Oracle/Emerson confirmation mail and no DM in Gmail. Open: 3 vs 2-3 days a week.
+2026-12-19 - New CV version at Roy's ask: Roy_Carmelli_CV_Emerson_3days.pdf ("Available 3 days a week"), now the current cv_version. The earlier 2-3 days version stays in cvs/ as Roy_Carmelli_CV_Emerson.pdf (built 16.12).
