@@ -24,15 +24,16 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Questions for Roy (4)
 
-- 2026-12-19 (thread) The repo is public and every CV PDF has your phone and email. Make the repo private so the PDFs can live in cvs/, or keep them on the private CV page? - cvs/README.md
-- 2026-12-19 (thread) How did the AiweOn interview on 10.12 end? - applications/aiweon-ai-builder.md
-- 2026-12-19 (thread) Did the 13.12 applications to abra and Holosis go through? Gmail has no confirmation. - applications/abra-ai-automation-student.md, applications/holosis-health-data-collection.md
-- 2026-12-19 (thread) Emerson asks 3-4 days a week, the CV says 2-3. Make a 3-day version? - applications/emerson-machine-learning-engineer-intern.md
+- 2026-12-19 (claude-thread) The repo is public and every CV PDF has your phone and email. Make the repo private so the PDFs can live in cvs/, or keep them on the private CV page? - cvs/README.md
+- 2026-12-19 (claude-thread) How did the AiweOn interview on 10.12 end? - applications/aiweon-ai-builder.md
+- 2026-12-19 (claude-thread) Did the 13.12 applications to abra and Holosis go through? Gmail has no confirmation. - applications/abra-ai-automation-student.md, applications/holosis-health-data-collection.md
+- 2026-12-19 (claude-thread) Emerson asks 3-4 days a week, the CV says 2-3. Make a 3-day version? - applications/emerson-machine-learning-engineer-intern.md
 
 ## Latest activity
 
-- 2026-12-19 16:18 | thread (חיפוש-עבודה) | Merged PR #59 and #60; Gmail sync: Cover, SkyGini, F5 rejected; Emerson, Gentex, abra, Holosis added as not-submitted; WORKFLOW.md, one template for all files, cvs/README.md index | Open: CV PDFs (repo is public), AiweOn interview result, abra/Holosis submitted or not | Next: check QUESTIONS.md before changing those files
-- 2026-12-15 07:15 | thread (חיפוש-עבודה) | Catch-up sweep: Qualcomm 3100711, Arm, Cover, monday.com, Wearable Devices submitted; Millennium in review; 7 stale roles deleted | Open: daily sweep can't push (repo not attached to the routine) | Next: Roy attaches Royc4515/JobList on the Scheduled page
+- 2026-12-19 18:25 | claude-thread | AGENTS.md is now the entry point for every agent (Claude, Antigravity, Muse); CLAUDE.md keeps only Claude-specific parts; GEMINI.md points Antigravity to AGENTS.md; agent names fixed | Open: Muse's config file unknown | Next: point Muse at AGENTS.md if it doesn't read it on its own
+- 2026-12-19 18:18 | claude-thread | Merged PR #59 and #60; Gmail sync: Cover, SkyGini, F5 rejected; Emerson, Gentex, abra, Holosis added as not-submitted; WORKFLOW.md, one template for all files, cvs/README.md index | Open: CV PDFs (repo is public), AiweOn interview result, abra/Holosis submitted or not | Next: check QUESTIONS.md before changing those files
+- 2026-12-15 09:15 | claude-thread | Catch-up sweep: Qualcomm 3100711, Arm, Cover, monday.com, Wearable Devices submitted; Millennium in review; 7 stale roles deleted | Open: daily sweep can't push (repo not attached to the routine) | Next: Roy attaches Royc4515/JobList on the Scheduled page
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 

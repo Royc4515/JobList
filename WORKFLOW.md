@@ -92,12 +92,13 @@ gets a dated Notes line saying so.
    `[status|lead|cv|prep|dashboard|tooling] <company> - <what changed>`,
    one line per company for a batch, e.g.
    `[status] Cover - rejected 17.12 (posting closed)`.
-5. Status changes also go to the shared waiting page (see CLAUDE.md, "Shareable page").
+5. Claude agents also republish the shared waiting page after status changes (CLAUDE.md, "Shareable page").
 
 ## Agents working together
 
-Several agents write here: the daily Gmail sweep routine, the job-ranking routine, task
-threads, local agents on Roy's computer, and Roy by hand. They never talk directly; they
+Several agents write here: Claude (the daily Gmail sweep routine, the job-ranking routine,
+chat and task threads, Claude Code on Roy's computer), Antigravity, Muse, and Roy by hand.
+Every agent's entry point is [`AGENTS.md`](AGENTS.md). They never talk directly; they
 talk through the repo. Two files carry it:
 
 - **[`ACTIVITY.md`](ACTIVITY.md)** - the shared log. This is how agents listen to each other.
@@ -123,10 +124,11 @@ and say so in your log entry.
 ### After you write (explain)
 Add one entry to the end of `## Log` in ACTIVITY.md, in this fixed form:
 
-`- YYYY-MM-DD HH:MM | <agent> | <what changed, with the source> | Open: <unverified, assumed or unfinished> | Next: <what the next agent or Roy should do or check>`
+`- YYYY-MM-DD HH:MM (Israel time) | <agent> | <what changed, with the source> | Open: <unverified, assumed or unfinished> | Next: <what the next agent or Roy should do or check>`
 
-Name the agent the same way every time: `sweep` (Daily JobList Gmail Sweep), `ranking`
-(job-ranking routine), `thread (<channel>)`, `local (<command>)`, `roy`.
+Name the agent the same way every time: `claude-sweep` (Daily JobList Gmail Sweep),
+`claude-ranking` (job-ranking routine), `claude-thread` (a Claude chat or task thread),
+`claude-local` (Claude Code on Roy's computer), `antigravity`, `muse`, `roy`.
 What the next agent must be able to learn from your entry and the file's Notes line:
 - why a status changed and the proof (which mail, from whom, which date);
 - what you assumed or could not verify, said as such;
