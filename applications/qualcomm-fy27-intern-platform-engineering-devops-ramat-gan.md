@@ -39,3 +39,4 @@ Python, automation, developer tools, CI, Docker, GitHub Actions, Claude Code, Li
 
 ## Notes
 2026-12-17 - Found on the support/IT track (Roy's new side direction). Different req from the Qualcomm SWE intern submitted 14.12 (3100711). Seen on job-scouter, verified live 16.12. Apply on Qualcomm careers (Workday account exists from earlier Qualcomm applications).
+2026-12-20 - Roy approved submitting; live posting (job 3100741) states "No longer accepting applications", nothing submitted. CV rebuilt from 2026-12-17 base, one page, ready if it reopens.
