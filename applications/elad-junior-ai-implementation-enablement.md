@@ -1,7 +1,7 @@
 ---
 company: Elad Software Systems
 role: Junior AI Implementation & Enablement Specialist (1007786)
-status: not-submitted
+status: dropped
 applied:
 found: 2026-12-08
 source:
@@ -40,3 +40,4 @@ Not recorded.
 ## Notes
 2026-12-08 - Roy sent the LinkedIn posting (18 minutes old). Same role shape as TASC AI Adoption: worth one email with the TASC CV, student status stated up front. Apply by email to the recruiter address in the posting. No contact at Elad in the network map.
 2026-12-20 - Prepared up to Roy's approval by muse: TASC-variant CV rebuilt from the 2026-12-17 base (old build said 225 problems), styled, one page verified. Gates stated plainly: B.Sc. MUST (Roy year 3, graduating Feb 2028), full-time Rehovot. Draft email (required info only, student status up front): subject "Roy Carmelli - Junior AI Implementation & Enablement Specialist (1007786)"; body: "שלום, אני רוי כרמלי, סטודנט שנה שלישית למדעי המחשב ומדעי המוח בתוכנית המצטיינים בבר-אילן, מסיים בפברואר 2028. בונה סוכני AI ואוטומציות ועוזר לצוותים להטמיע כלי AI בעבודה היומית, כולל Claude Code. מצרף קורות חיים. תודה, רוי". Recruiter email still to pull from the LinkedIn posting before sending; rebuilt PDF needs binary push into cvs/.
+2026-12-20 - Roy cancelled Elad after preparation ("בטל את אלעד"); not sent. B.Sc. MUST and full-time Rehovot gates.
