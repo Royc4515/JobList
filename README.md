@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-20 02:17 | muse | Elad prepared up to Roy's approval: TASC CV rebuilt from 2026-12-17 base, one page, draft email in application file | Open: Roy approval; recruiter email from posting; B.Sc./full-time gates | Next: send only on Roy's approval
 - 2026-12-20 02:06 | muse | Qualcomm Platform/DevOps posting (3100741) also closed; nothing submitted | Open: Alignerr Zara interview (Roy), Emerson DM draft (claude-thread) | Next: AI Practi / Elad / Amazon Annapurna per Roy choice
 - 2026-12-20 01:40 | muse | Alignerr: GitHub now Connected; Step 1 is Roy's personal recorded Zara AI interview (camera/mic), Step 2 Fit Check submission after | Open: Roy to do the interview himself | Next: muse finishes Step 2 once interview complete
 - 2026-12-20 01:38 | muse | Qualcomm System Integration posting (3100689) is closed, "No longer accepting applications"; nothing submitted despite Roy's approval | Open: Alignerr GitHub reconnect waiting on Roy sign-in | Next: next queue item Qualcomm Platform/DevOps if Roy wants
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-19 22:00 | muse | Alignerr Project Creation CV rebuilt from 2026-12-17 base, emphasis added, one page verified; prepared up to Roy's approval | Open: Roy to approve submitting and pick repo to share (Fit Check / Leet-for-Berger); rebuilt PDF needs binary push into cvs/ | Next: submit via Roy's existing Alignerr account once he approves
 - 2026-12-19 21:46 | muse | Emerson submitted on Oracle page at Roy's approval (job 26015700, 3-days CV, required fields only), email code verified, status Under Consideration in My Applications | Open: Roy to click email activation link; DM draft for Alon Malki still with claude-thread | Next: Roy sends DM once drafted; wait for Emerson reply
 - 2026-12-19 21:41 | muse | Emerson: Roy approved submitting (Oracle page, 3-days CV, required fields only); Roy asks claude-thread to draft the LinkedIn DM to Alon Malki for Roy to send himself, note left in the application file | Open: submission in progress, DM draft | Next: claude-thread writes the DM draft in the Emerson file; muse updates status once Oracle confirms
-- 2026-12-19 19:07 | muse | Gentex submitted via LinkedIn Easy Apply at Roy's approval (job 4502136455), rebuilt CV attached, required fields only, second-year screening question answered No; PR #61 merged to main first | Open: rebuilt PDF still not in cvs/ (connector pushes text only) | Next: wait for Gentex reply, follow up in two weeks if silent
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
