@@ -86,7 +86,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_Scotty.pdf`](Roy_Carmelli_CV_Scotty.pdf) | [MyPAS](../applications/mypas-ai-developer.md) | AI Developer (junior, AI agents and automations) | interview | 2026-11-24 |
 | ″ | [Scotty](../applications/scotty-ai-engineer-student.md) | AI Engineer (Student / Part-Time) | submitted | 2026-11-16 |
 | [`Roy_Carmelli_CV_SkyGini.pdf`](Roy_Carmelli_CV_SkyGini.pdf) | [SkyGini](../applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | rejected | 2026-11-30 |
-| [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely; Adir Oren is its CEO)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | not-submitted | - |
+| [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely; Adir Oren is its CEO)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | submitted | 2026-12-21 |
 | [`Roy_Carmelli_CV_TASC.pdf`](Roy_Carmelli_CV_TASC.pdf) | [TASC](../applications/tasc-ai-adoption-specialist.md) | AI Adoption Specialist | submitted | 2026-12-01 |
 | ″ | [Elad Software Systems](../applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | dropped | - |
 | [`Roy_Carmelli_CV_TI_DevOps.pdf`](Roy_Carmelli_CV_TI_DevOps.pdf) | [Texas Instruments](../applications/ti-devops-sw-engineer-intern.md) | DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group | rejected | 2026-12-01 |
