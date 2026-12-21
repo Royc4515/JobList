@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**65 CV files across 102 applications.**
+**66 CV files across 103 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -86,8 +86,9 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_Scotty.pdf`](Roy_Carmelli_CV_Scotty.pdf) | [MyPAS](../applications/mypas-ai-developer.md) | AI Developer (junior, AI agents and automations) | interview | 2026-11-24 |
 | ″ | [Scotty](../applications/scotty-ai-engineer-student.md) | AI Engineer (Student / Part-Time) | submitted | 2026-11-16 |
 | [`Roy_Carmelli_CV_SkyGini.pdf`](Roy_Carmelli_CV_SkyGini.pdf) | [SkyGini](../applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | rejected | 2026-11-30 |
+| [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely, via Adir Oren)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | not-submitted | - |
 | [`Roy_Carmelli_CV_TASC.pdf`](Roy_Carmelli_CV_TASC.pdf) | [TASC](../applications/tasc-ai-adoption-specialist.md) | AI Adoption Specialist | submitted | 2026-12-01 |
-| ″ | [Elad Software Systems](../applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | not-submitted | - |
+| ″ | [Elad Software Systems](../applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | dropped | - |
 | [`Roy_Carmelli_CV_TI_DevOps.pdf`](Roy_Carmelli_CV_TI_DevOps.pdf) | [Texas Instruments](../applications/ti-devops-sw-engineer-intern.md) | DevOps SW Engineer Intern - WiFi & MCU SoC Hardware Development Group | rejected | 2026-12-01 |
 | [`Roy_Carmelli_CV_Upstream.pdf`](Roy_Carmelli_CV_Upstream.pdf) | [Upstream Security](../applications/upstream-data-analyst-student.md) | Data Analyst (Student Position) | submitted | 2026-10-06 |
 | [`Roy_Carmelli_CV_Upwind_Backend.pdf`](Roy_Carmelli_CV_Upwind_Backend.pdf) | [Upwind](../applications/upwind-software-engineer-intern-backend.md) | Software Engineer Intern (Backend Engineer - Student Position) | rejected | 2026-11-22 |

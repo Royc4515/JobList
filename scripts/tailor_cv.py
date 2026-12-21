@@ -184,6 +184,8 @@ VARIANTS = {
     "Gentex": {"focus": "C/C++ and Python developer interested in embedded AI and low-level systems "
                         "software.",
                "courses": ["ARCH", "DS"]},
+    "SoluGen_GenAI": {"focus": "GenAI developer building AI agents, RAG assistants and LLM automations "
+                               "in Python."},
 }
 
 
