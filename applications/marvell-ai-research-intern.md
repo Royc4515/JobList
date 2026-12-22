@@ -1,7 +1,7 @@
 ---
 company: Marvell
 role: AI research intern (2605267)
-status: submitted
+status: rejected
 applied: 2026-12-01
 found: 2026-11-30
 source:
@@ -13,7 +13,7 @@ cv_version: Roy_Carmelli_CV_Marvell_AIResearch.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel)
 follow_up: 2026-12-15
 next_step:
-gmail: הוגש 1/12 (אישור של רועי בצ׳אט)
+gmail: נדחה 22/12 (מייל Workday "Marvell | AI research intern")
 fit_role: 7
 fit_stack: 7
 fit_gates: 8
@@ -47,3 +47,5 @@ Not recorded.
 2026-11-30 - Pay estimate raised after Roy's check: Glassdoor Israel student pay - Intel 60-100 ILS/h (avg about 90), NVIDIA SW student 71-101, Microsoft intern 64-133 (median 114).
 
 2026-12-01 - Roy applied (confirmed by Roy in chat).
+
+2026-12-22 - Rejected: Workday email "Marvell | AI research intern" ("decided to move forward with other candidates"), 13:24 Israel time. Sister role AI engineer intern 2605266 posted 2026-12-21, see applications/marvell-ai-engineer-intern.md.
