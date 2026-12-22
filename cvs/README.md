@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**66 CV files across 103 applications.**
+**66 CV files across 104 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [Siemens Industry Software Ltd.](../applications/siemens-application-engineering-student-512845.md) | Application Engineering Student (Job ID 512845) | rejected | - |
 | `General - security-tailored` | [Waterfall Security Solutions](../applications/waterfall-security-full-stack-developer.md) | Full Stack Developer (Student) | submitted | 2026-06-03 |
 | [`Roy_Carmelli_CV.pdf`](Roy_Carmelli_CV.pdf) | [AiweOn](../applications/aiweon-ai-builder.md) | AI Builder (AI agents and automations for businesses) | interview | - |
+| ″ | [Unknown (hiring post by Yakir Peretz)](../applications/yakir-peretz-student-app-developer.md) | CS student / junior developer - new app from scratch | not-submitted | - |
 | [`Roy_Carmelli_CV_Abra.pdf`](Roy_Carmelli_CV_Abra.pdf) | [abra (professional services)](../applications/abra-ai-automation-student.md) | AI & Automation Student | not-submitted | - |
 | [`Roy_Carmelli_CV_Alignerr.pdf`](Roy_Carmelli_CV_Alignerr.pdf) | [Alignerr](../applications/alignerr-software-engineer-ai-training.md) | Software Engineer (AI Training) - freelance | submitted | 2026-11-22 |
 | ″ | [Alignerr](../applications/alignerr-software-engineer-project-creation.md) | Software Engineer - Project Creation (freelance) | not-submitted | - |
