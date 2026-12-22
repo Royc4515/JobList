@@ -1,0 +1,48 @@
+[
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "the posting's only named language and the role identity; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "prototyping AI tools fast",
+  "level": "soft",
+  "why": "the posting asks for interest in prototyping quickly; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Python Data Processing (98)",
+  "level": "strong",
+  "why": "the strongest proof for data processing in Python, a preferred qualification; critique: a grade with its subject, one strong per line"
+ },
+ {
+  "phrase": "Machine Learning (in progress)",
+  "level": "soft",
+  "why": "the posting asks for ML coursework; critique: in progress, so soft and never strong"
+ },
+ {
+  "phrase": "MEG study",
+  "level": "soft",
+  "why": "research experience for a research team; critique: soft, it is not chip design"
+ },
+ {
+  "phrase": "regression",
+  "level": "soft",
+  "why": "the closest real model-fitting work Roy has, on a real dataset; critique: one word, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a working AI system with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "agentic workflows are named in the preferred list; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list; critique: whole-line exception, soft only"
+ }
+]

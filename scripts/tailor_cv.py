@@ -52,6 +52,7 @@ COURSES = {
     "NEURO": "Neuroscience (94)",
     "ASP": "Advanced Systems Programming (C++/Node.js)",
     "ARCH": "Computer Architecture (C/Assembly)",
+    "ML": "Machine Learning (in progress)",
 }
 NEURO_PROJECT = "Cognitive Background: OpenNeuro logs cleaned for regression (Pandas, NumPy), team of 4."
 
@@ -188,6 +189,12 @@ VARIANTS = {
     "SoluGen_GenAI": {"focus": "GenAI developer building AI agents, RAG assistants and LLM automations "
                                "in Python.",
                       "no_availability": True},
+    # 2026-12-22: Marvell AI engineer intern (2605266), same AI Research team that turned down the
+    # Marvell_AIResearch CV the same day - so this one leans on ML coursework and real-data analysis,
+    # not only on LLM apps. The 2026-12-22 base already has no days-per-week line.
+    "Marvell_AIEngineer": {"focus": "Python developer prototyping AI tools fast, from data pipelines to RAG "
+                                    "assistants and agents.",
+                           "courses": ["PDP", "ML"], "neuro": True},
 }
 
 
