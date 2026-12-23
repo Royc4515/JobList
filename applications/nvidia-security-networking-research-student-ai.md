@@ -1,8 +1,8 @@
 ---
 company: NVIDIA
 role: Security and Networking Research Student, Data Science and AI (JR2030858)
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-23
 found: 2026-12-23
 source: Roy in chat (NVIDIA Workday link); same day as a SecretHunter alert
 location: Tel Aviv (also listed: Beer Sheva, Yokneam, Raanana)
@@ -11,9 +11,9 @@ scope: Student, part-time; days per week not stated
 jd_link: https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Security-and-Networking-Research-Student--Data-Science-and-AI_JR2030858
 cv_version: Roy_Carmelli_CV_NVIDIA_AISecurity.pdf
 contact:
-follow_up:
-next_step: Roy applies on NVIDIA Workday (pick Tel Aviv) with the NVIDIA_AISecurity CV
-gmail: אין מייל הגשה. התראת SecretHunter 23/12 בלבד
+follow_up: 2027-01-06
+next_step: Wait for NVIDIA reply; follow up if silent
+gmail: אישור הגשה מ-NVIDIA HR (Workday) 23/12 11:41, JR2030858
 fit_role: 8
 fit_stack: 5
 fit_gates: 9
@@ -38,3 +38,4 @@ AI developer, LLM agents, RAG, MCP, Python, guardrails, agentic AI, open source.
 2026-12-23 - Roy sent the NVIDIA Workday link in chat. Posting read on Workday (posted 23.12, part time, Tel Aviv / Beer Sheva / Yokneam / Raanana). No NVIDIA contact in the network map. Gmail: only a SecretHunter alert for this role (23.12), no application mail.
 2026-12-23 - CV variant `NVIDIA_AISecurity` built from the 2026-12-22 base (focus line only: LLM agents, RAG and MCP in Python, interested in AI security; no coursework line, no PyTorch claim), styled with `cv_emphasis/NVIDIA_AISecurity.json`, one page, text checked. Not submitted; applying is Roy's step.
 2026-12-23 - Roy decided to apply ("כן לשלושתן", Roy in chat). Status stays not-submitted until the Workday confirmation email.
+2026-12-23 - Submitted on NVIDIA Workday with Roy_Carmelli_CV_NVIDIA_AISecurity.pdf at Roy's instruction; answers: source NVIDIA.COM, previously worked for NVIDIA No, legally authorized to work in Israel Yes, employer support No, gender Male, terms checked after Roy agreed. Confirmation page "Application Submitted" and confirmation email from NVIDIA HR <nvidia@myworkday.com> 23.12 11:41 (source: Workday confirmation page + Gmail).
