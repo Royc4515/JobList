@@ -1,0 +1,38 @@
+---
+company: NVIDIA
+role: Software Verification Student, Networking (JR2030035)
+status: not-submitted
+applied:
+found: 2026-12-23
+source: Roy in chat (NVIDIA Workday link)
+location: Yokneam only
+work_model: Part time
+scope: Student, part-time; days per week not stated
+jd_link: https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Verification-Student--Networking_JR2030035
+cv_version:
+contact:
+follow_up:
+next_step: Roy decides whether the Yokneam commute is worth it; CV only if he wants to apply
+gmail: אין מייל הגשה
+fit_role: 5
+fit_stack: 8
+fit_gates: 6
+fit_path: 2
+fit_note: Python verification tools and test automation for the switch OS; requirements are light and match Roy; Yokneam only is a long commute from Givat Shmuel; verification is QA-adjacent
+blurb: משרת סטודנט ב-NVIDIA בקבוצת ה-switch OS: פיתוח כלים, ספריות ו-API לתשתית בדיקות, ואוטומציית בדיקות ב-Python. יקנעם.
+---
+
+## Stack Required
+B.Sc. student in CS/CE/EE/Communication Engineering; strong problem solving, design, coding and debugging; team player. Stand out: strong Python, computer networks knowledge. Project uses random and white-box testing and ML.
+
+## Tech Gap
+No formal networks course on record (TCP/UDP sockets from Advanced Systems Programming only); no switch / network OS experience.
+
+## Red Flags
+Yokneam only: about 90 km from Givat Shmuel, roughly an hour or more each way by car. Verification / test automation is close to the QA category Roy skips, though the work is building Python tooling. Days per week not stated.
+
+## Keywords Optimized
+Python, test automation, verification infrastructure, APIs and tools, debugging, networking.
+
+## Notes
+2026-12-23 - Roy sent the NVIDIA Workday link in chat. Posting read on Workday (posted 23.12, part time, Yokneam only). No NVIDIA contact in the network map. No CV built yet: waiting for Roy's call on the commute.

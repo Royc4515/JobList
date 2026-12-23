@@ -195,6 +195,12 @@ VARIANTS = {
     "Marvell_AIEngineer": {"focus": "Python developer prototyping AI tools fast, from data pipelines to RAG "
                                     "assistants and agents.",
                            "courses": ["PDP", "ML"], "neuro": True},
+    # 2026-12-23: NVIDIA Security and Networking Research Student, Data Science and AI (JR2030858).
+    # The posting asks for agents, LLMs, RAG and MCP by name - Roy's strongest ground - so the focus
+    # line names those. No ML coursework line: Roy's ML course is not confirmed (Marvell notes), and
+    # PyTorch is not claimed anywhere because Roy has no PyTorch project.
+    "NVIDIA_AISecurity": {"focus": "AI developer building LLM agents, RAG and MCP tools in Python, "
+                                   "interested in AI security."},
 }
 
 

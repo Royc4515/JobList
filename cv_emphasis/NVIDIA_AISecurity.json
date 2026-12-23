@@ -1,0 +1,43 @@
+[
+ {
+  "phrase": "AI developer",
+  "level": "strong",
+  "why": "role identity for an AI security research team; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "RAG and MCP",
+  "level": "soft",
+  "why": "the posting names RAG and MCP as required; critique: same line as the strong phrase, so soft only"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "the closest real proof of AI safety work (validated output, fallbacks, cost caps) for a safety team; critique: one word, soft"
+ },
+ {
+  "phrase": "MEG study",
+  "level": "soft",
+  "why": "research experience for a research student role; critique: not security, so soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live AI assistant with real users, close to the 'production' ask; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "MCP is a named requirement; critique: soft next to the bold project link"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "agents and agentic workflows are a named requirement; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list, Python first as the posting asks; critique: whole-line exception, soft only"
+ }
+]

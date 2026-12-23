@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**105 applications** — **2** Interview · **4** In review · **40** Submitted · **15** Not submitted · **38** Rejected · **6** Dropped
+**107 applications** — **2** Interview · **4** In review · **40** Submitted · **17** Not submitted · **38** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -48,8 +48,10 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 2. **28** [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md) · role 9 · stack 9 · gates 4 · path 6 — Junior full stack at a small AI company - Python backend, React, SQL/Postgres/Redis, Claude Code / Cursor; the CTO screens on how you think with AI, not years; gate is full time with immediate start
 3. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
 4. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
-5. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-6. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
+5. **24** [NVIDIA — Security and Networking Research Student, Data Science and AI (JR2030858)](applications/nvidia-security-networking-research-student-ai.md) · role 8 · stack 5 · gates 9 · path 2 — AI agents, LLMs, RAG and MCP are named requirements and Roy's strongest ground; PyTorch/TF, fine-tuning and production ML are gaps; Tel Aviv part-time; cold big-brand ATS
+6. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+7. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
+8. **21** [NVIDIA — Software Verification Student, Networking (JR2030035)](applications/nvidia-software-verification-student-networking.md) · role 5 · stack 8 · gates 6 · path 2 — Python verification tools and test automation for the switch OS; requirements are light and match Roy; Yokneam only is a long commute from Givat Shmuel; verification is QA-adjacent
 
 **Gated out (5)** - a hard gate failed; close or drop:
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
@@ -120,7 +122,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (15)
+### 📝 Not submitted (17)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
@@ -129,6 +131,8 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md)
+- [NVIDIA — Security and Networking Research Student, Data Science and AI (JR2030858)](applications/nvidia-security-networking-research-student-ai.md)
+- [NVIDIA — Software Verification Student, Networking (JR2030035)](applications/nvidia-software-verification-student-networking.md)
 - [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md)
 - [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md)
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md)
@@ -203,6 +207,8 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Microsoft](applications/microsoft-data-science-intern-herzliya.md) | Data Science Intern (200062523) | 🚫 Dropped | gated | — | — |
 | [Mobileye](applications/mobileye-data-analysis-engineer-student.md) | Data Analysis Engineer - Student Position (REM) | 📝 Not submitted | 23 | — | — |
 | [NVIDIA](applications/nvidia-devops-student-jr2021263.md) | DevOps Student (JR2021263) | ❌ Rejected | — | — | — |
+| [NVIDIA](applications/nvidia-security-networking-research-student-ai.md) | Security and Networking Research Student, Data Science and AI (JR2030858) | 📝 Not submitted | 24 | — | — |
+| [NVIDIA](applications/nvidia-software-verification-student-networking.md) | Software Verification Student, Networking (JR2030035) | 📝 Not submitted | 21 | — | — |
 | [Personetics](applications/personetics-ai-automation-specialist-student.md) | AI & Automation Specialist Student | 🚫 Dropped | gated | — | — |
 | [Qualcomm](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) | FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan) | 📝 Not submitted | 22 | — | — |
 | [Qualcomm](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) | FY27 Intern - System Integration (Hod Hasharon) | 📝 Not submitted | 25 | — | — |
