@@ -66,7 +66,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [Mobileye](../applications/mobileye-os-architecture-student-haifa.md) | Operating System Architecture Student | submitted | 2026-08-09 |
 | [`Roy_Carmelli_CV_Linnovate.pdf`](Roy_Carmelli_CV_Linnovate.pdf) | [Linnovate](../applications/linnovate-ai-product-builder.md) | AI Product Builder | submitted | 2026-12-01 |
 | [`Roy_Carmelli_CV_Marvell.pdf`](Roy_Carmelli_CV_Marvell.pdf) | [Marvell](../applications/marvell-ai-infrastructure-engineer-intern.md) | AI Infrastructure Engineer Intern (CTO Office AI Research, 2604499) | rejected | 2026-10-01 |
-| [`Roy_Carmelli_CV_Marvell_AIEngineer.pdf`](Roy_Carmelli_CV_Marvell_AIEngineer.pdf) | [Marvell](../applications/marvell-ai-engineer-intern.md) | AI engineer intern (2605266) | not-submitted | - |
+| [`Roy_Carmelli_CV_Marvell_AIEngineer.pdf`](Roy_Carmelli_CV_Marvell_AIEngineer.pdf) | [Marvell](../applications/marvell-ai-engineer-intern.md) | AI engineer intern (2605266) | dropped | - |
 | [`Roy_Carmelli_CV_Marvell_AIResearch.pdf`](Roy_Carmelli_CV_Marvell_AIResearch.pdf) | [Marvell](../applications/marvell-ai-research-intern.md) | AI research intern (2605267) | rejected | 2026-12-01 |
 | [`Roy_Carmelli_CV_Marvell_Validation.pdf`](Roy_Carmelli_CV_Marvell_Validation.pdf) | [Marvell](../applications/marvell-system-chip-validation-intern.md) | System Chip Validation Intern (2604495) | rejected | 2026-10-12 |
 | [`Roy_Carmelli_CV_Millennium_AI.pdf`](Roy_Carmelli_CV_Millennium_AI.pdf) | [Millennium](../applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md) | 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173) | in-review | 2026-11-22 |

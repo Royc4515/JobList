@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**105 applications** — **2** Interview · **4** In review · **40** Submitted · **16** Not submitted · **38** Rejected · **5** Dropped
+**105 applications** — **2** Interview · **4** In review · **40** Submitted · **15** Not submitted · **38** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-23 11:08 | claude-thread | Marvell AI engineer intern 2605266: status dropped - Roy decided not to apply (Roy in chat, 23.12); nothing submitted, CV Marvell_AIEngineer kept in cvs/ | Open: none | Next: none for this role
 - 2026-12-22 21:45 | claude-thread | Marvell AI research intern 2605267: status rejected (Workday email "Marvell | AI research intern", 22.12 13:24). Marvell AI engineer intern 2605266: new role file from the Referally list Roy pasted ("רק Marvell"), full posting read on Workday (posted 21.12, same AI Research team and near-identical requirements as 2605267); CV variant Marvell_AIEngineer built from the 22.12 base, styled with cv_emphasis/Marvell_AIEngineer.json, one page, added to cvs/; status not-submitted | Open: "Machine Learning (in progress)" on the CV comes from Oct notes, not re-confirmed by Roy; PyTorch/TensorFlow is required and not on the CV; aramati@marvell.com never answered the 12.10 email | Next: Roy decides whether to apply on Workday; set submitted only on the Workday confirmation email
 - 2026-12-22 15:35 | claude-thread | Yakir Peretz (company unknown) student/junior app developer: new role file from his LinkedIn hiring post (Roy's screenshot, Roy wants to apply); cv_version base Roy_Carmelli_CV.pdf; status not-submitted; fit scores estimated from the post text only | Open: company, stack, location and scope not stated in the post; DM to Yakir and a post comment drafted, not sent | Next: once Roy confirms he sent the DM, set submitted with that date
 - 2026-12-21 13:32 | claude-thread | SoluGen AI: status submitted, applied 2026-12-21 - email with CV SoluGen_GenAI sent to Adir Oren at 13:29 from Roy's Gmail after Roy pressed Send (checked in Gmail sent) | Open: LinkedIn DM is Roy's to send; company still inferred | Next: follow up 2026-12-28 if no reply
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-21 13:10 | claude-thread | SoluGen AI (likely) Junior Generative AI Developer: new role from Adir Oren's LinkedIn post (Roy's screenshot, Roy wants to apply); CV variant SoluGen_GenAI built from the 2026-12-18 base (focus line only), added to cvs/ with cv_emphasis/SoluGen_GenAI.json; status not-submitted | Open: company is inferred from a search result (his LinkedIn headline), not from the post; email to Adir and LinkedIn DM drafted, waiting for Roy's approval | Next: once Roy approves and the email goes out, set submitted with the sent date; follow up 2026-12-28 if silent
 - 2026-12-20 02:17 | muse | Elad dropped at Roy's decision after preparation; nothing sent | Open: Alignerr Zara interview (Roy), Emerson DM (claude-thread) | Next: none for Elad
 - 2026-12-20 02:17 | muse | Elad prepared up to Roy's approval: TASC CV rebuilt from 2026-12-17 base, one page, draft email in application file | Open: Roy approval; recruiter email from posting; B.Sc./full-time gates | Next: send only on Roy's approval
-- 2026-12-20 02:06 | muse | Qualcomm Platform/DevOps posting (3100741) also closed; nothing submitted | Open: Alignerr Zara interview (Roy), Emerson DM draft (claude-thread) | Next: AI Practi / Elad / Amazon Annapurna per Roy choice
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -45,12 +45,11 @@ Full log: [`ACTIVITY.md`](ACTIVITY.md).
 Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROFILE.md)).
 
 1. **30** [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md) · role 7 · stack 9 · gates 9 · path 5 — Paid to keep building one of Roy's own GitHub projects with a terminal AI coding assistant and pick the better AI answers; code stays his; needs a substantial own project (Fit Check / Leet-for-Berger qualify); side income, not a replacement for a student role
-2. **28** [Marvell — AI engineer intern (2605266)](applications/marvell-ai-engineer-intern.md) · role 7 · stack 6 · gates 8 · path 7 — Same AI Research team and near-identical requirements as AI research intern 2605267, which Marvell rejected on 2026-12-22; PyTorch/TensorFlow is required and Roy has no project with it; RAG / agentic workflows / data pipelines are in the preferred list
-3. **28** [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md) · role 9 · stack 9 · gates 4 · path 6 — Junior full stack at a small AI company - Python backend, React, SQL/Postgres/Redis, Claude Code / Cursor; the CTO screens on how you think with AI, not years; gate is full time with immediate start
-4. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
-5. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
-6. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-7. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
+2. **28** [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md) · role 9 · stack 9 · gates 4 · path 6 — Junior full stack at a small AI company - Python backend, React, SQL/Postgres/Redis, Claude Code / Cursor; the CTO screens on how you think with AI, not years; gate is full time with immediate start
+3. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
+4. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
+5. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+6. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
 
 **Gated out (5)** - a hard gate failed; close or drop:
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
@@ -121,7 +120,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (16)
+### 📝 Not submitted (15)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
@@ -129,7 +128,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
-- [Marvell — AI engineer intern (2605266)](applications/marvell-ai-engineer-intern.md)
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md)
 - [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md)
 - [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md)
@@ -179,9 +177,10 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Texas Instruments — WiFi Software Development Intern (25007138)](applications/ti-wifi-software-development-intern.md)
 - [Upwind — Software Engineer Intern (Backend Engineer - Student Position)](applications/upwind-software-engineer-intern-backend.md)
 
-### 🚫 Dropped (5)
+### 🚫 Dropped (6)
 - [Amazon (Annapurna Labs) — Software Development Student, MLIL - Integration Validation](applications/amazon-sw-dev-student-mlil-integration-validation.md)
 - [Elad Software Systems — Junior AI Implementation & Enablement Specialist (1007786)](applications/elad-junior-ai-implementation-enablement.md)
+- [Marvell — AI engineer intern (2605266)](applications/marvell-ai-engineer-intern.md)
 - [Microsoft — Data Science Intern (200062523)](applications/microsoft-data-science-intern-herzliya.md)
 - [Personetics — AI & Automation Specialist Student](applications/personetics-ai-automation-specialist-student.md)
 - [Rafael — CS Student - AI-Based Application Development (13481)](applications/rafael-ai-applications-student.md)
@@ -200,7 +199,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Elad Software Systems](applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | 🚫 Dropped | 24 | — | — |
 | [Holosis](applications/holosis-health-data-collection.md) | Health Data Collection | 📝 Not submitted | — | — | — |
 | [IAI (Israel Aerospace Industries) - Elta](applications/iai-elta-software-student-cpp-embedded-ashdod.md) | Software Development Student - C++ RT Embedded (147020) | 📝 Not submitted | gated | — | — |
-| [Marvell](applications/marvell-ai-engineer-intern.md) | AI engineer intern (2605266) | 📝 Not submitted | 28 | — | — |
+| [Marvell](applications/marvell-ai-engineer-intern.md) | AI engineer intern (2605266) | 🚫 Dropped | 28 | — | — |
 | [Microsoft](applications/microsoft-data-science-intern-herzliya.md) | Data Science Intern (200062523) | 🚫 Dropped | gated | — | — |
 | [Mobileye](applications/mobileye-data-analysis-engineer-student.md) | Data Analysis Engineer - Student Position (REM) | 📝 Not submitted | 23 | — | — |
 | [NVIDIA](applications/nvidia-devops-student-jr2021263.md) | DevOps Student (JR2021263) | ❌ Rejected | — | — | — |

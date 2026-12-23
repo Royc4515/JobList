@@ -1,7 +1,7 @@
 ---
 company: Marvell
 role: AI engineer intern (2605266)
-status: not-submitted
+status: dropped
 applied:
 found: 2026-12-22
 source: Referally WhatsApp group (posted 21.12, Roy pasted it 22.12); also a SecretHunter alert 22.12
@@ -12,8 +12,8 @@ jd_link: https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Ti
 cv_version: Roy_Carmelli_CV_Marvell_AIEngineer.pdf
 contact: aramati@marvell.com (Marvell recruiter, via the Mesayaatech channel; no reply to Roy's 2026-10-12 email)
 follow_up:
-next_step: Roy decides whether to apply on Workday (CV ready); optional short email to aramati@marvell.com
-gmail: לא הוגש. המשרה האחות AI research intern נדחתה במייל Workday ב-22/12
+next_step:
+gmail: לא הוגש - רועי החליט לא להגיש (23/12)
 fit_role: 7
 fit_stack: 6
 fit_gates: 8
@@ -45,3 +45,4 @@ Python, prototyping, data pipelines, data processing, RAG, agentic AI, machine l
 ## Notes
 2026-12-22 - Roy pasted a Referally list and picked only this Marvell role ("רק Marvell"). Full posting read on Workday (posted 2026-12-21, req 2605266). Same AI Research team and near-identical requirements as AI research intern 2605267 (applications/marvell-ai-research-intern.md), which was rejected the same day by a Workday email.
 2026-12-22 - CV variant `Marvell_AIEngineer` built from the 2026-12-22 base (no days-per-week line): focus line on fast prototyping of AI tools, coursework line Python Data Processing (98) + Machine Learning (in progress), OpenNeuro regression project added; styled with `cv_emphasis/Marvell_AIEngineer.json`; one page, text checked. The "Machine Learning (in progress)" line comes from earlier tracker notes (Oct 2026) and was not re-confirmed with Roy. Not submitted; the submission is Roy's call.
+2026-12-23 - Dropped: Roy decided not to apply ("לא להגיש", Roy in chat). Same team rejected the sister role a day earlier and PyTorch/TensorFlow is a required gap. Nothing was submitted; the CV stays in cvs/.
