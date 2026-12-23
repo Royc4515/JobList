@@ -201,6 +201,12 @@ VARIANTS = {
     # PyTorch is not claimed anywhere because Roy has no PyTorch project.
     "NVIDIA_AISecurity": {"focus": "AI developer building LLM agents, RAG and MCP tools in Python, "
                                    "interested in AI security."},
+    # 2026-12-23: NVIDIA Software Verification Student, Networking (JR2030035, Yokneam). Python
+    # tooling and test automation for the switch OS; the systems course (sockets, threads) is the
+    # closest thing Roy has to networking, so it goes on the coursework line next to Data Structures.
+    "NVIDIA_Verification": {"focus": "Python developer building tools, APIs and test automation, "
+                                     "coding daily with Claude Code.",
+                            "courses": ["DS", "ASP"]},
 }
 
 

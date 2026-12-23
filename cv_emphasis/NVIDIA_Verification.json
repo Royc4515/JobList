@@ -1,0 +1,43 @@
+[
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "the posting's only named language (strong Python is the first stand-out item) and the role identity; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "test automation",
+  "level": "soft",
+  "why": "the role designs and maintains test automation; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Data Structures (93)",
+  "level": "strong",
+  "why": "the posting screens for strong coding and problem solving and nothing else concrete; the grade is the hardest proof; critique: a grade with its subject, one strong on the line"
+ },
+ {
+  "phrase": "MEG study",
+  "level": "soft",
+  "why": "kept from the General CV; critique: off-topic for verification, so soft only"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live system with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "code judge in 8 languages",
+  "level": "soft",
+  "why": "running and checking code automatically is the closest project to verification infrastructure; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list, Python first; critique: whole-line exception, soft only"
+ },
+ {
+  "phrase": "Tests, CI and Docker on my projects",
+  "level": "soft",
+  "why": "test tooling is the job; critique: soft, these are personal projects"
+ }
+]
