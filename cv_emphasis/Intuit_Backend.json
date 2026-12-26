@@ -1,0 +1,48 @@
+[
+ {
+  "phrase": "OOP in Java",
+  "level": "strong",
+  "why": "Java and object-oriented design are the two hard requirements; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "backend services and APIs",
+  "level": "soft",
+  "why": "back-end services are the job, REST APIs a nice-to-have; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "the posting asks for exposure to AI tools and concepts; critique: one word, soft"
+ },
+ {
+  "phrase": "OOP in Java (92)",
+  "level": "strong",
+  "why": "the hardest proof for the Java requirement; critique: a grade with its subject, one strong on the line"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live system with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "Java 17",
+  "level": "soft",
+  "why": "shows working Java code, not only a course; critique: next to the bold project link, so soft"
+ },
+ {
+  "phrase": "object-oriented design patterns",
+  "level": "soft",
+  "why": "'solid understanding of object-oriented design' is a requirement; critique: soft, same line as Java 17"
+ },
+ {
+  "phrase": "Python, Java, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB and C/C++",
+  "level": "soft",
+  "why": "stack keyword list with Java up front; critique: whole-line exception, soft only"
+ },
+ {
+  "phrase": "Tests, CI and Docker on my projects",
+  "level": "soft",
+  "why": "Docker and Git are nice-to-haves; critique: soft, these are personal projects"
+ }
+]

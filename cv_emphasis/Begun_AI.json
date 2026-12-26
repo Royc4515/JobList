@@ -1,0 +1,48 @@
+[
+ {
+  "phrase": "AI developer",
+  "level": "strong",
+  "why": "role identity for an AI-native developer panel; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "across several models",
+  "level": "soft",
+  "why": "the panel is about comparing models; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "shows reasoned practice with LLM output; critique: one word, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live AI assistant with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "agents and developer tools are the relevant profiles; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "open-source",
+  "level": "soft",
+  "why": "open source is a stated qualification; critique: Roy's own repo, soft and no wider claim"
+ },
+ {
+  "phrase": "any of 6 providers",
+  "level": "soft",
+  "why": "hands-on proof of working with many models; critique: same entry as open-source, soft, not side by side"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "agents are named in the posting; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "Hands-on with Claude Code, AI agents, MCP and LLM APIs (Claude, Gemini, OpenAI)",
+  "level": "soft",
+  "why": "the exact tools the panel asks about; critique: whole-line exception, soft only"
+ }
+]

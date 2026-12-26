@@ -1,0 +1,39 @@
+---
+company: Begun (formerly Ethos)
+role: AI Engineer, AI-native developer panel ($200/hr)
+status: not-submitted
+applied:
+found: 2026-12-26
+source: Roy in chat (Begun link from a LinkedIn post)
+location: Remote
+work_model: Remote
+scope: Freelance, no minimum hours
+jd_link: https://app.begun.com/opportunities/ai-engineer-200-hr
+cv_version: Roy_Carmelli_CV_Begun_AI.pdf
+contact:
+follow_up: 2026-12-27
+next_step: Submit the short form; then Roy may be invited to a 20-minute AI voice interview
+gmail: אין מיילים מ-Begun
+fit_role: 6
+fit_stack: 8
+fit_gates: 9
+fit_path: 3
+fit_note: Side income next to a student role, not instead of one; exactly Roy's daily AI-tool practice; open-source contributions are his own public repos; hours not guaranteed
+blurb: פאנל פרילנס מרחוק למפתחים שעובדים עם AI: ראיונות, סקרים וניסוי מודלים חדשים, בזמנים גמישים.
+---
+
+## Stack Required
+Writes software and uses AI models, agents and coding tools in own work; strong, well-reasoned opinions on models and tools; contributes to open-source projects.
+
+## Tech Gap
+Open source is Roy's own public repos (Aside, Leet-for-Berger, Arkanoid), not contributions to established projects. No professional experience yet.
+
+## Red Flags
+Paid hours are not guaranteed. The platform's expert terms include AI-interview recording, possible ID and face verification, and English law; they come up if Roy is selected, not on the application form.
+
+## Keywords Optimized
+AI developer, LLM agents, MCP servers, several models, 6 providers, open-source, Claude Code, LLM APIs.
+
+## Notes
+2026-12-26 - Roy asked for a tailored CV and to apply ("תכין קוח לכל ה4 ונגיש לכולן", Roy in chat). Posting and form read on app.begun.com: name, email, LinkedIn, CV PDF; no account, terms or boxes on the form.
+2026-12-26 - CV variant `Begun_AI` built from the 2026-12-22 base: AI-agents focus line, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/Begun_AI.json`, one page, text checked.

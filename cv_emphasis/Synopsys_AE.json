@@ -1,0 +1,48 @@
+[
+ {
+  "phrase": "Python developer",
+  "level": "strong",
+  "why": "Python scripting is the preferred skill Roy fully has; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "AI agents, automation and tests",
+  "level": "soft",
+  "why": "the team works on agentic verification flows; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Computer Architecture (C/Assembly)",
+  "level": "soft",
+  "why": "the closest coursework to digital design; critique: no grade to show, so soft"
+ },
+ {
+  "phrase": "Operating Systems (Linux, C; ongoing)",
+  "level": "soft",
+  "why": "basic Unix/Linux is a requirement; critique: in progress and said so, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live AI assistant with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "agentic solutions are named in the posting; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "code judge in 8 languages",
+  "level": "soft",
+  "why": "running and checking code automatically is the closest project to a verification flow; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list, Python first; critique: whole-line exception, soft only"
+ },
+ {
+  "phrase": "Tests, CI and Docker on my projects",
+  "level": "soft",
+  "why": "testing and debugging tools are preferred; critique: soft, these are personal projects"
+ }
+]

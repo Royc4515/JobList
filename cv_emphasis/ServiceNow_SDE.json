@@ -1,0 +1,43 @@
+[
+ {
+  "phrase": "Full-stack developer",
+  "level": "strong",
+  "why": "role identity, the posting is full-stack across the application stack; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "AI coding tools",
+  "level": "soft",
+  "why": "AI fluency is a minimum and a preferred requirement; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "the posting asks for judgment about AI output; critique: one word, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a shipped product with real users; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "LLM APIs and AI integration are preferred; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "React web and React Native apps on a Node.js and MongoDB backend",
+  "level": "soft",
+  "why": "the full-stack exposure the posting asks for in one phrase; critique: long, so soft only"
+ },
+ {
+  "phrase": "Python, TypeScript, JavaScript, React, Node.js, Supabase, MongoDB, Java and C/C++",
+  "level": "soft",
+  "why": "stack keyword list; critique: whole-line exception, soft only"
+ },
+ {
+  "phrase": "Tests, CI and Docker on my projects",
+  "level": "soft",
+  "why": "automated tests and CI/CD are in the duties; critique: soft, these are personal projects"
+ }
+]
