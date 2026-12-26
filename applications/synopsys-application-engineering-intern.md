@@ -39,3 +39,4 @@ Python, automation, tests, AI agents, Linux, C, Computer Architecture, code judg
 2026-12-26 - CV variant `Synopsys_AE` built from the 2026-12-22 base: Python/automation focus line, coursework Computer Architecture + Operating Systems, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/Synopsys_AE.json`, one page, text checked.
 2026-12-26 - Application page checked (synopsys.avature.net): applying needs a new profile, which is Roy's step; nothing submitted.
 2026-12-27 - Not submitted. Muse prompt covering all four roles handed to Roy.
+2026-12-27 - Handed to muse for submission at Roy's ask (Roy in chat); instructions in `submissions/2026-12-27-muse-handoff.md`, CV also in Roy's Drive.

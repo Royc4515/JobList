@@ -39,3 +39,4 @@ OOP in Java, Java 17, object-oriented design patterns, backend services, APIs, D
 2026-12-26 - CV variant `Intuit_Backend` built from the 2026-12-22 base: Java focus line, coursework OOP in Java (92) + Data Structures (93), Arkanoid (Java 17, public repo) in place of Sommelier Bot, Java second in the stack line; graduation year kept because the posting asks for one year remaining. Styled with `cv_emphasis/Intuit_Backend.json`, one page, text checked.
 2026-12-26 - Application form checked (intuit.avature.net): resume, personal info incl. home postal code, work experience, new password, talent community and text message consent, privacy box, then an EEO page. Account and privacy box are Roy's steps; nothing submitted.
 2026-12-27 - Not submitted. Muse prompt covering all four roles handed to Roy.
+2026-12-27 - Handed to muse for submission at Roy's ask (Roy in chat); instructions in `submissions/2026-12-27-muse-handoff.md`, CV also in Roy's Drive.
