@@ -1,8 +1,8 @@
 ---
 company: ServiceNow
 role: Associate Software Development Engineer Intern (JBR0002611)
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-27
 found: 2026-12-26
 source: Roy in chat (ServiceNow careers link); same role in a SecretHunter alert 25.12
 location: Tel Aviv
@@ -11,9 +11,9 @@ scope: Full-time for 9 months
 jd_link: https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/
 cv_version: Roy_Carmelli_CV_ServiceNow_SDE.pdf
 contact:
-follow_up: 2026-12-27
-next_step: Submit with Roy: upload the CV, true answers on graduation date and full-time availability; Muse prompt given to Roy 27.12
-gmail: רק התראת SecretHunter, אין אישור הגשה
+follow_up: 2027-01-10
+next_step: Wait for ServiceNow reply
+gmail: אין מייל אישור מ-ServiceNow נכון ל-27.12; הוגש עם דף אישור jobId=5985
 fit_role: 8
 fit_stack: 8
 fit_gates: 0
@@ -39,3 +39,4 @@ Full-stack developer, React, Node.js, Python, AI coding tools, LLM APIs, tests, 
 2026-12-26 - CV variant `ServiceNow_SDE` built from the 2026-12-22 base: full-stack focus line, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/ServiceNow_SDE.json`, one page, text checked.
 2026-12-27 - Not submitted. Muse prompt covering all four roles handed to Roy; second page of the form (personal info) was not seen, it opens only after the CV upload.
 2026-12-27 - Handed to muse for submission at Roy's ask (Roy in chat); instructions in `submissions/2026-12-27-muse-handoff.md`, CV also in Roy's Drive.
+2026-12-27 - Submitted by muse with Roy per handoff; confirmation page: "Thank you for applying / You have applied for Associate Software Development Engineer Intern", jobId=5985. No confirmation email in Gmail as of 2026-12-27 check.

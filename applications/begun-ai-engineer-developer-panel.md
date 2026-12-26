@@ -1,8 +1,8 @@
 ---
 company: Begun (formerly Ethos)
 role: AI Engineer, AI-native developer panel ($200/hr)
-status: not-submitted
-applied:
+status: submitted
+applied: 2026-12-27
 found: 2026-12-26
 source: Roy in chat (Begun link from a LinkedIn post)
 location: Remote
@@ -11,9 +11,9 @@ scope: Freelance, no minimum hours
 jd_link: https://app.begun.com/opportunities/ai-engineer-200-hr
 cv_version: Roy_Carmelli_CV_Begun_AI.pdf
 contact:
-follow_up: 2026-12-27
-next_step: Submit the short form with the CV (Muse with Roy, or claude-thread once Roy approves the file upload); then a 20-minute AI voice interview may follow
-gmail: אין מיילים מ-Begun
+follow_up: 2027-01-10
+next_step: Wait for Begun reply; a 20-minute AI voice interview may follow
+gmail: אין מייל אישור מ-Begun נכון ל-27.12; הוגש עם דף אישור
 fit_role: 6
 fit_stack: 8
 fit_gates: 9
@@ -39,3 +39,4 @@ AI developer, LLM agents, MCP servers, several models, 6 providers, open-source,
 2026-12-26 - CV variant `Begun_AI` built from the 2026-12-22 base: AI-agents focus line, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/Begun_AI.json`, one page, text checked.
 2026-12-27 - Submission started in the cloud browser and stopped at the CV upload, which waits for Roy's approval in the app; nothing was submitted (no confirmation page, no mail in Gmail).
 2026-12-27 - Handed to muse for submission at Roy's ask (Roy in chat); instructions in `submissions/2026-12-27-muse-handoff.md`, CV also in Roy's Drive.
+2026-12-27 - Submitted by muse with Roy per handoff; confirmation page shown. No confirmation email in Gmail as of 2026-12-27 check.
