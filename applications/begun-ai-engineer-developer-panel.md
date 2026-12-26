@@ -12,7 +12,7 @@ jd_link: https://app.begun.com/opportunities/ai-engineer-200-hr
 cv_version: Roy_Carmelli_CV_Begun_AI.pdf
 contact:
 follow_up: 2026-12-27
-next_step: Submit the short form; then Roy may be invited to a 20-minute AI voice interview
+next_step: Submit the short form with the CV (Muse with Roy, or claude-thread once Roy approves the file upload); then a 20-minute AI voice interview may follow
 gmail: אין מיילים מ-Begun
 fit_role: 6
 fit_stack: 8
@@ -37,3 +37,4 @@ AI developer, LLM agents, MCP servers, several models, 6 providers, open-source,
 ## Notes
 2026-12-26 - Roy asked for a tailored CV and to apply ("תכין קוח לכל ה4 ונגיש לכולן", Roy in chat). Posting and form read on app.begun.com: name, email, LinkedIn, CV PDF; no account, terms or boxes on the form.
 2026-12-26 - CV variant `Begun_AI` built from the 2026-12-22 base: AI-agents focus line, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/Begun_AI.json`, one page, text checked.
+2026-12-27 - Submission started in the cloud browser and stopped at the CV upload, which waits for Roy's approval in the app; nothing was submitted (no confirmation page, no mail in Gmail).

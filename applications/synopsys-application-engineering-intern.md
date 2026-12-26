@@ -12,7 +12,7 @@ jd_link: https://careers.synopsys.com/job/raanana/application-engineering-intern
 cv_version: Roy_Carmelli_CV_Synopsys_AE.pdf
 contact:
 follow_up: 2026-12-27
-next_step: Roy creates a Synopsys careers profile and the application is submitted
+next_step: Submit with Roy: he creates the Synopsys careers profile; Muse prompt given to Roy 27.12
 gmail: רק התראת LinkedIn, אין אישור הגשה
 fit_role: 3
 fit_stack: 4
@@ -38,3 +38,4 @@ Python, automation, tests, AI agents, Linux, C, Computer Architecture, code judg
 2026-12-26 - Roy asked for a tailored CV and to apply ("תכין קוח לכל ה4 ונגיש לכולן", Roy in chat). Posting read on careers.synopsys.com (posted 23.12). No Synopsys contact in the network map.
 2026-12-26 - CV variant `Synopsys_AE` built from the 2026-12-22 base: Python/automation focus line, coursework Computer Architecture + Operating Systems, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/Synopsys_AE.json`, one page, text checked.
 2026-12-26 - Application page checked (synopsys.avature.net): applying needs a new profile, which is Roy's step; nothing submitted.
+2026-12-27 - Not submitted. Muse prompt covering all four roles handed to Roy.

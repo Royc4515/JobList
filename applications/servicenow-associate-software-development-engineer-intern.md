@@ -12,7 +12,7 @@ jd_link: https://careers.servicenow.com/jobs/jbr0002611/associate-software-devel
 cv_version: Roy_Carmelli_CV_ServiceNow_SDE.pdf
 contact:
 follow_up: 2026-12-27
-next_step: Upload the CV on the ServiceNow form and submit; Roy answers any declaration or terms
+next_step: Submit with Roy: upload the CV, true answers on graduation date and full-time availability; Muse prompt given to Roy 27.12
 gmail: רק התראת SecretHunter, אין אישור הגשה
 fit_role: 8
 fit_stack: 8
@@ -37,3 +37,4 @@ Full-stack developer, React, Node.js, Python, AI coding tools, LLM APIs, tests, 
 ## Notes
 2026-12-26 - Roy asked for a tailored CV and to apply ("תכין קוח לכל ה4 ונגיש לכולן", Roy in chat). Posting read on careers.servicenow.com; Apply button is live. No ServiceNow contact in the network map.
 2026-12-26 - CV variant `ServiceNow_SDE` built from the 2026-12-22 base: full-stack focus line, no graduation year and no availability line. Roy asked to leave out a disqualifying detail that is not required ("אם יש דברים שפוסלים שלא חייב לכתוב - אל תציין", Roy in chat); a form that asks for the graduation date gets the true one, February 2028. Styled with `cv_emphasis/ServiceNow_SDE.json`, one page, text checked.
+2026-12-27 - Not submitted. Muse prompt covering all four roles handed to Roy; second page of the form (personal info) was not seen, it opens only after the CV upload.
