@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
 - 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
 - 2026-12-27 14:05 | claude-thread | next-interview: call screen reordered around the answers Roy rehearsed in the mock interview, numbers checked against the repos; his weekly hours are only on the private page | Open: one Aside example where another model won | Next: Roy takes the Begun call, then a debrief
 - 2026-12-27 13:40 | claude-thread | next-interview: third AI code bug (gemini-sommelier-bot 84c7137, fixed in 61a1668, dates one day early), story and cue card, asked by Roy | Open: how Roy noticed the bugs; his own three lines | Next: Roy takes the Begun call
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 13:35 | claude-thread | next-interview: the leet-for-berger bug explained in simple Hebrew (story) and a plainer cue card, asked by Roy | Open: how Roy noticed the bug; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:35 | claude-thread | next-interview call aid: cue card "When AI got my code wrong" (leet-for-berger 7a88055, signed-in Submit), asked by Roy in the mock interview; the chatbot card is kept beside it | Open: Roy's own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:32 | claude-thread | next-interview call aid: cue card "When AI got it wrong" (Nechita Raka chat, numbers from management/simulations), asked by Roy in the mock interview | Open: Roy's own three lines | Next: Roy takes the Begun call
-- 2026-12-27 13:10 | claude-thread | next-interview call aid: three more cue cards (workflow, testing a new model, a hard bug) after Roy asked in chat what was missing | Open: Roy's own three lines | Next: Roy fills them and takes the Begun call
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -241,11 +241,11 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [SoluGen AI (likely; Adir Oren is its CEO)](applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | 📤 Submitted | 34 | 2026-12-21 | 2026-12-28 |
 | [Emerson](applications/emerson-machine-learning-engineer-intern.md) | Machine Learning Engineer Intern (Holon, 26015700) | 🔎 In review | — | 2026-12-19 | — |
 | [Gentex Technologies Israel](applications/gentex-embedded-ai-software-student.md) | Embedded AI Software Student (Computer Vision & Edge AI) | 📤 Submitted | — | 2026-12-19 | — |
-| [Arm](applications/arm-gpu-software-engineering-intern-product-integration.md) | GPU Software Engineering Intern - Product Integration (Job ID 2026-17992) | 📤 Submitted | — | 2026-12-14 | — |
-| [Qualcomm](applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | 📤 Submitted | — | 2026-12-14 | — |
+| [Arm](applications/arm-gpu-software-engineering-intern-product-integration.md) | GPU Software Engineering Intern - Product Integration (Job ID 2026-17992) | 📤 Submitted | — | 2026-12-14 | 2026-12-28 |
+| [Qualcomm](applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | 📤 Submitted | — | 2026-12-14 | 2026-12-28 |
 | [Cover](applications/cover-junior-full-stack-developer.md) | Junior Full-Stack Developer | ❌ Rejected | — | 2026-12-13 | — |
-| [monday.com](applications/monday-associate-product-builder-monday-agents.md) | Associate Product Builder - monday agents | 📤 Submitted | — | 2026-12-13 | — |
-| [Wearable Devices](applications/wearable-devices-software-developer-student-1007.md) | Software Developer Student (Position #1007) | 📤 Submitted | — | 2026-12-13 | — |
+| [monday.com](applications/monday-associate-product-builder-monday-agents.md) | Associate Product Builder - monday agents | 📤 Submitted | — | 2026-12-13 | 2026-12-27 |
+| [Wearable Devices](applications/wearable-devices-software-developer-student-1007.md) | Software Developer Student (Position #1007) | 📤 Submitted | — | 2026-12-13 | 2026-12-27 |
 | [Amazon Web Services (AWS)](applications/aws-associate-solutions-architect-intern-2027.md) | Associate Solutions Architect Internship 2027 | 🔎 In review | 27 | 2026-12-01 | 2026-12-15 |
 | [Linnovate](applications/linnovate-ai-product-builder.md) | AI Product Builder | 📤 Submitted | 28 | 2026-12-01 | 2026-12-15 |
 | [Marvell](applications/marvell-ai-research-intern.md) | AI research intern (2605267) | ❌ Rejected | 29 | 2026-12-01 | 2026-12-15 |

@@ -20,6 +20,7 @@ fit_gates: 4
 fit_path: 5
 fit_note: Requires hands-on Java and Spring Boot, which Roy does not have; full-time in Be'er Sheva
 blurb:
+share: no
 ---
 
 ## Stack Required
@@ -37,3 +38,4 @@ Java, OOP, REST APIs, SQL, AI coding tools, code review.
 
 ## Notes
 2026-12-27 - Found from the roundup Roy sent; posting is live on the company's Comeet page (source: Comeet posting).
+2026-12-27 - Kept off the shared page, new key share: no (source: claude-thread).

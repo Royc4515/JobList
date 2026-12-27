@@ -17,6 +17,8 @@ republish to that same URL (pass it as `url`) so the shared link stays current.
 Each role can carry an optional `blurb:` frontmatter key (1-2 short Hebrew sentences: what
 the job/team does and the main tech, from the posting) shown under the role title. It is
 public: never put fit scores, contacts, Gmail notes, Roy's gaps or referral status in it.
+Two more optional keys: `public_company:` replaces `company:` on this page (use it when `company:`
+names a contact) and `share: no` keeps the role off the page.
 Roles with no answer after `STALE_DAYS` (50) move to a separate section.
 A second section, "עוד לא הוגשו - נמצאו בשבוע האחרון", lists roles Roy still has to
 apply to: `status: not-submitted`, `found:` within `RECENT_DAYS` (7) of the build

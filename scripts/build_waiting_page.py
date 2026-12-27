@@ -120,9 +120,19 @@ def prep_link(body):
     return ""
 
 
+def shared(app):
+    """`share: no` keeps a role off the page, e.g. a lead known only by a person's name."""
+    return str(app.get("share", "") or "").split("#", 1)[0].strip().lower() not in ("no", "false")
+
+
+def public_name(app):
+    """`public_company:` wins, because `company:` may name a contact and guests see this page."""
+    return clean_company(app.get("public_company", "") or app.get("company", ""))
+
+
 def to_entry(app, body, referred):
     contact = app.get("contact", "")
-    company = clean_company(app.get("company", ""))
+    company = public_name(app)
     return {
         "id": role_id(app),
         "company": company,
@@ -147,7 +157,7 @@ def collect(apps, leads, read_body):
     entries = (
         to_entry(app, read_body(app["_file"]), referred)
         for app in apps
-        if app.get("status") in WAITING_STATUSES
+        if app.get("status") in WAITING_STATUSES and shared(app)
     )
     return [e for e in entries if not e["posting_closed"]]
 
@@ -160,7 +170,7 @@ def to_todo_entry(app):
     verdict = str(app.get("verdict", "") or "").strip()
     return {
         "id": role_id(app),
-        "company": clean_company(app.get("company", "")),
+        "company": public_name(app),
         "role": app.get("role", "").strip(),
         "location": app.get("location", "").strip(),
         "blurb": app.get("blurb", "").strip(),
@@ -185,7 +195,7 @@ def collect_todo(apps, read_body, today):
     oldest = today - timedelta(days=RECENT_DAYS)
     out = []
     for app in apps:
-        if app.get("status") != "not-submitted":
+        if app.get("status") != "not-submitted" or not shared(app):
             continue
         found = iso_or_empty(app.get("found"))
         if not found or not (oldest <= date.fromisoformat(found) <= today):

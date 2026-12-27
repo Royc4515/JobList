@@ -398,6 +398,13 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
 .q-empty { margin: 0; padding: 28px 22px; text-align: center; color: var(--muted); }
 .q-more { text-align: center; font-size: .92rem; color: var(--muted); margin: 0; }
 .q-more a { color: var(--accent); text-decoration: none; font-weight: 600; }
+/* Application drafts (cover paragraph, messages, notes): editors only, read from private/<role id>.drafts */
+.draft-box { display: grid; gap: 10px; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); }
+.draft-box h4 { margin: 0; font-size: .95rem; }
+.draft { display: grid; gap: 6px; }
+.draft-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: .9rem; }
+.draft-to { color: var(--muted); font-size: .85rem; direction: ltr; }
+.draft-text { white-space: pre-wrap; font-size: .9rem; line-height: 1.55; padding: 10px 12px; border-radius: 8px; background: var(--surface); overflow-wrap: anywhere; }
 @media (max-width: 600px) {
   .qrow { padding: 14px 16px; }
   .seg button { font-size: .98rem; padding: 0 10px; }
@@ -792,6 +799,28 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     "side": { label: "הכנסה צדדית", cls: "" }
   };
   // Why apply, the pay estimate, the posting button and the CV slot under each role to apply to.
+  // Drafts Roy copies into a form or a message: editors only, never part of the page source.
+  function draftsBox(r) {
+    var list = isEditor ? (privDrafts[r.id] || []) : [];
+    if (!list.length) return null;
+    return el("div", { cls: "draft-box" }, [el("h4", { text: "חומרי הגשה (רק לי)" })].concat(list.map(function (dft) {
+      var pre = el("div", { cls: "draft-text", dir: "auto", text: dft.text });
+      var copy = el("button", { type: "button", cls: "btn small line", text: "העתקה" });
+      copy.addEventListener("click", async function () {
+        try { await navigator.clipboard.writeText(dft.text); toast("הועתק"); }
+        catch (e) {
+          // Clipboard can be blocked inside the artifact frame: select the text for a manual copy.
+          var range = document.createRange(); range.selectNodeContents(pre);
+          var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+          toast("הטקסט מסומן, אפשר להעתיק ידנית");
+        }
+      });
+      return el("div", { cls: "draft" }, [
+        el("div", { cls: "draft-head" }, [el("b", { text: dft.label || "טיוטה" }), dft.to ? el("span", { cls: "draft-to", text: "אל: " + dft.to }) : null, copy]),
+        pre
+      ]);
+    })));
+  }
   function todoExtra(r) {
     var url = r.link && /^https?:\/\/\S+$/.test(r.link) ? r.link : "";
     var go = url ? el("a", { cls: "btn small", href: url, target: "_blank", rel: "noopener", text: "למשרה ולהגשה" }) : null;
@@ -800,7 +829,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     return el("div", { cls: "q-extra" }, [
       r.pitch ? el("p", { cls: "q-pitch", text: r.pitch }) : null,
       r.salary ? el("p", { cls: "q-salary", text: "שכר משוער: " + r.salary }) : null,
-      actions
+      actions,
+      draftsBox(r)
     ]);
   }
   function daysText(d) { return d === 0 ? "היום" : d === 1 ? "אתמול" : "לפני " + d + " ימים"; }
@@ -809,6 +839,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
   var progress = {};     // progress/<role id> = {status, note, date}, written from this page by Roy
   var advice = {};       // advice/<company_key> = {who, how}: private, readable by editors only
   var privLinks = {};    // private/<role id> = {links: [{label, url}]}: stage links (home assignment, invite), editors only
+  var privDrafts = {};   // private/<role id>.drafts = [{label, to, text}]: cover paragraph, messages and notes for Roy, editors only
   var privIv = {};       // private/<role id>.interview = {when, with, format, where}: the scheduled interview, editors only
   var privateCol = null;
   var isEditor = false;
@@ -937,7 +968,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     save.addEventListener("click", async function () {
       var data = { when: when.value, with: who.value.trim(), format: fmt.value, where: where.value.trim() };
       try {
-        await privateCol.doc(r.id).set({ links: privLinks[r.id] || [], interview: data });
+        await privateCol.doc(r.id).set({ links: privLinks[r.id] || [], interview: data, drafts: privDrafts[r.id] || [] });
         if (progressCol && r.stage.rank > 1 && r.status !== "rejected") {
           await progressCol.doc(r.id).set({ status: "interview", note: r.note || "", date: isoToday(), company: r.company, role: r.role });
         }
@@ -954,7 +985,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
       var u = url.value.trim();
       if (!/^https:\/\/\S+$/.test(u)) { toast("צריך כתובת שמתחילה ב-https://"); return; }
       var next = (privLinks[r.id] || []).concat([{ label: label.value.trim().slice(0, 60) || "קישור", url: u }]).slice(-8);
-      try { await privateCol.doc(r.id).set(Object.assign({ links: next }, privIv[r.id] ? { interview: privIv[r.id] } : {})); toast("הקישור נשמר"); }
+      try { await privateCol.doc(r.id).set(Object.assign({ links: next, drafts: privDrafts[r.id] || [] }, privIv[r.id] ? { interview: privIv[r.id] } : {})); toast("הקישור נשמר"); }
       catch (e) { toast("הקישור לא נשמר. נסו שוב"); }
     });
     return el("div", { cls: "prog" }, [el("span", { cls: "prog-label", text: "קישור לשלב: מבחן בית, זימון לראיון וכו׳ (רק לי)" }), label, url, add]);
@@ -990,6 +1021,7 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
         cvSlot(r)
       ]),
       interviewCard(r),
+      draftsBox(r),
       stageLinks(r),
       talkBoxNode,
       isEditor && progressCol ? progressForm(r) : null,
@@ -1102,7 +1134,8 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
     if (currentTab === "done") refreshAdvice();
   }
   // Re-render the applied list in place (after shared progress / advice / contacts change).
-  function refreshAdvice() { if (currentTab === "done") showTab("done"); }
+  // Both tabs re-render: the to-apply rows also carry editor-only drafts.
+  function refreshAdvice() { showTab(currentTab); }
 
   var cvs = {};
   var downloads = null;
@@ -1258,6 +1291,14 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
           };
         });
         privIv = iv;
+        var dr = {};
+        snap.docs.forEach(function (d) {
+          var v = d.data();
+          if (v && Array.isArray(v.drafts)) dr[d.id] = v.drafts.filter(function (x) { return x && typeof x.text === "string"; }).map(function (x) {
+            return { label: typeof x.label === "string" ? x.label.slice(0, 80) : "", to: typeof x.to === "string" ? x.to.slice(0, 120) : "", text: x.text.slice(0, 2000) };
+          });
+        });
+        privDrafts = dr;
         refreshAdvice();
       }, function () { privateCol = null; privLinks = {}; });
       refreshAdvice();
@@ -1267,4 +1308,3 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible, .talk input:focus-visi
   initShared().catch(hideTalk);
 })();
 </script>
-

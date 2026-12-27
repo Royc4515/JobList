@@ -20,6 +20,7 @@ fit_gates: 6
 fit_path: 6
 fit_note: Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
 blurb:
+share: no
 ---
 
 ## Stack Required
@@ -39,3 +40,4 @@ Full-stack development, building apps from scratch, personal projects, AI toolin
 2026-12-22 - Roy sent a screenshot of Yakir Peretz's LinkedIn hiring post (about 4 hours old at 15:25): looking for a CS student or junior with "ראש גדול" and good dev skills to help build a new app from scratch; CVs by private message (source: Roy in chat).
 2026-12-22 - Company not named in the post; filed under the poster's name, no company guessed. Fit scores are estimates from the post text only (source: claude-thread).
 2026-12-22 - DM to Yakir (base CV + portfolio link) and a comment on the post drafted for Roy; nothing sent yet. Set submitted only once Roy confirms he sent the DM (source: claude-thread).
+2026-12-27 - Kept off the shared page, new key share: no (source: claude-thread).

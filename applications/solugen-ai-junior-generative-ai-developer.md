@@ -23,6 +23,7 @@ blurb: מפתח/ת GenAI ג'וניור במרכז, גם בחצי משרה: סו�
 verdict: strong
 pitch: משרה שבנויה בדיוק על מה שרועי כבר בונה לבד: סוכנים, RAG ואוטומציות עם LLM, פתוחה לסטודנטים ובחצי משרה.
 salary_est:
+public_company: SoluGen AI (כנראה)
 ---
 
 ## Stack Required
@@ -45,3 +46,4 @@ GenAI developer, AI agents, agentic AI, RAG, LLM automations, MCP, Claude / Gemi
 2026-12-21 - Company research: RocketReach lists Adir Oren as CEO of SoluGen AI since October 2025 (before: KPMG Israel SAP practice lead, gigaroo, BICS, IBM, SAP). SoluGen AI (Ramat Gan, founded 2023, 11-50 people per Crunchbase) builds enterprise GenAI: CoreGen (organizational chatbot with cited answers, document extraction, decision support), InsurGen (claims, underwriting) and OpsGen (procurement, finance, HR), integrated with ERPs and legacy systems; customers on its site include Clal, Harel, Phoenix, IAI, Cinema City and the Ministry of Education. The post itself still does not name the company and the "cr" banner logo is unexplained, so this is likely but not confirmed (source: solugen.ai, RocketReach, Crunchbase, IVC).
 2026-12-21 - Roy: no days-per-week line in the CV or the email. CV SoluGen_GenAI rebuilt without the availability line (new tailor_cv.py option no_availability), same file name, not sent before; email and DM rewritten (source: Roy in chat).
 2026-12-21 - Applied: email with the SoluGen_GenAI CV sent to Adir Oren from Roy's Gmail at 13:29 after Roy pressed Send (source: Gmail sent mail, subject "Junior Generative AI Developer - רועי כרמלי"). LinkedIn DM is Roy's to send.
+2026-12-27 - Shared page shows the company without the contact name, new key public_company (source: claude-thread).
