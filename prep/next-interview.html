@@ -1,5 +1,5 @@
 <title>הראיון הבא</title>
-<meta name="claude:search" content="Interview prep sheet, one page in Hebrew with English talking points: a timeline of the call, a 30-second pitch, project stories, likely questions, what to ask, a checklist and practice prompts to copy. It holds the next interview and is replaced each time.">
+<meta name="claude:search" content="Interview prep sheet, one page in Hebrew with English talking points: a timeline of the call, a 30-second pitch, project stories, likely questions, what to ask, a checklist practice prompts to copy, and a full-screen call aid with a timer and big cue cards by topic. It holds the next interview and is replaced each time.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
@@ -64,6 +64,28 @@ button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 .foot{color:var(--muted);font-size:14px}
 a{color:var(--brick)}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.count{border-inline-start:0;border-top:3px solid var(--brick);padding:10px 0 0}.run{flex-direction:column;height:auto}.seg{flex:none!important;flex-direction:row;align-items:baseline;gap:10px;border-top:0;border-inline-start:6px solid var(--ink)}.seg.key{border-inline-start-color:var(--brick)}}
+/* live screen: a glance aid during the call, one topic at a time, big type */
+.golive{font-size:20px;min-height:60px;padding:14px 26px;background:var(--brick);color:light-dark(#fff,#171513);margin-top:18px}
+#live{position:fixed;inset:0;z-index:9;background:var(--bg);overflow-y:auto;direction:ltr;text-align:left;padding:max(12px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+.lin{max-width:1100px;margin:0 auto}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.bar output{font:700 26px Rubik,sans-serif;font-variant-numeric:tabular-nums}
+.bar output.late{color:var(--brick)}
+.bar div{display:flex;gap:8px}
+.cue{background:var(--panel);border:2px solid var(--brick);border-radius:12px;padding:14px 18px;min-height:290px;position:sticky;top:0}
+.cue h2{font-size:22px;color:var(--brick);margin:0 0 8px}
+.cue p{font:500 clamp(20px,3.2vw,28px)/1.3 Rubik,Assistant,sans-serif;margin:0;padding:7px 0;border-top:1px solid var(--rule)}
+.cue h2+p{border-top:0}
+.cue .own{color:var(--brick)}
+.tops{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:12px 0}
+.tops button{background:var(--panel);color:var(--ink);border:1px solid var(--rule);min-height:54px;white-space:normal;font-size:16px;text-align:left}
+.tops button.seen{color:var(--muted)}
+.tops button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tops button.help{border-color:var(--brick);color:var(--brick)}
+.tops button.help[aria-pressed=true]{background:var(--brick);color:var(--bg)}
+.end{color:var(--muted);font-size:16px}
+.mine label{display:block;margin-top:10px;font-weight:700}
+.mine input{width:100%;font:17px Assistant,sans-serif;padding:11px;min-height:46px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:4px}
 </style>
 
 <div class="band"><div class="wrap">
@@ -74,8 +96,11 @@ a{color:var(--brick)}
     </div>
     <div class="count"><div class="big" id="cd">—</div><small id="cdl"></small></div>
   </div>
+  <button class="golive" id="golive" hidden>להתחיל שיחה</button>
   <div class="run" id="run"></div>
 </div></div>
+
+<div class="band" id="mineband" style="padding-top:0" hidden><div class="wrap"><section class="card hot mine"><h2>להשלים לפני השיחה</h2><p class="meta">כמה מילים בכל שורה. הן יופיעו במסך השיחה, ונשמרות רק במכשיר הזה.</p><div id="mine" dir="ltr" style="text-align:left"></div></section></div></div>
 
 <div class="band" style="padding-top:0"><div class="wrap"><section class="card hot"><h2>הלינקים שלי</h2><div class="links" id="mylinks"></div></section></div></div>
 
@@ -96,6 +121,13 @@ a{color:var(--brick)}
 
 <div class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></div>
 
+<div id="live" lang="en" role="dialog" aria-label="Call screen" hidden><div class="lin">
+  <div class="bar"><output id="clock">0:00</output><div><button id="reset">Restart timer</button><button id="exit">Close</button></div></div>
+  <div class="cue" id="cue" aria-live="polite"></div>
+  <div class="tops" id="tops"></div>
+  <p class="end" id="before"></p>
+</div></div>
+
 <script>
 {
 document.documentElement.dir = "rtl"; document.documentElement.lang = "he";
@@ -110,6 +142,31 @@ const I = {
   format: "שיחה קולית באנגלית, בלי וידאו",
   with: "סוכן קולי (AI)",
   kit: "https://github.com/Royc4515/JobList/tree/main/prep/begun-ai-developer-panel",
+  // why: short cues, not scripts - Roy has to answer in his own words
+  live: {
+    minutes: 15,
+    mine: [
+      {id:"weak", label:"My tool got it wrong when..."},
+      {id:"swap", label:"Another model was better when..."},
+      {id:"hours", label:"Hours a week I can give"}
+    ],
+    topics: [
+      {t:"Who are you?", c:["3rd year, CS + Neuroscience, Bar-Ilan","Build with AI daily, mostly Claude Code","Shipped: student site, wardrobe app, Chrome extension","Pick a model per task: quality, cost, failure"]},
+      {t:"Tools I use", c:["Claude Code: main, every day","Also: Antigravity, Gemini, local models","Agents: job tracker, several agents, one repo","Example: what I built this week"]},
+      {t:"Which model for what", c:["Fit Check, tagging clothes from photos","Haiku vs Sonnet on my own photos","Same accuracy. 0.1 vs 1.7 cents, about 15x","Haiku tags. Sonnet picks the outfit","Lesson: test on your own data"]},
+      {t:"Weak spots", mine:"weak", c:["What I asked","What it did","How I noticed","What I do now"]},
+      {t:"Compare / switch", mine:"swap", c:["Aside: 6 providers, same page","Same task, what was different","Gemini Flash: finds garments in photos","Open model on Groq: site chat, free"]},
+      {t:"Something failed", c:["Free Gemini: 503 on my first real photos","Weak fallback marked garments wrong","Every step after it broke","Now: paid first, monthly cap","Lesson: a fallback must be good enough"]},
+      {t:"Checking AI output", c:["Student chat: 50 simulated questions","Invented facts: 11, then 7 after fixes","Not solved. Still measuring","Log of every AI call: 15 of 144 failed silently","PNG name, JPEG file. Read the bytes"]},
+      {t:"Agents and MCP", c:["Built an MCP server for Fit Check, 20 tools","Claude runs my wardrobe through it","Telegram bot: 4-model fallback chain","It asks me before it writes anything"]},
+      {t:"Cost and privacy", c:["Cost caps in code, per provider","AI mentor reads users' code","Skipped Gemini free tier: training terms","gpt-oss-120b, stores nothing they wrote"]},
+      {t:"Open source", c:["My own public projects, MIT","Aside, Leet-for-Berger, Nechita Raka","Not a contributor to big projects yet"]},
+      {t:"What I want", mine:"hours", c:["Testing new models, interviews, coding evals","Also: neuroscience, native Hebrew + English","Remote, flexible hours"]},
+      {t:"My questions", c:["First paid task: what, and when?","Real hours per week on this panel?","Which tools are allowed during the work?","What happens after this call?"]},
+      {t:"I'm stuck", help:true, c:["\"Good question. Let me think of a real example.\"","\"Could you say that again?\"","\"I haven't done that in production. The closest is...\"","\"Can I go back and add something?\""]}
+    ],
+    before: ["Said a real case for every opinion?","Mentioned: Python, TypeScript, React, Node, Supabase","Mentioned: neuroscience, Hebrew","Asked at least one question"]
+  },
   run: [
     {min:2, t:"מי אתה", s:"הפתיח, 30 שניות"},
     {min:5, t:"איך אתה עובד עם AI", s:"אילו כלים, כמה, למה", key:true},
@@ -234,6 +291,29 @@ $("prompts").addEventListener("click", async e => {
   try { await navigator.clipboard.writeText(I.prompts[b.dataset.i].text); $("copied").textContent = "הועתק. הדבק ב-Claude או ב-Gemini."; }
   catch(err) { $("copied").textContent = I.prompts[b.dataset.i].text; }
 });
+// Live screen: shown only when the interview has a `live` block
+if (I.live) {
+  const L = I.live, mk = "live-" + I.id;
+  let mine = {}, start = 0, cur = 0;
+  try { mine = JSON.parse(localStorage.getItem(mk) || "{}"); } catch(e) {}
+  $("golive").hidden = $("mineband").hidden = false;
+  $("mine").innerHTML = L.mine.map(m => `<label for="m-${m.id}">${esc(m.label)}</label><input id="m-${m.id}" data-m="${m.id}" maxlength="140" autocomplete="off" value="${esc(mine[m.id] || "")}">`).join("");
+  $("mine").addEventListener("input", e => { mine[e.target.dataset.m] = e.target.value; try { localStorage.setItem(mk, JSON.stringify(mine)); } catch(err) {} });
+  $("tops").innerHTML = L.topics.map((t,i) => `<button data-i="${i}" aria-pressed="false" class="${t.help ? "help" : ""}">${esc(t.t)}</button>`).join("");
+  $("before").textContent = "Before you hang up: " + L.before.join(" · ");
+  const show = i => {
+    cur = i; const t = L.topics[i], own = t.mine && mine[t.mine];
+    $("cue").innerHTML = `<h2>${esc(t.t)}</h2>` + (own ? `<p class="own">${esc(own)}</p>` : "") + t.c.map(c => `<p>${esc(c)}</p>`).join("");
+    [...$("tops").children].forEach((b,k) => { b.setAttribute("aria-pressed", k === i); if (k === i) b.classList.add("seen"); });
+  };
+  const clock = () => { if (!start) return; const s = Math.floor((Date.now() - start) / 1000); $("clock").textContent = Math.floor(s/60) + ":" + String(s%60).padStart(2,"0") + " / " + L.minutes + ":00"; $("clock").className = s > L.minutes*60 ? "late" : ""; };
+  const open = on => { $("live").hidden = !on; document.body.style.overflow = on ? "hidden" : ""; if (on) { if (!start) start = Date.now(); show(cur); clock(); } };
+  $("tops").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { show(+b.dataset.i); $("live").scrollTop = 0; } });
+  $("golive").addEventListener("click", () => open(true));
+  $("exit").addEventListener("click", () => open(false));
+  $("reset").addEventListener("click", () => { start = Date.now(); clock(); });
+  setInterval(clock, 1000);
+}
 $("foot").innerHTML = `הערכה המלאה: <a href="${esc(I.kit)}">prep בגיטהאב</a>. הדף מתעדכן לפני כל ראיון.`;
 }
 </script>
