@@ -27,3 +27,4 @@ edit its DATA block for each upcoming interview.
 - `mypas-ai-developer/` - AI-run online interview (hirelens), coach prompt.
 - `aiweon-ai-builder/` - interview 1 (Thu 2026-12-10 11:00, ~20 min, Zoom, Roy Halamish - CEO): notes,
   research prompt, coach.
+- `begun-ai-developer-panel/` - AI voice interview (15 min, any time, no deadline): coach prompts and sources.

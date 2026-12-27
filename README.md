@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**114 applications** — **2** Interview · **4** In review · **44** Submitted · **20** Not submitted · **38** Rejected · **6** Dropped
+**114 applications** — **3** Interview · **4** In review · **43** Submitted · **20** Not submitted · **38** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-27 12:55 | claude-thread | Begun: status interview after the 27.12 01:16 mail (15-minute AI voice interview, any time); prep/begun-ai-developer-panel/ added; next-interview page now shows Begun and supports interviews with no fixed time (`anytime`) | Open: Roy still picks his own examples of tool weaknesses and weekly hours; muse's 00:17 claim was over 6 hours old, so the Begun file was edited | Next: Roy takes the call, then a debrief file
 - 2026-12-27 10:56 | claude-thread | Thinkz (Spora) and Palo Alto Networks (Koi) prepared for submission at Roy's ask (Roy in chat, 27.12 10:48): CVs Spora_FullStack and PaloAlto_Koi in cvs/ (one page, text checked), tailor_cv.py option keep_teaching, handoff to muse in submissions/2026-12-27-muse-handoff-thinkz-koi.md with the full Thinkz email | Open: both not-submitted; Roy has to read the Thinkz email and its bug story before it goes out; LinkedIn was not opened, so the Koi form is unknown | Next: muse sends the Thinkz email after Roy's go and applies to Koi on LinkedIn, then updates both files only on proof
 - 2026-12-27 10:55 | claude-thread | Added three not-submitted roles from a LinkedIn roundup Roy sent: Thinkz (Spora) Junior Full-Stack, Palo Alto Networks (Koi) Customer Engineer contractor, Morphisec Junior Backend | Open: Mobileye's three student roles from the roundup were not on its careers page (only a NOC student role with nights and weekends); Othello's analyst role not found; LinkedIn itself was not read | Next: Roy picks which to apply to, then tailor CVs
 - 2026-12-27 04:36 | claude-thread | Gmail check for the four 27.12 roles: ServiceNow confirmation mail arrived 27.12 01:11 (noreply@careers.servicenow.com, application received); Begun mail 27.12 01:16 (team@begun.expert): next step is a 15-minute conversation with its AI voice agent, no deadline stated; nothing from Intuit or Synopsys. Statuses in the repo already match. Dashboard rebuilt | Open: skipped the four role files because muse's claim (00:17) is under 6 hours old, so gmail/next_step in the Begun and ServiceNow files still say no mail; Begun voice conversation and the Intuit and Synopsys accounts are Roy's steps | Next: muse, or claude-thread once the claim ends, copies the two mails into those files; muse finishes Intuit and Synopsys with Roy
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 00:13 | claude-thread | Handoff to muse at Roy's ask (Roy in chat, 27.12 00:09): submit Begun, Intuit, ServiceNow, Synopsys by submissions/2026-12-27-muse-handoff.md; the four CV PDFs are also in Roy's Drive, folder "הגשות 27.12.2026 - Intuit, Synopsys, ServiceNow, Begun" inside "קורות חיים- Resume , CV" | Open: all four not-submitted; accounts, terms and declarations are Roy's steps | Next: muse submits with Roy once Roy starts it; claude-thread submits nothing meanwhile
 - 2026-12-27 00:10 | claude-thread | Intuit, Synopsys, ServiceNow, Begun: nothing submitted; Begun stopped at the CV upload, which waits for Roy's approval (no confirmation page or mail) | Open: accounts at Intuit and Synopsys, terms and declarations are Roy's steps | Next: Muse submits all four with Roy from the prompt he was given, or claude-thread continues when Roy is there to approve the upload; check Gmail for a confirmation first so no role is sent twice
 - 2026-12-26 22:55 | claude-thread | Four new role files, each with a tailored CV built from the 22.12 base (Roy in chat, 26.12: "תכין קוח לכל ה4 ונגיש לכולן"): Intuit BackEnd intern 25630 (Intuit_Backend), Synopsys Application Engineering intern 20208 (Synopsys_AE), ServiceNow Associate SDE intern JBR0002611 (ServiceNow_SDE), Begun AI developer panel (Begun_AI); one page each, text checked. tailor_cv.py: new options no_grad_year, java_project, stack, optional variant names, and no_availability now works with the 22.12 base | Open: all four not-submitted; Intuit and Synopsys need a new account that Roy opens; ServiceNow gates do not match (graduation July 2028 or later, full-time 9 months). Roy: leave out disqualifying details that are not required, but a required field gets the true date, February 2028 | Next: claude-thread submits what needs no account, the rest with Roy; set submitted only on a confirmation page or mail
-- 2026-12-23 11:45 | muse | NVIDIA: both roles submitted on Workday at Roy's instruction - Security and Networking Research Student, Data Science and AI (JR2030858, Tel Aviv, CV NVIDIA_AISecurity) and Software Verification Student, Networking (JR2030035, Yokneam, CV NVIDIA_Verification); confirmation pages shown and confirmation emails from NVIDIA HR <nvidia@myworkday.com> 23.12 11:41 and 11:43 checked in Gmail; DPU BMC untouched | Open: dashboard not rebuilt - Muse GitHub connector is text-only with no local clone, so scripts/build_dashboard.py was not run and README/cvs README may be stale until next rebuild | Next: wait for NVIDIA replies; follow up 2027-01-06 if silent; next agent with a clone runs build_dashboard.py
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -73,8 +73,9 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 ## Pipeline
 
-### 💬 Interview (2)
+### 💬 Interview (3)
 - [AiweOn — AI Builder (AI agents and automations for businesses)](applications/aiweon-ai-builder.md)
+- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [MyPAS — AI Developer (junior, AI agents and automations)](applications/mypas-ai-developer.md)
 
 ### 🔎 In review (4)
@@ -83,7 +84,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Google — Part-Time Software Engineering BS/MS Intern, 2027](applications/google-part-time-swe-intern-2027.md)
 - [Millennium — 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)](applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md)
 
-### 📤 Submitted (44)
+### 📤 Submitted (43)
 - [AI6Labs (Wearable Devices) — AI Engineer Student](applications/ai6labs-ai-engineer-student.md)
 - [Alignerr — Software Engineer (AI Training) - freelance](applications/alignerr-software-engineer-ai-training.md)
 - [Altera — Engineering Compute Student (R03491)](applications/altera-engineering-compute-student.md)
@@ -91,7 +92,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Apple — SW Engineering Student (Herzliya)](applications/apple-sw-engineering-student-herzliya.md)
 - [Apple — SW Engineering Student](applications/apple-sw-engineering-student-jerusalem.md)
 - [Arm — GPU Software Engineering Intern - Product Integration (Job ID 2026-17992)](applications/arm-gpu-software-engineering-intern-product-integration.md)
-- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [ChargeAfter — Fullstack Engineer Intern](applications/chargeafter-fullstack-engineer-intern.md)
 - [Claroty — Software Engineer - Student Position](applications/claroty-software-engineer-student.md)
 - [Copyscape — Student Position - Algorithms & AI Developer](applications/copyscape-algorithms-ai-developer-student.md)
@@ -234,7 +234,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Synopsys](applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | 📝 Not submitted | 12 | — | 2026-12-27 |
 | [Thinkz (Spora)](applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | 📝 Not submitted | 28 | — | — |
 | [Unknown (hiring post by Yakir Peretz)](applications/yakir-peretz-student-app-developer.md) | CS student / junior developer - new app from scratch | 📝 Not submitted | 25 | — | — |
-| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 📤 Submitted | 26 | 2026-12-27 | 2027-01-10 |
+| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 💬 Interview | 26 | 2026-12-27 | 2027-01-10 |
 | [ServiceNow](applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | 📤 Submitted | gated | 2026-12-27 | 2027-01-10 |
 | [NVIDIA](applications/nvidia-security-networking-research-student-ai.md) | Security and Networking Research Student, Data Science and AI (JR2030858) | 📤 Submitted | 24 | 2026-12-23 | 2027-01-06 |
 | [NVIDIA](applications/nvidia-software-verification-student-networking.md) | Software Verification Student, Networking (JR2030035) | 📤 Submitted | 21 | 2026-12-23 | 2027-01-06 |

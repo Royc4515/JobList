@@ -1,4 +1,5 @@
 <title>הראיון הבא</title>
+<meta name="claude:search" content="Interview prep sheet, one page in Hebrew with English talking points: a timeline of the call, a 30-second pitch, project stories, likely questions, what to ask, a checklist and practice prompts to copy. It holds the next interview and is replaced each time.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
@@ -100,71 +101,73 @@ a{color:var(--brick)}
 document.documentElement.dir = "rtl"; document.documentElement.lang = "he";
 // ===== DATA: the next interview. Replace this block for each new interview. =====
 const I = {
-  id: "aiweon-1",
-  company: "AiweOn",
-  role: "בונה סוכני AI ואוטומציות",
-  when: "2026-12-10T11:00:00+02:00",
+  id: "begun-voice-1",
+  company: "Begun",
+  role: "פאנל מפתחי AI",
+  anytime: "15 דק'",
+  when: "",
   confirmed: true,
-  format: "זום · כ-20 דקות",
-  with: "רועי חלמיש, מנהל החברה",
-  kit: "https://github.com/Royc4515/JobList/tree/main/prep/aiweon-ai-builder",
+  format: "שיחה קולית באנגלית, בלי וידאו",
+  with: "סוכן קולי (AI)",
+  kit: "https://github.com/Royc4515/JobList/tree/main/prep/begun-ai-developer-panel",
   run: [
-    {min:3, t:"היכרות", s:"מה מחפשים בתפקיד, מה הפרויקט הראשון"},
-    {min:2, t:"הפתיח שלך", s:"30 שניות, בלי לקרוא", key:true},
-    {min:6, t:"פרויקטים", s:"Fit Check, מערכת המשרות", key:true},
-    {min:4, t:"תרחיש", s:"סוכן מכירות לאתר של לקוח"},
-    {min:5, t:"השאלות שלך", s:"היקף, משרד, שכר, צוות", key:true}
+    {min:2, t:"מי אתה", s:"הפתיח, 30 שניות"},
+    {min:5, t:"איך אתה עובד עם AI", s:"אילו כלים, כמה, למה", key:true},
+    {min:5, t:"איזה מודל לאיזו משימה", s:"דעה + מקרה + מספר", key:true},
+    {min:3, t:"מה אתה מחפש", s:"סוג עבודה, שעות, שאלות"}
   ],
   who: [
-    "סוכנות שיווק ו-AI מקריית אתא (דרך חיפה 19). חטיבת ה-AI קמה ב-2024.",
-    "מוכרים: סוכני מכירות לאתרים (לידים ל-CRM), GEO, סרטוני AI, קמפיינים, משפיענים.",
-    "פלטפורמה משלהם, weon.co.il: משפיענים מול מותגים, על Supabase ו-Google Cloud, עם סוכנת בשם \"אייווי\".",
-    "פנו אליך בגלל נחיתה רכה ו-Fit Check.",
-    "רועי חלמיש הוא מנהל החברה ומעביר את הראיון בעצמו. סביר שזה עסק שהוא מנהל, אז הוא יחפש מישהו שמוציא תוצאות ללקוחות בלי שיצטרכו להחזיק לו את היד.",
-    "אולי זה המפתח full-stack יוצא 8200 בשם הזה, לא מאומת. אם כן, צפה גם לשאלות טכניות."
+    "Begun (לשעבר Ethos) מחברת מומחים לעבודה בתשלום, הרבה ממנה סביב אימון ובדיקה של מודלים.",
+    "הלקוח בפאנל הזה הוא \"חברת AI מובילה\", בלי שם. הם רוצים לשמוע איך אתה באמת עובד עם מודלים ולאיזה אתה סומך על מה.",
+    "הסוכן שואל שאלות המשך על מה שאמרת. לפי המייל, התפקיד שלו הוא להציג אותך בצורה הכי חזקה.",
+    "לפי מדריך של אתר חיצוני, השיחה מוקלטת ומתומללת, והתמלול הופך לפרופיל שלך. מה שלא אמרת, לא קיים.",
+    "במייל כתוב 15 דקות, במודעה 20. כדאי לפנות חצי שעה."
   ],
   pitch: [
-    "סטודנט שנה ג' למדעי המחשב ומדעי המוח בבר-אילן.",
-    "בונה כל יום עם Claude Code ו-MCP, ומוציא כלים שעובדים ושאני משתמש בהם בעצמי.",
-    "למשל Fit Check: אפליקציה על Expo ו-Supabase, עם שרת MCP משלה.",
-    "ממה שהבנתי, זה בדיוק מה שאתם עושים: לבנות מהר דברים שעובדים, ללקוחות."
+    "Third-year Computer Science and Neuroscience student at Bar-Ilan.",
+    "I build with AI every day, mostly in Claude Code, and I ship: a student site with real users, a wardrobe app, a Chrome extension.",
+    "My apps run on Claude, Gemini and open models, so I choose a model per task, by quality, cost and what happens when it fails.",
+    "I also build the layer around the model: MCP servers, schemas, fallbacks, cost caps."
   ],
   stories: [
-    {t:"Fit Check", d:["הבעיה: לדעת מה יש לי בארון ומה ללבוש.","Expo + Supabase, ושרת MCP כדי ש-Claude יעבוד מול הנתונים.","מה היה קשה ואיך פתרתי. לסיים במה שלמדתי."]},
-    {t:"מערכת מעקב המשרות", d:["סוכנים שסורקים משרות ומדרגים התאמה.","Routine בענן שקורא Gmail ומתריע על כל התקדמות.","דף משותף עם מסד נתונים. זו בדיוק אוטומציה לעסק."]},
-    {t:"Aside", d:["תוסף דפדפן מול שישה ספקי מודלים.","ניסיון באינטגרציות ובבחירת מודל לפי משימה ועלות."]}
+    {t:"המודל הזול ניצח (Fit Check)", d:["Task: tagging clothes from photos into a fixed schema.","I compared Claude Haiku 5.5 and Sonnet 5.5 on my real photos.","Sonnet was no more accurate and cost about 15x more (1.7 vs 0.1 cents), so Haiku is the default.","Sonnet does the job that needs judgment: it picks one outfit out of up to 8 and explains why.","השורה התחתונה: בודקים על הנתונים שלך, לא לפי דירוגים."]},
+    {t:"ה-fallback החלש קלקל (Fit Check)", d:["Gemini 3.8 Flash finds the garments in a photo. On my first real photos the free tier answered 503.","The fallback, Flash-Lite, marked garments wrong, and that broke every step after it.","Now the paid call goes first (under a cent a photo), with a monthly cap in code.","השורה התחתונה: מודל חלופי צריך להיות מספיק טוב, לא רק זמין."]},
+    {t:"הצ'אט שהמציא עובדות (נחיתה רכה)", d:["The chat runs on an open model on Groq and answers only from the site's content.","I ran 50 simulated questions and graded them: 11 answers had invented facts.","After fixes, a second run had 7, and it answered more questions (30 instead of 24).","לא להגיד שזה פתור: נשארו 7. זה מה שהופך את הסיפור לאמין."]},
+    {t:"בחירה לפי פרטיות (Leet-for-Berger)", d:["The AI mentor reads the user's code.","I left Gemini's free tier out because free prompts may be used to improve Google's products.","It runs gpt-oss-120b on Cloudflare, with Groq as backup, and stores nothing the user wrote."]}
   ],
   qs: [
-    {q:"איך היית בונה סוכן מכירות לאתר של לקוח?", a:["מקורות ידע: אתר, מחירון, שאלות נפוצות.","הנחיות וטון, ומה אסור לו להגיד.","איסוף ליד: שם, טלפון, צורך, והעברה ל-CRM או לוואטסאפ.","בדיקה עם סט שאלות קבוע, ואז מדידה: פניות, המרה, עלות לשיחה."]},
-    {q:"איך מונעים מסוכן להמציא?", a:["עונה רק מתוך התוכן המאושר.","כשלא יודע: \"אעביר לנציג\".","סט בדיקות שרץ אחרי כל שינוי."]},
-    {q:"איך תנהל כמה פרויקטים במקביל?", a:["היקף ברור מראש.","גרסה ראשונה מהר, משוב, שיפור.","תבניות לשימוש חוזר בין לקוחות."]},
-    {q:"עבדת עם n8n, Make או WhatsApp API?", a:["לא בפרודקשן. לא להגזים.","\"אני לומד כלי כזה ביום-יומיים\", עם דוגמה: MCP או Supabase שלמדתי תוך כדי בנייה."]}
+    {q:"Which AI tools do you use, and how much?", a:["Claude Code: daily, the main tool for building.","Antigravity, Gemini, and local models on the laptop and phone.","Agents for real errands: a job tracker that several agents share.","להכין מספר אמיתי: כמה שעות ביום, ומה עשית איתם אתמול."]},
+    {q:"Where is your main tool weak?", a:["כאן חייבת להיות דעה שלך. בלי חולשה זה נשמע כמו פרסומת.","לחשוב על פעם אחת בחודש האחרון ש-Claude Code טעה: מה ביקשת, מה הוא עשה, איך גילית.","ואז: באיזה כלי אחר היית משתמש שם, ולמה."]},
+    {q:"Why this model and not another?", a:["תבנית: task, what I tried, what I saw, what I chose.","להתחיל מ-Haiku מול Sonnet. זה הסיפור הכי חזק שלך.","Aside מחבר 6 ספקים, אז השווית מודלים על אותו עמוד. להכין דוגמה אחת."]},
+    {q:"How do you check what the AI wrote?", a:["Schemas on the output, tests in CI, and a log of every AI call.","The log is how a silent bug showed up: 15 of 144 image calls were failing.","להגיד גם מה אתה קורא בעצמך לפני שאתה מאשר."]},
+    {q:"Do you contribute to open source?", a:["האמת: הפרויקטים שלך פתוחים. Aside, Leet-for-Berger ונחיתה רכה ברישיון MIT.","לא להגיד שתרמת לפרויקטים של אחרים, אם לא תרמת."]},
+    {q:"What kind of work do you want?", a:["Testing new models, interviews, coding evaluations.","גם מדעי המוח ועברית כשפת אם. להגיד במפורש, כי ההתאמה נעשית לפי מה שנאמר.","כמה שעות בשבוע: להחליט לפני השיחה."]}
   ],
   ask: [
-    "היקף 50-60% (2.5-3 ימים) במקום 80%? שכר יחסי?",
-    "יום אחד במשרד במקום שניים? באילו ימים?",
-    "15 אלף: ברוטו? תלוש, פנסיה, החזר נסיעות?",
-    "מי עוד מפתח בצוות? למי אני כפוף?",
-    "דוגמה לפרויקט שהייתי מתחיל איתו.",
-    "איך הם מתייחסים למילואים?",
-    "מה השלב הבא?"
+    "What does the first paid task look like, and when would it start?",
+    "How many hours a week do people on this panel actually get?",
+    "Which tools am I allowed to use during the work?",
+    "לבדוק בעצמך לפני שמתחילים לעבוד: תנאי השימוש, אימות הזהות ואיך משלמים לישראל."
   ],
   dont: [
-    "לא להתחייב ל-80%: \"אשמח לבדוק, עדיף לי 50-60%\".",
-    "לא לשלוח תעודת זהות או פרטי בנק לפני חוזה.",
-    "לא לעבוד \"יום ניסיון\" בלי תשלום."
+    "לא להקריא. הנקודות כאן הן תזכורת, והתשובות צריכות להיות במילים שלך. לפי אותו מדריך, תשובות שנכתבו ב-AI הן סיבה לסגירת חשבון.",
+    "לא להתחבר דרך VPN.",
+    "לא להגיד \"Claude הכי טוב\" בלי מקרה ומספר.",
+    "לא להזכיר את AgentCheck, ולא להציג פרויקט אישי כעבודה בחברה.",
+    "לא לתת סיסמה או פרטי בנק בשיחה."
   ],
   todo: [
-    "קישור לזום: הם שולחים לפני השיחה. לבדוק בוואטסאפ",
-    "לעבור על aiweon.co.il ו-weon.co.il (5 דקות)",
-    "להגיד את הפתיח בקול פעמיים",
-    "לפתוח את Fit Check בטאב, אם ירצו לראות",
-    "סבב תרגול עם הפרומפט למטה",
-    "אוזניות, מצלמה, רקע שקט"
+    "לבחור דוגמה אחת שבה Claude Code טעה",
+    "לבחור דוגמה אחת מ-Aside שבה מודל אחר ניצח",
+    "להחליט כמה שעות בשבוע אתה פנוי",
+    "להגיד את הפתיח באנגלית בקול פעמיים",
+    "סבב תרגול אחד עם הפרומפט למטה",
+    "חדר שקט, אוזניות, חצי שעה פנויה",
+    "להיכנס מהקישור במייל של Begun: Update on your Ai-Native Developer Panel application"
   ],
   prompts: [
-    {t:"סימולציית ראיון", text:"אתה מראיין אותי לראיון של 20 דקות בזום, למשרה שכירה ב-AiweOn: סוכנות שיווק ו-AI בקריית אתא שבונה לעסקים סוכני AI (סוכני מכירות לאתרים שמעבירים לידים ל-CRM), אוטומציות וכלים, על כמה פרויקטים במקביל. אני סטודנט שנה ג' למדעי המחשב ומדעי המוח, Python, בונה כל יום עם Claude Code ו-MCP: Fit Check (Expo + Supabase עם שרת MCP), נחיתה רכה, ומערכת מעקב משרות עם סוכנים ואוטומציית Gmail. שאל 6-8 שאלות, אחת בכל פעם, כולל תרחיש: 'תכנן סוכן מכירות לאתר של מרפאת שיניים, הלידים עוברים לוואטסאפ'. אחרי כל תשובה: מה עבד, מה לתקן, וניסוח טוב יותר. בעברית."},
-    {t:"ניסוח בקשת ההיקף", text:"עזור לי לנסח בעברית, בשני משפטים חמים ובטוחים, בקשה להיקף של 50-60% ויום אחד במשרד במקום 80% ויומיים, כך שזה יישמע כמו מחויבות ולא כמו חוסר עניין. אני סטודנט שנה ג'."}
+    {t:"סימולציה באנגלית", text:"Act as the voice interviewer for a paid panel of AI-native developers. The client is an AI company that wants to hear how I really build with models: which models and coding tools I use and how much, where each is strong or weak, and why I choose one over another. Interview me in English for about 15 minutes. Ask one short question at a time and wait. Ask follow-ups that push for specifics: which task, what I tried, what I saw, what it cost, what failed. If I give an opinion without a real case, challenge it. Do not write answers for me. At the end tell me: the two strongest things I said, the two vaguest, and which facts about my skills I forgot to mention. Background: third-year CS and Neuroscience student. Projects: Fit Check (Expo, Supabase, Claude and Gemini, its own MCP server), Nechita Raka (student site with a chat on an open model), Aside (Chrome extension with 6 AI providers), Leet-for-Berger (interview practice with an AI mentor), a Telegram sommelier bot on Gemini."},
+    {t:"חידוד הדעות שלי", text:"I have an interview about how I use AI models and coding tools. Ask me, one at a time, about the last month: a time my main coding agent got something wrong, a time a cheaper model was enough, a time I switched tools, and something I never let AI do. For each, keep asking until I have a real task, what happened and why. Do not suggest answers. At the end, list my own opinions back to me in one line each."}
   ]
 };
 // ===== END DATA =====
@@ -173,13 +176,12 @@ const I = {
 const ME = [
   {t:"תיק עבודות", s:"כל הפרויקטים בדף אחד. הכי טוב לשתף מסך מכאן", u:"https://roy-carmelli-portfolio.vercel.app/", top:true},
   {t:"Fit Check (קוד)", s:"Expo + Supabase, ושרת MCP משלה", u:"https://github.com/Royc4515/fit-check", top:true},
-  {t:"נחיתה רכה (אתר חי)", s:"הפרויקט שבגללו הם פנו אליך", u:"https://nechita-raka.vercel.app/", top:true},
+  {t:"נחיתה רכה (אתר חי)", s:"אתר לסטודנטים עם צ'אט AI ומשתמשים אמיתיים", u:"https://nechita-raka.vercel.app/", top:true},
   {t:"נחיתה רכה (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/nechita-raka"},
   {t:"JobList (קוד)", s:"מערכת המשרות: סוכנים, אוטומציית Gmail, דשבורד", u:"https://github.com/Royc4515/JobList", top:true},
   {t:"Aside (חי)", s:"תוסף דפדפן מול שישה ספקי מודלים", u:"https://royc4515.github.io/Aside/"},
   {t:"Aside (קוד)", s:"הריפו בגיטהאב", u:"https://github.com/Royc4515/Aside"},
-  {t:"בוט סומלייה", s:"סוכן טלגרם על Gemini", u:"https://github.com/Royc4515/gemini-sommelier-bot"},
-  {t:"AgentCheck", s:"ריפו בגיטהאב", u:"https://github.com/Royc4515/AgentCheck"},
+  {t:"בוט סומלייה", s:"סוכן טלגרם על Gemini, עם שרשרת מודלים חלופיים", u:"https://github.com/Royc4515/gemini-sommelier-bot"},
   {t:"Leet-for-Berger", s:"אתר תרגול ראיונות עם שופט קוד ב-8 שפות", u:"https://royc4515.github.io/leet-for-berger/"},
   {t:"Career Predictor", s:"אפליקציה חיה", u:"https://career-predictor-cnvg.onrender.com/"},
   {t:"GitHub", s:"כל הריפוזיטוריז", u:"https://github.com/Royc4515?tab=repositories"},
@@ -190,13 +192,15 @@ const ME = [
 const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
 $("title").textContent = I.company + " · " + I.role;
-const d = new Date(I.when);
+// why: some interviews (AI voice calls) have no fixed time; I.anytime replaces the countdown
+const d = new Date(I.anytime ? Date.now() : I.when);
 const dayStr = d.toLocaleDateString("he-IL",{weekday:"long",day:"numeric",month:"numeric"});
 const timeStr = d.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"});
-$("meta").innerHTML = esc(dayStr) + " · " + (I.confirmed ? esc(timeStr) : esc(timeStr) + " (ממתין לאישור)") + " · " + esc(I.format) + " · מול <b>" + esc(I.with) + "</b>";
+$("meta").innerHTML = I.anytime ? "מתי שנוח לך · " + esc(I.format) + " · מול <b>" + esc(I.with) + "</b>" : esc(dayStr) + " · " + (I.confirmed ? esc(timeStr) : esc(timeStr) + " (ממתין לאישור)") + " · " + esc(I.format) + " · מול <b>" + esc(I.with) + "</b>";
 document.title = "הראיון הבא";
 
 function tick(){
+  if (I.anytime) { $("cd").textContent = I.anytime; $("cdl").textContent = "אין מועד אחרון במייל"; return; }
   const ms = d - new Date();
   let big, lab;
   if (ms > 86400000) { const days = Math.floor(ms/86400000); const h = Math.floor(ms%86400000/3600000); big = days + " ימים"; lab = "ועוד " + h + " שעות"; }
@@ -211,11 +215,11 @@ const total = I.run.reduce((a,r)=>a+r.min,0);
 $("run").innerHTML = I.run.map(r => `<div class="seg${r.key?" key":""}" style="flex:${r.min} 1 0"><b>${esc(r.t)}</b><span>${esc(r.s)}</span><i>${r.min} דק'</i></div>`).join("");
 $("run").setAttribute("aria-label", "מהלך השיחה, " + total + " דקות");
 $("mylinks").innerHTML = ME.map(l => `<a class="lk${l.top?" top1":""}" href="${esc(l.u)}" target="_blank" rel="noopener"><b>${esc(l.t)}</b><span>${esc(l.s)}</span><em>${esc(l.u.replace(/^https:\/\//,"").replace(/\/$/,""))}</em></a>`).join("");
-$("pitch").innerHTML = I.pitch.map(p => `<p>${esc(p)}</p>`).join("");
-const det = (t, list) => `<details><summary>${esc(t)}</summary><ul>${list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`;
+$("pitch").innerHTML = I.pitch.map(p => `<p dir="auto">${esc(p)}</p>`).join("");
+const det = (t, list) => `<details><summary><span dir="auto">${esc(t)}</span></summary><ul>${list.map(x=>`<li dir="auto">${esc(x)}</li>`).join("")}</ul></details>`;
 $("stories").innerHTML = I.stories.map(s => det(s.t, s.d)).join("");
 $("qs").innerHTML = I.qs.map(q => det(q.q, q.a)).join("");
-const lis = a => a.map(x=>`<li>${esc(x)}</li>`).join("");
+const lis = a => a.map(x=>`<li dir="auto">${esc(x)}</li>`).join("");
 $("who").innerHTML = lis(I.who); $("ask").innerHTML = lis(I.ask); $("dont").innerHTML = lis(I.dont);
 
 const key = "prep-" + I.id;

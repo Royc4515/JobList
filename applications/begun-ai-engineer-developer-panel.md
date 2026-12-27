@@ -1,7 +1,7 @@
 ---
 company: Begun (formerly Ethos)
 role: AI Engineer, AI-native developer panel ($200/hr)
-status: submitted
+status: interview
 applied: 2026-12-27
 found: 2026-12-26
 source: Roy in chat (Begun link from a LinkedIn post)
@@ -12,8 +12,8 @@ jd_link: https://app.begun.com/opportunities/ai-engineer-200-hr
 cv_version: Roy_Carmelli_CV_Begun_AI.pdf
 contact:
 follow_up: 2027-01-10
-next_step: Wait for Begun reply; a 20-minute AI voice interview may follow
-gmail: אין מייל אישור מ-Begun נכון ל-27.12; הוגש עם דף אישור
+next_step: Roy takes the 15-minute AI voice interview from the link in the mail, any time; prep on the next-interview page
+gmail: 27.12 - מייל מ-Begun: השלב הבא הוא שיחה של 15 דקות עם סוכן קולי, בלי מועד אחרון
 fit_role: 6
 fit_stack: 8
 fit_gates: 9
@@ -40,3 +40,4 @@ AI developer, LLM agents, MCP servers, several models, 6 providers, open-source,
 2026-12-27 - Submission started in the cloud browser and stopped at the CV upload, which waits for Roy's approval in the app; nothing was submitted (no confirmation page, no mail in Gmail).
 2026-12-27 - Handed to muse for submission at Roy's ask (Roy in chat); instructions in `submissions/2026-12-27-muse-handoff.md`, CV also in Roy's Drive.
 2026-12-27 - Submitted by muse with Roy per handoff; confirmation page shown. No confirmation email in Gmail as of 2026-12-27 check.
+2026-12-27 - Mail from Begun (team@begun.expert, 01:16): next step is a 15-minute conversation with its voice agent, at any time; no deadline stated. Prep kit: `prep/begun-ai-developer-panel/`; next-interview page updated at Roy's ask (Roy in chat).
