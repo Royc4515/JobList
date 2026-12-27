@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**111 applications** — **2** Interview · **4** In review · **42** Submitted · **19** Not submitted · **38** Rejected · **6** Dropped
+**111 applications** — **2** Interview · **4** In review · **44** Submitted · **17** Not submitted · **38** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,14 +29,14 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-27 04:36 | claude-thread | Gmail check for the four 27.12 roles: ServiceNow confirmation mail arrived 27.12 01:11 (noreply@careers.servicenow.com, application received); Begun mail 27.12 01:16 (team@begun.expert): next step is a 15-minute conversation with its AI voice agent, no deadline stated; nothing from Intuit or Synopsys. Statuses in the repo already match. Dashboard rebuilt | Open: skipped the four role files because muse's claim (00:17) is under 6 hours old, so gmail/next_step in the Begun and ServiceNow files still say no mail; Begun voice conversation and the Intuit and Synopsys accounts are Roy's steps | Next: muse, or claude-thread once the claim ends, copies the two mails into those files; muse finishes Intuit and Synopsys with Roy
+- 2026-12-27 01:10 | muse | Begun AI Engineer and ServiceNow Associate SDE Intern (JBR0002611) submitted with Roy; ServiceNow confirmation page jobId=5985; no confirmation emails in Gmail as of check | Open: Intuit and Synopsys still pending (claim kept); dashboard not rebuilt, connector text-only | Next: finish Intuit and Synopsys with Roy; follow up Begun/ServiceNow 2027-01-10 if silent
 - 2026-12-27 00:13 | claude-thread | Handoff to muse at Roy's ask (Roy in chat, 27.12 00:09): submit Begun, Intuit, ServiceNow, Synopsys by submissions/2026-12-27-muse-handoff.md; the four CV PDFs are also in Roy's Drive, folder "הגשות 27.12.2026 - Intuit, Synopsys, ServiceNow, Begun" inside "קורות חיים- Resume , CV" | Open: all four not-submitted; accounts, terms and declarations are Roy's steps | Next: muse submits with Roy once Roy starts it; claude-thread submits nothing meanwhile
 - 2026-12-27 00:10 | claude-thread | Intuit, Synopsys, ServiceNow, Begun: nothing submitted; Begun stopped at the CV upload, which waits for Roy's approval (no confirmation page or mail) | Open: accounts at Intuit and Synopsys, terms and declarations are Roy's steps | Next: Muse submits all four with Roy from the prompt he was given, or claude-thread continues when Roy is there to approve the upload; check Gmail for a confirmation first so no role is sent twice
 - 2026-12-26 22:55 | claude-thread | Four new role files, each with a tailored CV built from the 22.12 base (Roy in chat, 26.12: "תכין קוח לכל ה4 ונגיש לכולן"): Intuit BackEnd intern 25630 (Intuit_Backend), Synopsys Application Engineering intern 20208 (Synopsys_AE), ServiceNow Associate SDE intern JBR0002611 (ServiceNow_SDE), Begun AI developer panel (Begun_AI); one page each, text checked. tailor_cv.py: new options no_grad_year, java_project, stack, optional variant names, and no_availability now works with the 22.12 base | Open: all four not-submitted; Intuit and Synopsys need a new account that Roy opens; ServiceNow gates do not match (graduation July 2028 or later, full-time 9 months). Roy: leave out disqualifying details that are not required, but a required field gets the true date, February 2028 | Next: claude-thread submits what needs no account, the rest with Roy; set submitted only on a confirmation page or mail
 - 2026-12-23 11:45 | muse | NVIDIA: both roles submitted on Workday at Roy's instruction - Security and Networking Research Student, Data Science and AI (JR2030858, Tel Aviv, CV NVIDIA_AISecurity) and Software Verification Student, Networking (JR2030035, Yokneam, CV NVIDIA_Verification); confirmation pages shown and confirmation emails from NVIDIA HR <nvidia@myworkday.com> 23.12 11:41 and 11:43 checked in Gmail; DPU BMC untouched | Open: dashboard not rebuilt - Muse GitHub connector is text-only with no local clone, so scripts/build_dashboard.py was not run and README/cvs README may be stale until next rebuild | Next: wait for NVIDIA replies; follow up 2027-01-06 if silent; next agent with a clone runs build_dashboard.py
 - 2026-12-23 11:18 | claude-thread | NVIDIA: Roy decided to apply to both new roles (Roy in chat, 23.12). Software Verification Student (JR2030035): CV variant NVIDIA_Verification built from the 22.12 base (Python tools/test automation focus, coursework DS 93 + Advanced Systems Programming), one page, text checked, added to cvs/ with cv_emphasis/NVIDIA_Verification.json. Both roles stay not-submitted (repo has no ready-to-apply status) with next_step set to Roy applying on Workday | Open: days per week not stated in either; Yokneam commute | Next: set submitted only on each Workday confirmation email
 - 2026-12-23 11:11 | claude-thread | NVIDIA: two new role files from Workday links Roy sent (both read on Workday, posted 23.12, part time): Security and Networking Research Student, Data Science and AI (JR2030858, Tel Aviv) with CV variant NVIDIA_AISecurity built from the 22.12 base (focus line only, no ML course line, no PyTorch claim), one page, text checked, added to cvs/ with cv_emphasis/NVIDIA_AISecurity.json; Software Verification Student, Networking (JR2030035, Yokneam only), no CV yet. Both not-submitted | Open: days per week not stated in either; PyTorch/fine-tuning are required gaps for JR2030858; Yokneam commute for JR2030035 | Next: Roy decides; applying on Workday is his step; set submitted only on the Workday confirmation email
-- 2026-12-23 11:08 | claude-thread | Marvell AI engineer intern 2605266: status dropped - Roy decided not to apply (Roy in chat, 23.12); nothing submitted, CV Marvell_AIEngineer kept in cvs/ | Open: none | Next: none for this role
-- 2026-12-22 21:45 | claude-thread | Marvell AI research intern 2605267: status rejected (Workday email "Marvell | AI research intern", 22.12 13:24). Marvell AI engineer intern 2605266: new role file from the Referally list Roy pasted ("רק Marvell"), full posting read on Workday (posted 21.12, same AI Research team and near-identical requirements as 2605267); CV variant Marvell_AIEngineer built from the 22.12 base, styled with cv_emphasis/Marvell_AIEngineer.json, one page, added to cvs/; status not-submitted | Open: "Machine Learning (in progress)" on the CV comes from Oct notes, not re-confirmed by Roy; PyTorch/TensorFlow is required and not on the CV; aramati@marvell.com never answered the 12.10 email | Next: Roy decides whether to apply on Workday; set submitted only on the Workday confirmation email
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -46,21 +46,19 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 1. **30** [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md) · role 7 · stack 9 · gates 9 · path 5 — Paid to keep building one of Roy's own GitHub projects with a terminal AI coding assistant and pick the better AI answers; code stays his; needs a substantial own project (Fit Check / Leet-for-Berger qualify); side income, not a replacement for a student role
 2. **28** [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md) · role 9 · stack 9 · gates 4 · path 6 — Junior full stack at a small AI company - Python backend, React, SQL/Postgres/Redis, Claude Code / Cursor; the CTO screens on how you think with AI, not years; gate is full time with immediate start
-3. **26** [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md) · role 6 · stack 8 · gates 9 · path 3 — Side income next to a student role, not instead of one; exactly Roy's daily AI-tool practice; open-source contributions are his own public repos; hours not guaranteed
-4. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
-5. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
-6. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-7. **23** [Intuit — BackEnd Engineer Intern - Trust & Safety (25630)](applications/intuit-backend-engineer-intern-trust-safety.md) · role 8 · stack 5 · gates 8 · path 2 — Backend role for a student with about one year left, Petah Tikva; proficient Java is a must-have and Roy's lighter language; cold big-brand ATS
-8. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
-9. **12** [Synopsys — Application Engineering Internship (20208)](applications/synopsys-application-engineering-intern.md) · role 3 · stack 4 · gates 3 · path 2 — EDA verification support with AI/agentic tools; SystemVerilog/UVM familiarity is required and missing; full-time in the office during the semester; cold ATS
+3. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
+4. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
+5. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+6. **23** [Intuit — BackEnd Engineer Intern - Trust & Safety (25630)](applications/intuit-backend-engineer-intern-trust-safety.md) · role 8 · stack 5 · gates 8 · path 2 — Backend role for a student with about one year left, Petah Tikva; proficient Java is a must-have and Roy's lighter language; cold big-brand ATS
+7. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
+8. **12** [Synopsys — Application Engineering Internship (20208)](applications/synopsys-application-engineering-intern.md) · role 3 · stack 4 · gates 3 · path 2 — EDA verification support with AI/agentic tools; SystemVerilog/UVM familiarity is required and missing; full-time in the office during the semester; cold ATS
 
-**Gated out (6)** - a hard gate failed; close or drop:
+**Gated out (5)** - a hard gate failed; close or drop:
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md) · role 6 · stack 5 · gates 0 · path 4 — Gate fails - posting requires 2+ years of study remaining (mandatory), Roy has ~3 semesters (Feb 2028); C++ yes but no RT/embedded; Linux asked; 3 days/week on-site Ashdod mandatory
 - [Samsung (SIRC) — Application Automation SW Student](applications/samsung-sirc-application-automation-sw-student.md) · role 7 · stack 7 · gates 0 · path 8 — Gate fails - must graduate after August 2028, Roy graduates Feb 2028; GPA 85+ also borderline (official transcript 84.47); stack fits (Python/C++, Claude Code, Flask/MongoDB)
 - [Samsung Israel R&D Center (SIRC) — Algorithm's Infrastructure Student](applications/samsung-sirc-algorithms-infrastructure-student.md) · role 9 · stack 9 · gates 0 · path 8 — GATED: requires 2+ years left (Roy ~17 months). Otherwise the closest stack match found yet - AI agents and coding agents are a must-have, Python/React/CI tooling; 10 min from Ramat Gan; cold big brand.
 - [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md) · role 4 · stack 6 · gates 0 · path 7 — Cloud ops support student, support/IT track; schedule fits perfectly; asks 2 years left (Roy ~14 months) so the gate fails; warm SAP contacts not asked yet
-- [ServiceNow — Associate Software Development Engineer Intern (JBR0002611)](applications/servicenow-associate-software-development-engineer-intern.md) · role 8 · stack 8 · gates 0 · path 2 — Full-stack with AI tools fits Roy's stack well; hard gate fails: graduation no earlier than July 2028 (Roy: February 2028), and full-time for 9 months
 
 **Posting closed (2)** - no longer open to applicants; drop when confirmed:
 - [Mobileye — Data Analysis Engineer - Student Position (REM)](applications/mobileye-data-analysis-engineer-student.md) · role 6 · stack 7 · gates 5 · path 5 — Python data analysis on REM mapping/validation data fits Roy's data and Python work; gate is 3 office days a week in Jerusalem, a long commute from central Israel
@@ -82,7 +80,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Google — Part-Time Software Engineering BS/MS Intern, 2027](applications/google-part-time-swe-intern-2027.md)
 - [Millennium — 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)](applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md)
 
-### 📤 Submitted (42)
+### 📤 Submitted (44)
 - [AI6Labs (Wearable Devices) — AI Engineer Student](applications/ai6labs-ai-engineer-student.md)
 - [Alignerr — Software Engineer (AI Training) - freelance](applications/alignerr-software-engineer-ai-training.md)
 - [Altera — Engineering Compute Student (R03491)](applications/altera-engineering-compute-student.md)
@@ -90,6 +88,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Apple — SW Engineering Student (Herzliya)](applications/apple-sw-engineering-student-herzliya.md)
 - [Apple — SW Engineering Student](applications/apple-sw-engineering-student-jerusalem.md)
 - [Arm — GPU Software Engineering Intern - Product Integration (Job ID 2026-17992)](applications/arm-gpu-software-engineering-intern-product-integration.md)
+- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [ChargeAfter — Fullstack Engineer Intern](applications/chargeafter-fullstack-engineer-intern.md)
 - [Claroty — Software Engineer - Student Position](applications/claroty-software-engineer-student.md)
 - [Copyscape — Student Position - Algorithms & AI Developer](applications/copyscape-algorithms-ai-developer-student.md)
@@ -119,6 +118,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Qualcomm — FY27 Intern - Software Engineering Intern - Ramat Gan (3100711)](applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md)
 - [Qualcomm — Intern FY27 - AI Driven Test Automation Engineer (3092068)](applications/qualcomm-intern-fy27-ai-test-automation.md)
 - [Scotty — AI Engineer (Student / Part-Time)](applications/scotty-ai-engineer-student.md)
+- [ServiceNow — Associate Software Development Engineer Intern (JBR0002611)](applications/servicenow-associate-software-development-engineer-intern.md)
 - [SoluGen AI (likely; Adir Oren is its CEO) — Junior Generative AI Developer](applications/solugen-ai-junior-generative-ai-developer.md)
 - [TASC — AI Adoption Specialist](applications/tasc-ai-adoption-specialist.md)
 - [Upstream Security — Data Analyst (Student Position)](applications/upstream-data-analyst-student.md)
@@ -126,13 +126,12 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (19)
+### 📝 Not submitted (17)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
-- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
 - [IAI (Israel Aerospace Industries) - Elta — Software Development Student - C++ RT Embedded (147020)](applications/iai-elta-software-student-cpp-embedded-ashdod.md)
 - [Intuit — BackEnd Engineer Intern - Trust & Safety (25630)](applications/intuit-backend-engineer-intern-trust-safety.md)
@@ -143,7 +142,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Samsung Israel R&D Center (SIRC) — Algorithm's Infrastructure Student](applications/samsung-sirc-algorithms-infrastructure-student.md)
 - [SAP — Customer Data Cloud - Student Position (Cloud Operations)](applications/sap-customer-data-cloud-student.md)
 - [SAP — Software Eng. Intern (Gateway)](applications/sap-software-eng-intern-gateway.md)
-- [ServiceNow — Associate Software Development Engineer Intern (JBR0002611)](applications/servicenow-associate-software-development-engineer-intern.md)
 - [Synopsys — Application Engineering Internship (20208)](applications/synopsys-application-engineering-intern.md)
 - [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md)
 
@@ -206,7 +204,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Altera](applications/altera-cad-support-student-tlv.md) | CAD Support - Student (R03490) | 📝 Not submitted | gated | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
-| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 📝 Not submitted | 26 | — | 2026-12-27 |
 | [Elad Software Systems](applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | 🚫 Dropped | 24 | — | — |
 | [Holosis](applications/holosis-health-data-collection.md) | Health Data Collection | 📝 Not submitted | — | — | — |
 | [IAI (Israel Aerospace Industries) - Elta](applications/iai-elta-software-student-cpp-embedded-ashdod.md) | Software Development Student - C++ RT Embedded (147020) | 📝 Not submitted | gated | — | — |
@@ -223,12 +220,13 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Samsung (SIRC)](applications/samsung-sirc-application-automation-sw-student.md) | Application Automation SW Student | 📝 Not submitted | gated | — | — |
 | [SAP](applications/sap-customer-data-cloud-student.md) | Customer Data Cloud - Student Position (Cloud Operations) | 📝 Not submitted | gated | — | — |
 | [SAP](applications/sap-software-eng-intern-gateway.md) | Software Eng. Intern (Gateway) | 📝 Not submitted | 24 | — | — |
-| [ServiceNow](applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | 📝 Not submitted | gated | — | 2026-12-27 |
 | [Siemens Industry Software Ltd.](applications/siemens-ai-research-student-512848.md) | AI Research Student (Job ID 512848) | ❌ Rejected | — | — | — |
 | [Siemens Industry Software Ltd.](applications/siemens-application-engineering-student-512845.md) | Application Engineering Student (Job ID 512845) | ❌ Rejected | — | — | — |
 | [Siemens](applications/siemens-software-developer-student-513944.md) | Software Developer Student (513944) | ❌ Rejected | — | — | — |
 | [Synopsys](applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | 📝 Not submitted | 12 | — | 2026-12-27 |
 | [Unknown (hiring post by Yakir Peretz)](applications/yakir-peretz-student-app-developer.md) | CS student / junior developer - new app from scratch | 📝 Not submitted | 25 | — | — |
+| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 📤 Submitted | 26 | 2026-12-27 | 2027-01-10 |
+| [ServiceNow](applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | 📤 Submitted | gated | 2026-12-27 | 2027-01-10 |
 | [NVIDIA](applications/nvidia-security-networking-research-student-ai.md) | Security and Networking Research Student, Data Science and AI (JR2030858) | 📤 Submitted | 24 | 2026-12-23 | 2027-01-06 |
 | [NVIDIA](applications/nvidia-software-verification-student-networking.md) | Software Verification Student, Networking (JR2030035) | 📤 Submitted | 21 | 2026-12-23 | 2027-01-06 |
 | [SoluGen AI (likely; Adir Oren is its CEO)](applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | 📤 Submitted | 34 | 2026-12-21 | 2026-12-28 |

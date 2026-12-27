@@ -37,7 +37,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [NiCE](../applications/nice-devops-student.md) | DevOps Student (Associate DevOps Engineer, CSA team) | rejected | 2026-08-24 |
 | ″ | [SAP](../applications/sap-cloud-platform-engineer-student-java.md) | Cloud Platform Engineer - Student (Java, UCP team) (Req 459254) | rejected | 2026-08-25 |
 | [`Roy_Carmelli_CV_AWS_SA.pdf`](Roy_Carmelli_CV_AWS_SA.pdf) | [Amazon Web Services (AWS)](../applications/aws-associate-solutions-architect-intern-2027.md) | Associate Solutions Architect Internship 2027 | in-review | 2026-12-01 |
-| [`Roy_Carmelli_CV_Begun_AI.pdf`](Roy_Carmelli_CV_Begun_AI.pdf) | [Begun (formerly Ethos)](../applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | not-submitted | - |
+| [`Roy_Carmelli_CV_Begun_AI.pdf`](Roy_Carmelli_CV_Begun_AI.pdf) | [Begun (formerly Ethos)](../applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | submitted | 2026-12-27 |
 | [`Roy_Carmelli_CV_ChargeAfter.pdf`](Roy_Carmelli_CV_ChargeAfter.pdf) | [ChargeAfter](../applications/chargeafter-fullstack-engineer-intern.md) | Fullstack Engineer Intern | submitted | 2026-10-25 |
 | [`Roy_Carmelli_CV_Claroty.pdf`](Roy_Carmelli_CV_Claroty.pdf) | [Claroty](../applications/claroty-software-engineer-student.md) | Software Engineer - Student Position | submitted | 2026-10-04 |
 | [`Roy_Carmelli_CV_Copyscape.pdf`](Roy_Carmelli_CV_Copyscape.pdf) | [Copyscape](../applications/copyscape-algorithms-ai-developer-student.md) | Student Position - Algorithms & AI Developer | submitted | 2026-11-08 |
@@ -91,7 +91,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_SAP_FinOps.pdf`](Roy_Carmelli_CV_SAP_FinOps.pdf) | [SAP](../applications/sap-student-software-engineer-finops-billing-ai.md) | Student Software Engineer - Cloud, Big Data, Billing & AI (REF2030D) | rejected | 2026-10-25 |
 | [`Roy_Carmelli_CV_Scotty.pdf`](Roy_Carmelli_CV_Scotty.pdf) | [MyPAS](../applications/mypas-ai-developer.md) | AI Developer (junior, AI agents and automations) | interview | 2026-11-24 |
 | ″ | [Scotty](../applications/scotty-ai-engineer-student.md) | AI Engineer (Student / Part-Time) | submitted | 2026-11-16 |
-| [`Roy_Carmelli_CV_ServiceNow_SDE.pdf`](Roy_Carmelli_CV_ServiceNow_SDE.pdf) | [ServiceNow](../applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | not-submitted | - |
+| [`Roy_Carmelli_CV_ServiceNow_SDE.pdf`](Roy_Carmelli_CV_ServiceNow_SDE.pdf) | [ServiceNow](../applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | submitted | 2026-12-27 |
 | [`Roy_Carmelli_CV_SkyGini.pdf`](Roy_Carmelli_CV_SkyGini.pdf) | [SkyGini](../applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | rejected | 2026-11-30 |
 | [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely; Adir Oren is its CEO)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | submitted | 2026-12-21 |
 | [`Roy_Carmelli_CV_Synopsys_AE.pdf`](Roy_Carmelli_CV_Synopsys_AE.pdf) | [Synopsys](../applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | not-submitted | - |
