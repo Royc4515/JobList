@@ -74,8 +74,9 @@ Old lines are never deleted or rewritten; a correction is a new line.
   changes, add a dated line to the "Base CV" list in `scripts/build_cv_index.py`.
 - Tailored: `Roy_Carmelli_CV_<Variant>.pdf`, one variant per role or role family, built from the
   current base with `tailor_cv.py` then `style_cv.py`; decisions go in `cv_emphasis/<Variant>.json`.
-- Add every new CV PDF to `cvs/` in the same commit that sets `cv_version:`, and upload it to the
-  CV page too.
+- Add every new CV PDF to `cvs/` in the same commit that sets `cv_version:`, and update the
+  CV page in the same step: `python3 scripts/build_cv_page.py`, then publish `out/cv-page/index.html`
+  and the changed PDFs. The PDFs on the page and in `cvs/` must be the same files (compare sha256).
 - Never rename a PDF that was already sent: `cv_version:` and the CV page point at it by name.
   The date it was built is on the CV page and in the role's Notes line.
 

@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
 - 2026-12-27 14:05 | claude-thread | next-interview: call screen reordered around the answers Roy rehearsed in the mock interview, numbers checked against the repos; his weekly hours are only on the private page | Open: one Aside example where another model won | Next: Roy takes the Begun call, then a debrief
 - 2026-12-27 13:40 | claude-thread | next-interview: third AI code bug (gemini-sommelier-bot 84c7137, fixed in 61a1668, dates one day early), story and cue card, asked by Roy | Open: how Roy noticed the bugs; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:38 | claude-thread | next-interview: second AI code bug (nechita-raka 740c604, course credit points), story and cue card, asked by Roy | Open: how Roy noticed the two bugs; his own three lines | Next: Roy takes the Begun call
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 13:35 | claude-thread | next-interview call aid: cue card "When AI got my code wrong" (leet-for-berger 7a88055, signed-in Submit), asked by Roy in the mock interview; the chatbot card is kept beside it | Open: Roy's own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:32 | claude-thread | next-interview call aid: cue card "When AI got it wrong" (Nechita Raka chat, numbers from management/simulations), asked by Roy in the mock interview | Open: Roy's own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:10 | claude-thread | next-interview call aid: three more cue cards (workflow, testing a new model, a hard bug) after Roy asked in chat what was missing | Open: Roy's own three lines | Next: Roy fills them and takes the Begun call
-- 2026-12-27 13:00 | claude-thread | next-interview page: added a full-screen call aid in English (timer, cue cards by topic, Roy's own examples kept only in his browser), at Roy's ask in chat; it shows only when the DATA block has a `live` part | Open: not seen in a real browser, only script-tested | Next: Roy fills his three lines and tries it before the Begun call
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 

@@ -60,7 +60,7 @@ def build():
         "Every PDF sits in this folder under the exact name the application's `cv_version:` gives",
         f"(Roy's decision, 2026-12-19). The same files are on his CV page: {CV_PAGE}",
         "",
-        "- **Current base CV:** `Roy_Carmelli_CV.pdf` (new style, 2026-12-17). Hebrew: `Roy_Carmelli_CV_HE.pdf`.",
+        "- **Current base CV:** `Roy_Carmelli_CV.pdf` (2026-12-22, no days-per-week line). Hebrew: `Roy_Carmelli_CV_HE.pdf`.",
         "- **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.",
         "- **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.",
         "",
