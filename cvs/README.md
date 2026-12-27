@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**73 CV files across 114 applications.**
+**75 CV files across 114 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -81,6 +81,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_NVIDIA_AISecurity.pdf`](Roy_Carmelli_CV_NVIDIA_AISecurity.pdf) | [NVIDIA](../applications/nvidia-security-networking-research-student-ai.md) | Security and Networking Research Student, Data Science and AI (JR2030858) | submitted | 2026-12-23 |
 | [`Roy_Carmelli_CV_NVIDIA_Verification.pdf`](Roy_Carmelli_CV_NVIDIA_Verification.pdf) | [NVIDIA](../applications/nvidia-software-verification-student-networking.md) | Software Verification Student, Networking (JR2030035) | submitted | 2026-12-23 |
 | [`Roy_Carmelli_CV_OptimumEDA.pdf`](Roy_Carmelli_CV_OptimumEDA.pdf) | [Optimum EDA and CAD Services](../applications/optimum-eda-computer-science-student-final-year.md) | Computer Science Student (Final Year) | submitted | 2026-10-01 |
+| [`Roy_Carmelli_CV_PaloAlto_Koi.pdf`](Roy_Carmelli_CV_PaloAlto_Koi.pdf) | [Palo Alto Networks (Koi)](../applications/palo-alto-koi-junior-customer-engineer.md) | Customer Engineer - Contractor (junior) | not-submitted | - |
 | [`Roy_Carmelli_CV_Qualcomm.pdf`](Roy_Carmelli_CV_Qualcomm.pdf) | [Qualcomm](../applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | submitted | 2026-12-14 |
 | [`Roy_Carmelli_CV_Qualcomm_Platform.pdf`](Roy_Carmelli_CV_Qualcomm_Platform.pdf) | [Qualcomm](../applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) | FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan) | not-submitted | - |
 | [`Roy_Carmelli_CV_Qualcomm_SysInt.pdf`](Roy_Carmelli_CV_Qualcomm_SysInt.pdf) | [Qualcomm](../applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) | FY27 Intern - System Integration (Hod Hasharon) | not-submitted | - |
@@ -94,6 +95,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_ServiceNow_SDE.pdf`](Roy_Carmelli_CV_ServiceNow_SDE.pdf) | [ServiceNow](../applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | submitted | 2026-12-27 |
 | [`Roy_Carmelli_CV_SkyGini.pdf`](Roy_Carmelli_CV_SkyGini.pdf) | [SkyGini](../applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | rejected | 2026-11-30 |
 | [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely; Adir Oren is its CEO)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | submitted | 2026-12-21 |
+| [`Roy_Carmelli_CV_Spora_FullStack.pdf`](Roy_Carmelli_CV_Spora_FullStack.pdf) | [Thinkz (Spora)](../applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | not-submitted | - |
 | [`Roy_Carmelli_CV_Synopsys_AE.pdf`](Roy_Carmelli_CV_Synopsys_AE.pdf) | [Synopsys](../applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | not-submitted | - |
 | [`Roy_Carmelli_CV_TASC.pdf`](Roy_Carmelli_CV_TASC.pdf) | [TASC](../applications/tasc-ai-adoption-specialist.md) | AI Adoption Specialist | submitted | 2026-12-01 |
 | ″ | [Elad Software Systems](../applications/elad-junior-ai-implementation-enablement.md) | Junior AI Implementation & Enablement Specialist (1007786) | dropped | - |
@@ -111,9 +113,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [AI Practi (פרקטי AI)](../applications/ai-practi-full-stack-developer.md) | Full Stack Developer (junior) | not-submitted | - |
 | ″ | [Amazon (Annapurna Labs)](../applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | not-submitted | - |
 | ″ | [Morphisec](../applications/morphisec-junior-backend-developer.md) | Junior Backend Developer | not-submitted | - |
-| ″ | [Palo Alto Networks (Koi)](../applications/palo-alto-koi-junior-customer-engineer.md) | Customer Engineer - Contractor (junior) | not-submitted | - |
 | ″ | [SAP](../applications/sap-software-eng-intern-gateway.md) | Software Eng. Intern (Gateway) | not-submitted | - |
-| ″ | [Thinkz (Spora)](../applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | not-submitted | - |
 | ″ | [Amazon](../applications/amazon-software-dev-engineer-intern-haifa.md) | 2026 Software Dev Engineer Intern - Haifa, Israel (3147202) | rejected | 2026-07-23 |
 | ″ | [ChargeAfter](../applications/chargeafter-integration-engineer-intern.md) | Integration Engineer Intern - Operations Group | rejected | 2026-08-17 |
 | ″ | [Fullpath](../applications/fullpath-junior-backend-engineer.md) | Junior Backend Engineer | rejected | 2026-07-21 |

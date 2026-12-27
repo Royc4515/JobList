@@ -26,6 +26,8 @@ What changes per version (everything else is copied from the base file as-is):
 - optionally ("no_grad_year") EDUCATION reads "2024 - present" instead of "2024 - 2028 (expected)"
   (Roy, 2026-12-26: leave out a detail that could disqualify him when the posting or form does not
   ask for it on the CV; a form that does ask always gets the true date, February 2028);
+- optionally ("keep_teaching") the teaching line stays although a coursework line was added; the removed
+  availability line makes the room;
 - optionally ("java_project") the Arkanoid line (Java 17) goes in and Sommelier Bot comes out.
 Otherwise the graduation year is 2028 (Roy finishes in February 2028).
 
@@ -242,6 +244,21 @@ VARIANTS = {
     "Begun_AI": {"focus": "AI developer building LLM agents, MCP servers and developer tools, working across "
                           "several models.",
                  "no_availability": True, "no_grad_year": True},
+    # 2026-12-27: Thinkz (Spora) Junior Full-Stack Engineer. The posting picks people by working apps built with
+    # AI end to end, backend emphasis; webhooks are real (the Telegram bot), so the line may name them.
+    # Node.js and Python lead the stack line because the posting names those two; same list, other order.
+    "Spora_FullStack": {"focus": "Full-stack developer building working AI apps end to end, from APIs and "
+                                 "webhooks to the UI.",
+                        "stack": "Node.js, Python, TypeScript, JavaScript, React, Supabase, MongoDB, Java and "
+                                 "C/C++.",
+                        "no_availability": True, "no_grad_year": True},
+    # 2026-12-27: Palo Alto Networks (Koi) Customer Engineer, contractor. Root cause, internal tools and scripts;
+    # Linux coursework stands in for the infrastructure basics (ASP next to OS broke the line). The teaching line stays:
+    # the role explains technical things to semi-technical people.
+    "PaloAlto_Koi": {"focus": "Developer who debugs to the root cause and builds tools and automation in Python "
+                              "and Node.js.",
+                     "courses": ["DS", "OS"], "keep_teaching": True,
+                     "no_availability": True, "no_grad_year": True},
 }
 
 
@@ -297,6 +314,12 @@ def build(base, spec):
     plain = find(P, "Native English and Hebrew")  # a one-run, non-bold body line
     # Each added line costs one: drop the least job-relevant summary lines to stay on one page.
     extra = bool(spec.get("courses")) + bool(spec.get("neuro"))
+    if spec.get("keep_teaching"):
+        # don't touch / only safe together with no_availability: that removed line pays for the coursework line,
+        # otherwise the CV spills to a second page
+        if not spec.get("no_availability") or extra > 1:
+            raise SystemExit("keep_teaching needs no_availability and at most one added line")
+        extra = 0
     for needle in ["Experienced in teaching", "Excellent interpersonal skills"][:extra]:
         p = find(P, needle)
         p._p.getparent().remove(p._p)

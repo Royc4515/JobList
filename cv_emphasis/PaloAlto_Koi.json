@@ -1,0 +1,54 @@
+[
+ {
+  "phrase": "debugs to the root cause",
+  "level": "strong",
+  "why": "the core of the role is owning bugs to their cause; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "tools and automation",
+  "level": "soft",
+  "why": "internal tools and scripts are a named duty; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "Experienced in teaching",
+  "level": "soft",
+  "why": "the role explains technical things to field teams; critique: a claim, soft only"
+ },
+ {
+  "phrase": "Native English",
+  "level": "soft",
+  "why": "strong English is required; critique: short and factual, soft"
+ },
+ {
+  "phrase": "Linux",
+  "level": "soft",
+  "why": "infrastructure basics are preferred; critique: coursework, so soft and one word"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "a live product with real users to support; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "tooling built around a product; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "fast triage",
+  "level": "soft",
+  "why": "the role leads triage of urgent issues; critique: next to a bold label, soft"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "responsibility and coordination across teams; critique: the bold label is a different phrase, no stacking"
+ },
+ {
+  "phrase": "Tests, CI and Docker",
+  "level": "soft",
+  "why": "safe deployment of fixes is a named duty; critique: soft, own projects only"
+ }
+]

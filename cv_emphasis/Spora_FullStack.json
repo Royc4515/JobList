@@ -1,0 +1,49 @@
+[
+ {
+  "phrase": "Full-stack developer",
+  "level": "strong",
+  "why": "role identity, matches the job title; critique: strong costs width, line break re-checked"
+ },
+ {
+  "phrase": "end to end",
+  "level": "soft",
+  "why": "the posting's first requirement is working apps made end to end; critique: same line as the strong phrase, so soft"
+ },
+ {
+  "phrase": "guardrails",
+  "level": "soft",
+  "why": "shows AI output is checked, not trusted; critique: one word, soft"
+ },
+ {
+  "phrase": "1,500+ page views",
+  "level": "strong",
+  "grow": 1,
+  "why": "real users on a live app; critique: number with its noun, +0.5pt only"
+ },
+ {
+  "phrase": "its own MCP server",
+  "level": "soft",
+  "why": "integration work around a real app; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "agentic AI",
+  "level": "soft",
+  "why": "an agent over live personal data, close to a home that answers questions; critique: soft next to the bold link"
+ },
+ {
+  "phrase": "12 to 30+ people",
+  "level": "strong",
+  "grow": 1,
+  "why": "ownership for a junior hire; critique: the bold label is a different phrase, no stacking"
+ },
+ {
+  "phrase": "Node.js, Python",
+  "level": "soft",
+  "why": "the two backend languages the posting names; critique: start of the stack line, soft only"
+ },
+ {
+  "phrase": "Claude Code, AI agents, MCP and LLM APIs",
+  "level": "soft",
+  "why": "the posting asks for good code out of AI, fast; critique: soft keeps the skills block calm"
+ }
+]
