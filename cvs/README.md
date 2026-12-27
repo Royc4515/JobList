@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**73 CV files across 111 applications.**
+**73 CV files across 114 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -110,7 +110,10 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | ″ | [מערך הדיגיטל הלאומי](../applications/national-digital-agency-design-system-student.md) | סטודנט/ית מפתח/ת Design System | submitted | 2026-06-24 |
 | ″ | [AI Practi (פרקטי AI)](../applications/ai-practi-full-stack-developer.md) | Full Stack Developer (junior) | not-submitted | - |
 | ″ | [Amazon (Annapurna Labs)](../applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | not-submitted | - |
+| ″ | [Morphisec](../applications/morphisec-junior-backend-developer.md) | Junior Backend Developer | not-submitted | - |
+| ″ | [Palo Alto Networks (Koi)](../applications/palo-alto-koi-junior-customer-engineer.md) | Customer Engineer - Contractor (junior) | not-submitted | - |
 | ″ | [SAP](../applications/sap-software-eng-intern-gateway.md) | Software Eng. Intern (Gateway) | not-submitted | - |
+| ″ | [Thinkz (Spora)](../applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | not-submitted | - |
 | ″ | [Amazon](../applications/amazon-software-dev-engineer-intern-haifa.md) | 2026 Software Dev Engineer Intern - Haifa, Israel (3147202) | rejected | 2026-07-23 |
 | ″ | [ChargeAfter](../applications/chargeafter-integration-engineer-intern.md) | Integration Engineer Intern - Operations Group | rejected | 2026-08-17 |
 | ″ | [Fullpath](../applications/fullpath-junior-backend-engineer.md) | Junior Backend Engineer | rejected | 2026-07-21 |
