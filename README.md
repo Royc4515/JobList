@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**114 applications** — **3** Interview · **4** In review · **43** Submitted · **20** Not submitted · **38** Rejected · **6** Dropped
+**114 applications** — **2** Interview · **5** In review · **43** Submitted · **20** Not submitted · **38** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
 - 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
 - 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
 - 2026-12-27 14:05 | claude-thread | next-interview: call screen reordered around the answers Roy rehearsed in the mock interview, numbers checked against the repos; his weekly hours are only on the private page | Open: one Aside example where another model won | Next: Roy takes the Begun call, then a debrief
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 13:38 | claude-thread | next-interview: second AI code bug (nechita-raka 740c604, course credit points), story and cue card, asked by Roy | Open: how Roy noticed the two bugs; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:35 | claude-thread | next-interview: the leet-for-berger bug explained in simple Hebrew (story) and a plainer cue card, asked by Roy | Open: how Roy noticed the bug; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:35 | claude-thread | next-interview call aid: cue card "When AI got my code wrong" (leet-for-berger 7a88055, signed-in Submit), asked by Roy in the mock interview; the chatbot card is kept beside it | Open: Roy's own three lines | Next: Roy takes the Begun call
-- 2026-12-27 13:32 | claude-thread | next-interview call aid: cue card "When AI got it wrong" (Nechita Raka chat, numbers from management/simulations), asked by Roy in the mock interview | Open: Roy's own three lines | Next: Roy takes the Begun call
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -73,13 +73,13 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 ## Pipeline
 
-### 💬 Interview (3)
+### 💬 Interview (2)
 - [AiweOn — AI Builder (AI agents and automations for businesses)](applications/aiweon-ai-builder.md)
-- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [MyPAS — AI Developer (junior, AI agents and automations)](applications/mypas-ai-developer.md)
 
-### 🔎 In review (4)
+### 🔎 In review (5)
 - [Amazon Web Services (AWS) — Associate Solutions Architect Internship 2027](applications/aws-associate-solutions-architect-intern-2027.md)
+- [Begun (formerly Ethos) — AI Engineer, AI-native developer panel ($200/hr)](applications/begun-ai-engineer-developer-panel.md)
 - [Emerson — Machine Learning Engineer Intern (Holon, 26015700)](applications/emerson-machine-learning-engineer-intern.md)
 - [Google — Part-Time Software Engineering BS/MS Intern, 2027](applications/google-part-time-swe-intern-2027.md)
 - [Millennium — 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)](applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md)
@@ -234,7 +234,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Synopsys](applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | 📝 Not submitted | 12 | — | 2026-12-27 |
 | [Thinkz (Spora)](applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | 📝 Not submitted | 28 | — | — |
 | [Unknown (hiring post by Yakir Peretz)](applications/yakir-peretz-student-app-developer.md) | CS student / junior developer - new app from scratch | 📝 Not submitted | 25 | — | — |
-| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 💬 Interview | 26 | 2026-12-27 | 2027-01-10 |
+| [Begun (formerly Ethos)](applications/begun-ai-engineer-developer-panel.md) | AI Engineer, AI-native developer panel ($200/hr) | 🔎 In review | 26 | 2026-12-27 | 2027-01-10 |
 | [ServiceNow](applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | 📤 Submitted | gated | 2026-12-27 | 2027-01-10 |
 | [NVIDIA](applications/nvidia-security-networking-research-student-ai.md) | Security and Networking Research Student, Data Science and AI (JR2030858) | 📤 Submitted | 24 | 2026-12-23 | 2027-01-06 |
 | [NVIDIA](applications/nvidia-software-verification-student-networking.md) | Software Verification Student, Networking (JR2030035) | 📤 Submitted | 21 | 2026-12-23 | 2027-01-06 |
