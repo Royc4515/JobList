@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-28 06:19 | claude-thread | Begun: account checked at Roy's ask in chat, both applications at stage Review, status stays in-review; three suggested matches are the same panel, none marked | Open: whether Roy wants Full Stack Engineer marked as Interested; the interview debrief | Next: wait for Begun's answer
 - 2026-12-28 06:20 | claude-coordinator | monday.com Associate Product Builder: submitted -> rejected, per the Gmail mail of 21.12 14:14 that was missed until now | Open: none | Next: none for this role
 - 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
 - 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 14:05 | claude-thread | next-interview: call screen reordered around the answers Roy rehearsed in the mock interview, numbers checked against the repos; his weekly hours are only on the private page | Open: one Aside example where another model won | Next: Roy takes the Begun call, then a debrief
 - 2026-12-27 13:40 | claude-thread | next-interview: third AI code bug (gemini-sommelier-bot 84c7137, fixed in 61a1668, dates one day early), story and cue card, asked by Roy | Open: how Roy noticed the bugs; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:38 | claude-thread | next-interview: second AI code bug (nechita-raka 740c604, course credit points), story and cue card, asked by Roy | Open: how Roy noticed the two bugs; his own three lines | Next: Roy takes the Begun call
-- 2026-12-27 13:35 | claude-thread | next-interview: the leet-for-berger bug explained in simple Hebrew (story) and a plainer cue card, asked by Roy | Open: how Roy noticed the bug; his own three lines | Next: Roy takes the Begun call
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
