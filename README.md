@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-28 19:08 | claude-coordinator | Linx Security: new lead Roy Itzhaky from a LinkedIn hiring post Roy sent; no student role, the three roles read ask for 6+ years | Open: whether Roy sent the message | Next: Roy sends it, then status contacted
 - 2026-12-28 06:23 | claude-thread | Begun: Roy decided not to mark the last two titles of the panel (Roy in chat); nothing pressed | Open: the interview debrief from Roy | Next: wait for Begun's answer
 - 2026-12-28 06:21 | claude-thread | Begun: Full Stack Engineer marked Interested at Roy's word in chat; now in Review with the other two, no second interview asked; status stays in-review | Open: the interview debrief from Roy | Next: wait for Begun's answer, follow up 2027-01-10 if silent
 - 2026-12-28 06:19 | claude-thread | Begun: account checked at Roy's ask in chat, both applications at stage Review, status stays in-review; three suggested matches are the same panel, none marked | Open: whether Roy wants Full Stack Engineer marked as Interested; the interview debrief | Next: wait for Begun's answer
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
 - 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
 - 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
-- 2026-12-27 14:05 | claude-thread | next-interview: call screen reordered around the answers Roy rehearsed in the mock interview, numbers checked against the repos; his weekly hours are only on the private page | Open: one Aside example where another model won | Next: Roy takes the Begun call, then a debrief
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -320,7 +320,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 
 ## Networking leads
 
-**22 leads** — **2** Responded · **4** Referred · **1** Intro requested · **6** Contacted · **8** To contact
+**23 leads** — **2** Responded · **4** Referred · **1** Intro requested · **6** Contacted · **9** To contact
 
 | Company | Contact | Connection | Target role | Status | Follow-up |
 | --- | --- | --- | --- | --- | --- |
@@ -343,6 +343,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [mpathic.ai](leads/mpathic-ai.md) | — | cold | None open (no student/intern roles) | 🔵 To contact | — |
 | [—](leads/network-map.md) | — | — | — | 🔵 To contact | — |
 | [Prologic (recruitment / placement)](leads/nicol-slovodniak-prologic.md) | Nicol Slovodniak, Talent Acquisition Specialist | recruiter | Student developer / AI / full stack roles at Prologic's clients | 🔵 To contact | — |
+| [Linx Security](leads/roy-itzhaky-linx-security.md) | Roy Itzhaky (CTO Office, 2nd-degree on LinkedIn) | cold | Student position (AI / backend / full-stack), none posted | 🔵 To contact | — |
 | [SAP](leads/sap-noam-community.md) | Noam | inside | Student DevOps | 🔵 To contact | — |
 | [SAP](leads/sap-oriyah-community.md) | Oriyah | inside | Software Eng. Intern (Gateway) | 🔵 To contact | — |
 | [AiweOn (AI + marketing agency, since 2007)](leads/aiweon-recruiting-bot.md) | AiweOn recruiting bot on WhatsApp (business account, joined 2026-01) | recruiter | AI builder (role, scope and pay not stated yet) | interview | — |
