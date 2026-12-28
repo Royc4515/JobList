@@ -29,7 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
-- 2026-12-29 02:10 | claude-thread | Alta AI Engineer: form fields read on the live page, CV confirmed as is, video outline and link file prepared outside the repo (public repo) | Open: whether the form registers for the 5.1 workshop | Next: Roy records and submits; status changes only on his word or a confirmation mail
+- 2026-12-29 01:54 | claude-thread | Alta AI Engineer: form fields read on the live page, CV confirmed as is, video outline and link file prepared outside the repo (public repo) | Open: whether the form registers for the 5.1 workshop | Next: Roy records and submits; status changes only on his word or a confirmation mail
 - 2026-12-29 01:50 | claude-coordinator | Alta AI Engineer added as not-submitted, from the post and job link Roy sent; CV chosen: Roy_Carmelli_CV_SoluGen_GenAI.pdf | Open: scope, student fit, whether this form registers for the 5.1 workshop | Next: Roy records the project video and submits
 - 2026-12-28 19:08 | claude-coordinator | Linx Security: new lead Roy Itzhaky from a LinkedIn hiring post Roy sent; no student role, the three roles read ask for 6+ years | Open: whether Roy sent the message | Next: Roy sends it, then status contacted
 - 2026-12-28 06:23 | claude-thread | Begun: Roy decided not to mark the last two titles of the panel (Roy in chat); nothing pressed | Open: the interview debrief from Roy | Next: wait for Begun's answer
