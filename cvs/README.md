@@ -10,7 +10,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 - **`Roy_Carmelli_CV_General.pdf`:** the June base that roles marked `General` actually received. Never overwrite it.
 - **Tailored CVs:** `Roy_Carmelli_CV_<Variant>.pdf`, built with `scripts/tailor_cv.py` + `scripts/style_cv.py`; emphasis choices in `cv_emphasis/<Variant>.json`.
 
-**75 CV files across 114 applications.**
+**75 CV files across 115 applications.**
 
 | CV file | Company | Role | Status | Applied |
 | --- | --- | --- | --- | --- |
@@ -95,6 +95,7 @@ Every PDF sits in this folder under the exact name the application's `cv_version
 | [`Roy_Carmelli_CV_ServiceNow_SDE.pdf`](Roy_Carmelli_CV_ServiceNow_SDE.pdf) | [ServiceNow](../applications/servicenow-associate-software-development-engineer-intern.md) | Associate Software Development Engineer Intern (JBR0002611) | submitted | 2026-12-27 |
 | [`Roy_Carmelli_CV_SkyGini.pdf`](Roy_Carmelli_CV_SkyGini.pdf) | [SkyGini](../applications/skygini-ai-native-junior-software-engineer.md) | AI-Native Junior Software Engineer | rejected | 2026-11-30 |
 | [`Roy_Carmelli_CV_SoluGen_GenAI.pdf`](Roy_Carmelli_CV_SoluGen_GenAI.pdf) | [SoluGen AI (likely; Adir Oren is its CEO)](../applications/solugen-ai-junior-generative-ai-developer.md) | Junior Generative AI Developer | submitted | 2026-12-21 |
+| ″ | [Alta](../applications/alta-ai-engineer.md) | AI Engineer | not-submitted | - |
 | [`Roy_Carmelli_CV_Spora_FullStack.pdf`](Roy_Carmelli_CV_Spora_FullStack.pdf) | [Thinkz (Spora)](../applications/thinkz-spora-junior-full-stack-engineer.md) | Junior Full-Stack Engineer | not-submitted | - |
 | [`Roy_Carmelli_CV_Synopsys_AE.pdf`](Roy_Carmelli_CV_Synopsys_AE.pdf) | [Synopsys](../applications/synopsys-application-engineering-intern.md) | Application Engineering Internship (20208) | not-submitted | - |
 | [`Roy_Carmelli_CV_TASC.pdf`](Roy_Carmelli_CV_TASC.pdf) | [TASC](../applications/tasc-ai-adoption-specialist.md) | AI Adoption Specialist | submitted | 2026-12-01 |

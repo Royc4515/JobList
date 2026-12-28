@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**114 applications** — **2** Interview · **5** In review · **42** Submitted · **20** Not submitted · **39** Rejected · **6** Dropped
+**115 applications** — **2** Interview · **5** In review · **42** Submitted · **21** Not submitted · **39** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-29 01:50 | claude-coordinator | Alta AI Engineer added as not-submitted, from the post and job link Roy sent; CV chosen: Roy_Carmelli_CV_SoluGen_GenAI.pdf | Open: scope, student fit, whether this form registers for the 5.1 workshop | Next: Roy records the project video and submits
 - 2026-12-28 19:08 | claude-coordinator | Linx Security: new lead Roy Itzhaky from a LinkedIn hiring post Roy sent; no student role, the three roles read ask for 6+ years | Open: whether Roy sent the message | Next: Roy sends it, then status contacted
 - 2026-12-28 06:23 | claude-thread | Begun: Roy decided not to mark the last two titles of the panel (Roy in chat); nothing pressed | Open: the interview debrief from Roy | Next: wait for Begun's answer
 - 2026-12-28 06:21 | claude-thread | Begun: Full Stack Engineer marked Interested at Roy's word in chat; now in Review with the other two, no second interview asked; status stays in-review | Open: the interview debrief from Roy | Next: wait for Begun's answer, follow up 2027-01-10 if silent
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-28 06:20 | claude-coordinator | monday.com Associate Product Builder: submitted -> rejected, per the Gmail mail of 21.12 14:14 that was missed until now | Open: none | Next: none for this role
 - 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
 - 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
-- 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -47,14 +47,15 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 1. **30** [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md) · role 7 · stack 9 · gates 9 · path 5 — Paid to keep building one of Roy's own GitHub projects with a terminal AI coding assistant and pick the better AI answers; code stays his; needs a substantial own project (Fit Check / Leet-for-Berger qualify); side income, not a replacement for a student role
 2. **28** [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md) · role 9 · stack 9 · gates 4 · path 6 — Junior full stack at a small AI company - Python backend, React, SQL/Postgres/Redis, Claude Code / Cursor; the CTO screens on how you think with AI, not years; gate is full time with immediate start
 3. **28** [Thinkz (Spora) — Junior Full-Stack Engineer](applications/thinkz-spora-junior-full-stack-engineer.md) · role 9 · stack 8 · gates 6 · path 5 — Asks for working apps built end to end with AI, and own projects count as experience; full-time is the obstacle
-4. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
-5. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
-6. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
-7. **23** [Intuit — BackEnd Engineer Intern - Trust & Safety (25630)](applications/intuit-backend-engineer-intern-trust-safety.md) · role 8 · stack 5 · gates 8 · path 2 — Backend role for a student with about one year left, Petah Tikva; proficient Java is a must-have and Roy's lighter language; cold big-brand ATS
-8. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
-9. **20** [Morphisec — Junior Backend Developer](applications/morphisec-junior-backend-developer.md) · role 7 · stack 4 · gates 4 · path 5 — Requires hands-on Java and Spring Boot, which Roy does not have; full-time in Be'er Sheva
-10. **20** [Palo Alto Networks (Koi) — Customer Engineer - Contractor (junior)](applications/palo-alto-koi-junior-customer-engineer.md) · role 5 · stack 6 · gates 6 · path 3 — 0-2 years, personal projects count; debugging, internal tools and scripts next to the Koi engineering team; contractor and hours unknown
-11. **12** [Synopsys — Application Engineering Internship (20208)](applications/synopsys-application-engineering-intern.md) · role 3 · stack 4 · gates 3 · path 2 — EDA verification support with AI/agentic tools; SystemVerilog/UVM familiarity is required and missing; full-time in the office during the semester; cold ATS
+4. **27** [Alta — AI Engineer](applications/alta-ai-engineer.md) · role 9 · stack 7 · gates 6 · path 5 — Builds multi-agent systems in TypeScript or Python and judges by a project video; B.Sc. asked, scope and student fit not stated
+5. **25** [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md) · role 7 · stack 6 · gates 6 · path 6 — Estimated from the post only - student/junior dev building a new app from scratch; company, stack, location and scope not stated; direct DM to the poster
+6. **25** [Qualcomm — FY27 Intern - System Integration (Hod Hasharon)](applications/qualcomm-fy27-intern-system-integration-hod-hasharon.md) · role 6 · stack 8 · gates 8 · path 3 — System integration intern, support/IT track and Tier 2 integration; Python automation, CI and AI model testing match Roy's projects; Hod Hasharon commute
+7. **23** [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md) · role 4 · stack 6 · gates 7 · path 6 — Low-level C/SRD networking in Haifa, no hybrid stated; studies gate passes (2+ semesters); Omer Barda referral already spent on MLIL; maybe
+8. **23** [Intuit — BackEnd Engineer Intern - Trust & Safety (25630)](applications/intuit-backend-engineer-intern-trust-safety.md) · role 8 · stack 5 · gates 8 · path 2 — Backend role for a student with about one year left, Petah Tikva; proficient Java is a must-have and Roy's lighter language; cold big-brand ATS
+9. **22** [Qualcomm — FY27 Intern - Software Engineering, Platform Engineering / DevOps (Ramat Gan)](applications/qualcomm-fy27-intern-platform-engineering-devops-ramat-gan.md) · role 5 · stack 6 · gates 8 · path 3 — Platform/DevOps intern, support/IT track; Python, Bash, Linux, Git required and Roy has them; AWS, Docker, K8s, Terraform are advantages only; 3 semesters left passes; 85+ average is a verify (85.09 vs transcript)
+10. **20** [Morphisec — Junior Backend Developer](applications/morphisec-junior-backend-developer.md) · role 7 · stack 4 · gates 4 · path 5 — Requires hands-on Java and Spring Boot, which Roy does not have; full-time in Be'er Sheva
+11. **20** [Palo Alto Networks (Koi) — Customer Engineer - Contractor (junior)](applications/palo-alto-koi-junior-customer-engineer.md) · role 5 · stack 6 · gates 6 · path 3 — 0-2 years, personal projects count; debugging, internal tools and scripts next to the Koi engineering team; contractor and hours unknown
+12. **12** [Synopsys — Application Engineering Internship (20208)](applications/synopsys-application-engineering-intern.md) · role 3 · stack 4 · gates 3 · path 2 — EDA verification support with AI/agentic tools; SystemVerilog/UVM familiarity is required and missing; full-time in the office during the semester; cold ATS
 
 **Gated out (5)** - a hard gate failed; close or drop:
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md) · role 4 · stack 6 · gates 0 · path 3 — CAD/EDA tool support student, support/IT track; Python, C/C++, Linux and AI tools fit; Tcl, SQL Server, Power BI and EDA tools are new; asks 2 years left so the gate fails
@@ -128,10 +129,11 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Wearable Devices — Software Developer Student (Position #1007)](applications/wearable-devices-software-developer-student-1007.md)
 - [מערך הדיגיטל הלאומי — סטודנט/ית מפתח/ת Design System](applications/national-digital-agency-design-system-student.md)
 
-### 📝 Not submitted (20)
+### 📝 Not submitted (21)
 - [abra (professional services) — AI & Automation Student](applications/abra-ai-automation-student.md)
 - [AI Practi (פרקטי AI) — Full Stack Developer (junior)](applications/ai-practi-full-stack-developer.md)
 - [Alignerr — Software Engineer - Project Creation (freelance)](applications/alignerr-software-engineer-project-creation.md)
+- [Alta — AI Engineer](applications/alta-ai-engineer.md)
 - [Altera — CAD Support - Student (R03490)](applications/altera-cad-support-student-tlv.md)
 - [Amazon (Annapurna Labs) — Software Development Student, AWS Annapurna Labs (Haifa)](applications/amazon-software-development-student-annapurna-haifa.md)
 - [Holosis — Health Data Collection](applications/holosis-health-data-collection.md)
@@ -207,6 +209,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [AI Practi (פרקטי AI)](applications/ai-practi-full-stack-developer.md) | Full Stack Developer (junior) | 📝 Not submitted | 28 | — | — |
 | [AiweOn](applications/aiweon-ai-builder.md) | AI Builder (AI agents and automations for businesses) | 💬 Interview | 28 | — | 2026-12-20 |
 | [Alignerr](applications/alignerr-software-engineer-project-creation.md) | Software Engineer - Project Creation (freelance) | 📝 Not submitted | 30 | — | — |
+| [Alta](applications/alta-ai-engineer.md) | AI Engineer | 📝 Not submitted | 27 | — | 2027-01-03 |
 | [Altera](applications/altera-cad-support-student-tlv.md) | CAD Support - Student (R03490) | 📝 Not submitted | gated | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-software-development-student-annapurna-haifa.md) | Software Development Student, AWS Annapurna Labs (Haifa) | 📝 Not submitted | 23 | — | — |
 | [Amazon (Annapurna Labs)](applications/amazon-sw-dev-student-mlil-integration-validation.md) | Software Development Student, MLIL - Integration Validation | 🚫 Dropped | 30 | — | — |
