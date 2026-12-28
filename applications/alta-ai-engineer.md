@@ -12,7 +12,7 @@ jd_link: https://careers.altahq.com/?gh_jid=4921110101
 cv_version: Roy_Carmelli_CV_SoluGen_GenAI.pdf
 contact:
 follow_up: 2027-01-03
-next_step: Roy records a short video on one AI project (suggested - Sommelier Bot) and submits the form before the 5.1 workshop
+next_step: Roy records the Sommelier Bot video (script and form answers are ready), puts its link in the upload file and submits before the 5.1 workshop
 gmail: לא נשלח עדיין
 fit_role: 9
 fit_stack: 7
@@ -39,3 +39,6 @@ AI agents, RAG, LLM APIs, tools, Python, MCP.
 2026-12-29 - Roy sent the post and the job link. Post: 2 AI Engineers, hiring by a practical workshop on 5 January 10:00-15:00 at Alta's Tel Aviv office (source: Roy in chat).
 2026-12-29 - The form requires a link to a video presenting an AI project; its upload field takes pdf, doc, docx, txt or rtf only (source: careers page).
 2026-12-29 - Advised to apply with the existing GenAI CV. Nothing submitted yet (source: claude-coordinator).
+2026-12-29 - Form read again on the live page: required are first name, last name, email, country, phone and the video item; CV and LinkedIn are optional. The video item is a file upload, so the link goes inside a small docx (source: careers page).
+2026-12-29 - CV checked against the posting: Roy_Carmelli_CV_SoluGen_GenAI.pdf stays as is. The posting's missing pieces (CRM integrations, Datadog / Mixpanel) are things Roy has not done, so a new version would add nothing true (source: claude-thread).
+2026-12-29 - Video outline, form answers and the link file are ready in Roy's private files, not in this public repo. Nothing submitted (source: claude-thread).

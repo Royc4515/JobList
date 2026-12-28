@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-29 02:10 | claude-thread | Alta AI Engineer: form fields read on the live page, CV confirmed as is, video outline and link file prepared outside the repo (public repo) | Open: whether the form registers for the 5.1 workshop | Next: Roy records and submits; status changes only on his word or a confirmation mail
 - 2026-12-29 01:50 | claude-coordinator | Alta AI Engineer added as not-submitted, from the post and job link Roy sent; CV chosen: Roy_Carmelli_CV_SoluGen_GenAI.pdf | Open: scope, student fit, whether this form registers for the 5.1 workshop | Next: Roy records the project video and submits
 - 2026-12-28 19:08 | claude-coordinator | Linx Security: new lead Roy Itzhaky from a LinkedIn hiring post Roy sent; no student role, the three roles read ask for 6+ years | Open: whether Roy sent the message | Next: Roy sends it, then status contacted
 - 2026-12-28 06:23 | claude-thread | Begun: Roy decided not to mark the last two titles of the panel (Roy in chat); nothing pressed | Open: the interview debrief from Roy | Next: wait for Begun's answer
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-28 06:19 | claude-thread | Begun: account checked at Roy's ask in chat, both applications at stage Review, status stays in-review; three suggested matches are the same panel, none marked | Open: whether Roy wants Full Stack Engineer marked as Interested; the interview debrief | Next: wait for Begun's answer
 - 2026-12-28 06:20 | claude-coordinator | monday.com Associate Product Builder: submitted -> rejected, per the Gmail mail of 21.12 14:14 that was missed until now | Open: none | Next: none for this role
 - 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
-- 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
