@@ -20,7 +20,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 <!-- DASHBOARD:START -->
 
-**114 applications** — **2** Interview · **5** In review · **43** Submitted · **20** Not submitted · **38** Rejected · **6** Dropped
+**114 applications** — **2** Interview · **5** In review · **42** Submitted · **20** Not submitted · **39** Rejected · **6** Dropped
 
 ## Questions for Roy (2)
 
@@ -29,6 +29,7 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 
 ## Latest activity
 
+- 2026-12-28 06:20 | claude-coordinator | monday.com Associate Product Builder: submitted -> rejected, per the Gmail mail of 21.12 14:14 that was missed until now | Open: none | Next: none for this role
 - 2026-12-27 14:50 | claude-thread | Begun interview -> in-review, interview done per Gmail 14:37; three suggested titles are the same panel | Open: Roy's account of the call for the debrief | Next: wait for Begun's answer
 - 2026-12-27 14:30 | claude-thread | dashboard: shared page "waiting" synced with the repo at Roy's ask in chat; template brought up to the published code (private drafts), new keys public_company and share: no, details of 4 applications copied back from the page, 21 CVs added to its download data | Open: abra (page said sent by the general form 14.12, repo has no proof) | Next: Roy confirms abra
 - 2026-12-27 14:20 | claude-thread | CVs synced at Roy's ask in chat: cvs/Roy_Carmelli_CV.pdf was still the 18.12 file (2-3 days a week), replaced with the 22.12 base from the CV page (only the availability line differs); 11 newer CVs added to the CV page and the Emerson names there aligned with cvs/. New scripts/build_cv_page.py builds the page from cvs/ | Open: the shared open-applications page is from 17.12 and waits for Roy's OK | Next: rebuild the CV page with every new CV
@@ -36,7 +37,6 @@ and commit. The dashboard below is auto-generated — edit the files, not this b
 - 2026-12-27 13:40 | claude-thread | next-interview: third AI code bug (gemini-sommelier-bot 84c7137, fixed in 61a1668, dates one day early), story and cue card, asked by Roy | Open: how Roy noticed the bugs; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:38 | claude-thread | next-interview: second AI code bug (nechita-raka 740c604, course credit points), story and cue card, asked by Roy | Open: how Roy noticed the two bugs; his own three lines | Next: Roy takes the Begun call
 - 2026-12-27 13:35 | claude-thread | next-interview: the leet-for-berger bug explained in simple Hebrew (story) and a plainer cue card, asked by Roy | Open: how Roy noticed the bug; his own three lines | Next: Roy takes the Begun call
-- 2026-12-27 13:35 | claude-thread | next-interview call aid: cue card "When AI got my code wrong" (leet-for-berger 7a88055, signed-in Submit), asked by Roy in the mock interview; the chatbot card is kept beside it | Open: Roy's own three lines | Next: Roy takes the Begun call
 
 Full log: [`ACTIVITY.md`](ACTIVITY.md).
 
@@ -84,7 +84,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Google — Part-Time Software Engineering BS/MS Intern, 2027](applications/google-part-time-swe-intern-2027.md)
 - [Millennium — 2027 Applied AI Engineer Intern, Tel Aviv (REQ-30173)](applications/millennium-applied-ai-engineer-intern-2027-tel-aviv.md)
 
-### 📤 Submitted (43)
+### 📤 Submitted (42)
 - [AI6Labs (Wearable Devices) — AI Engineer Student](applications/ai6labs-ai-engineer-student.md)
 - [Alignerr — Software Engineer (AI Training) - freelance](applications/alignerr-software-engineer-ai-training.md)
 - [Altera — Engineering Compute Student (R03491)](applications/altera-engineering-compute-student.md)
@@ -112,7 +112,6 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Mobileye — Operating System Architecture Student](applications/mobileye-os-architecture-student-haifa.md)
 - [Mobileye — Python Developer - Student Position (Road algorithm team)](applications/mobileye-python-developer-student-jerusalem.md)
 - [Mobileye — Software Engineer Student Position](applications/mobileye-software-engineer-student.md)
-- [monday.com — Associate Product Builder - monday agents](applications/monday-associate-product-builder-monday-agents.md)
 - [Monticello (MONTICELLOAM) — AI Engineer (new Israel office)](applications/monticello-ai-engineer.md)
 - [NVIDIA — Security and Networking Research Student, Data Science and AI (JR2030858)](applications/nvidia-security-networking-research-student-ai.md)
 - [NVIDIA — Software Engineering Student - DPU BMC Development (JR2028974)](applications/nvidia-software-engineering-student-dpu-bmc.md)
@@ -151,7 +150,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Thinkz (Spora) — Junior Full-Stack Engineer](applications/thinkz-spora-junior-full-stack-engineer.md)
 - [Unknown (hiring post by Yakir Peretz) — CS student / junior developer - new app from scratch](applications/yakir-peretz-student-app-developer.md)
 
-### ❌ Rejected (38)
+### ❌ Rejected (39)
 - [Amazon — 2027 Software Dev Engineer Intern - Tel Aviv (10592104) / Haifa (10592105)](applications/amazon-sde-intern-2027-haifa.md)
 - [Amazon — 2026 Software Dev Engineer Intern - Haifa, Israel (3147202)](applications/amazon-software-dev-engineer-intern-haifa.md)
 - [Artlist — Junior Full Stack Developer (Payment Team, Growth Group)](applications/artlist-junior-full-stack-developer.md)
@@ -172,6 +171,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 - [Mobileye — Algorithm Developer Student](applications/mobileye-algorithm-developer-student.md)
 - [Mobileye — Algorithm SW Developer Student - Calibration Team](applications/mobileye-algorithm-sw-developer-student-calibration.md)
 - [Mobileye — Software CI and Automation Student (EPG CI team)](applications/mobileye-software-ci-automation-student.md)
+- [monday.com — Associate Product Builder - monday agents](applications/monday-associate-product-builder-monday-agents.md)
 - [NiCE — DevOps Student (Associate DevOps Engineer, CSA team)](applications/nice-devops-student.md)
 - [NVIDIA — DevOps Student (JR2021263)](applications/nvidia-devops-student-jr2021263.md)
 - [Red Hat — Software Engineering Intern - Ecosystem Engineering (Special Projects) R-055020](applications/redhat-software-engineering-intern-ecosystem.md)
@@ -244,7 +244,7 @@ Not-submitted roles ranked by fit score out of 40 (rubric in [`PROFILE.md`](PROF
 | [Arm](applications/arm-gpu-software-engineering-intern-product-integration.md) | GPU Software Engineering Intern - Product Integration (Job ID 2026-17992) | 📤 Submitted | — | 2026-12-14 | 2026-12-28 |
 | [Qualcomm](applications/qualcomm-fy27-software-engineering-intern-ramat-gan-3100711.md) | FY27 Intern - Software Engineering Intern - Ramat Gan (3100711) | 📤 Submitted | — | 2026-12-14 | 2026-12-28 |
 | [Cover](applications/cover-junior-full-stack-developer.md) | Junior Full-Stack Developer | ❌ Rejected | — | 2026-12-13 | — |
-| [monday.com](applications/monday-associate-product-builder-monday-agents.md) | Associate Product Builder - monday agents | 📤 Submitted | — | 2026-12-13 | 2026-12-27 |
+| [monday.com](applications/monday-associate-product-builder-monday-agents.md) | Associate Product Builder - monday agents | ❌ Rejected | — | 2026-12-13 | 2026-12-27 |
 | [Wearable Devices](applications/wearable-devices-software-developer-student-1007.md) | Software Developer Student (Position #1007) | 📤 Submitted | — | 2026-12-13 | 2026-12-27 |
 | [Amazon Web Services (AWS)](applications/aws-associate-solutions-architect-intern-2027.md) | Associate Solutions Architect Internship 2027 | 🔎 In review | 27 | 2026-12-01 | 2026-12-15 |
 | [Linnovate](applications/linnovate-ai-product-builder.md) | AI Product Builder | 📤 Submitted | 28 | 2026-12-01 | 2026-12-15 |
